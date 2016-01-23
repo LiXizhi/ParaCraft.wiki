@@ -1,3 +1,11 @@
+<!-- BEGIN_AUTOGEN: do NOT edit in this block -->
+
+**item: `骨骼`**
+
+> * **name: ** Bone
+> * **id: `253`**
+
+<!-- END_AUTOGEN-->
 ## 骨骼方块
 * 骨骼方块会绑定和它后部以及侧面项链的方块
 * 建议用彩色方块搭建 骨骼以外的方块。

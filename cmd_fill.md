@@ -1,0 +1,16 @@
+<!-- BEGIN_AUTOGEN: do NOT edit in this block -->
+
+**command: `/fill`**
+
+**quick ref:**
+> /fill [block_id]
+
+**description:**
+
+```
+fill the selected aabb area with the current block in hand
+format: /fill [block_id]
+if block_id is omitted, it will be the current block in hand. 
+```
+
+<!-- END_AUTOGEN-->

@@ -1,0 +1,15 @@
+<!-- BEGIN_AUTOGEN: do NOT edit in this block -->
+
+**command: `/compareblocks`**
+
+**quick ref:**
+> /compareblocks from_x from_y from_z (dx dy dz) to to_x to_y to_z
+
+**description:**
+
+```
+ Compare the blocks at two locations in cuboid regions. return true if equal
+/compareblocks ~ ~-1 ~ (2 2 2) to ~5 ~ ~
+```
+
+<!-- END_AUTOGEN-->
