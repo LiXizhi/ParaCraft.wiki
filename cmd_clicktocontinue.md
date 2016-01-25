@@ -14,3 +14,4 @@ whether to turn on or off click to continue
 ```
 
 <!-- END_AUTOGEN-->
+是否打开或关闭单击继续。
