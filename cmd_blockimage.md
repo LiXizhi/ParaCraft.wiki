@@ -11,3 +11,4 @@
 load image as blocks at given position```
 
 <!-- END_AUTOGEN-->
+根据指定坐标位置的景象，用方块加载出来。
