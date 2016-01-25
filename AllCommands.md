@@ -93,4 +93,5 @@
 
 > X
 
-[xgettext](cmd_xgettext) | <!-- END_AUTOGEN-->
+[xgettext](cmd_xgettext) | 
+<!-- END_AUTOGEN-->
