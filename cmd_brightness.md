@@ -14,3 +14,4 @@ set brightness factor (0-1) used in HDR shader 3, 4. default value is 0.5. the l
 ```
 
 <!-- END_AUTOGEN-->
+设置亮度值(0 - 1)，默认值是0.5。
