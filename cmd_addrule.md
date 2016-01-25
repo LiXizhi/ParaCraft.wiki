@@ -25,3 +25,4 @@ Some examples rules:
 ```
 
 <!-- END_AUTOGEN-->
+添加一个指定的游戏规则
