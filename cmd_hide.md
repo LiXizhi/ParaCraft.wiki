@@ -8,6 +8,7 @@
 **description:**
 
 ```
-hide different type of things```
 隐藏人物
+hide different type of things```
+
 <!-- END_AUTOGEN-->
