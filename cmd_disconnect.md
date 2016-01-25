@@ -11,3 +11,4 @@
 disconnect a given private server```
 
 <!-- END_AUTOGEN-->
+断开一个指定的私人服务器
