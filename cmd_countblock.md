@@ -18,3 +18,5 @@ return the number of blocks in the cube region specified.
 ```
 
 <!-- END_AUTOGEN-->
+在指定区域内的方块进行操作。
+如：此区域内的方块要指定某ID方块或方块数量激活。
