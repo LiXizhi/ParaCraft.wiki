@@ -17,3 +17,4 @@ Example:
 	```
 
 <!-- END_AUTOGEN-->
+给指定方块打开编辑器。
