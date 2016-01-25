@@ -14,3 +14,4 @@ create a mob entity. e.g.
 ```
 
 <!-- END_AUTOGEN-->
+创建一个怪物。
