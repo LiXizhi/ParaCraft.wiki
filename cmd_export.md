@@ -17,3 +17,4 @@ Example:
 ```
 
 <!-- END_AUTOGEN-->
+导出当前选择特定文件。
