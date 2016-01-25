@@ -19,3 +19,4 @@ callfunction helloworld
 ```
 
 <!-- END_AUTOGEN-->
+调用本地函数定义当前命令列表内的任何地方。并显示这个函数结果。
