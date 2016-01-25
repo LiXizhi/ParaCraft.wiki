@@ -14,4 +14,4 @@ whether to turn on or off cheating
 ```
 
 <!-- END_AUTOGEN-->
-是否打开或关闭作弊
+是否打开或关闭作弊。
