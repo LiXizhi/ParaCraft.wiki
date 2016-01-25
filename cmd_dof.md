@@ -14,3 +14,4 @@ set depth of field (DOF) factor used in shader 4. Default value is 0.01. Bigger 
 ```
 
 <!-- END_AUTOGEN-->
+视觉的景深。
