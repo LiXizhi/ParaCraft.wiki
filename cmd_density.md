@@ -13,3 +13,4 @@ density of the player
 ```
 
 <!-- END_AUTOGEN-->
+调节密度。
