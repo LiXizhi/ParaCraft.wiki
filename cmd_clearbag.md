@@ -15,3 +15,4 @@ clear all or given item in the inventory of a given player
 ```
 
 <!-- END_AUTOGEN-->
+清除玩家的所有物品。
