@@ -9,6 +9,5 @@
 
 ```
 hide different type of things```
-
+隐藏人物
 <!-- END_AUTOGEN-->
-<!-- 隐藏人物 -->
