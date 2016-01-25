@@ -13,3 +13,4 @@ generate all replaceable textures to default name. duplicated_texture are named 
 ```
 
 <!-- END_AUTOGEN-->
+创建材质包。
