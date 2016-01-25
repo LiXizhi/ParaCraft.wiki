@@ -16,3 +16,4 @@ change current avatar model. if no filename is specified, default one is used.
 ```
 
 <!-- END_AUTOGEN-->
+改变当前的角色模型。如果没有指定文件名,将给予一个默认模型使用。
