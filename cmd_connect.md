@@ -11,3 +11,4 @@
 connect to a given private server```
 
 <!-- END_AUTOGEN-->
+连接到一个指定的私人服务器。
