@@ -11,3 +11,4 @@
 send a chat message```
 
 <!-- END_AUTOGEN-->
+发送一条聊天信息。
