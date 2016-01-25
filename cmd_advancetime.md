@@ -15,3 +15,4 @@ advancetime any queued time event for the calling entity
 ```
 
 <!-- END_AUTOGEN-->
+能将时间提前触发的调动机制。
