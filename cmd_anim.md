@@ -17,3 +17,4 @@ if NPC run this command from its rule bag, the NPC will be animated.
 ```
 
 <!-- END_AUTOGEN-->
+给予指定的角色执行默认动画
