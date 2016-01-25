@@ -11,3 +11,4 @@
 dump information to log.txt file```
 
 <!-- END_AUTOGEN-->
+转储信息到日志文本。
