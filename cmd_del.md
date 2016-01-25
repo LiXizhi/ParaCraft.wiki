@@ -18,3 +18,4 @@ e.g. whether terrain blocks are auto generated when deleting blocks.
 ```
 
 <!-- END_AUTOGEN-->
+删除选择的方块。
