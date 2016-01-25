@@ -15,3 +15,5 @@ e.g.
 ```
 
 <!-- END_AUTOGEN-->
+创造一个“盒子”。
+命令> /box dx dy dz（dx dy dz可以设置盒子的大小）
