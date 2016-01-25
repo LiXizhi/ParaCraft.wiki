@@ -11,3 +11,4 @@
 add a new actor to the current active scene```
 
 <!-- END_AUTOGEN-->
+添加一个新演员当前活动的场景中。
