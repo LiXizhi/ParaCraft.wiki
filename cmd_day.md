@@ -12,3 +12,4 @@ how many mins in a day. specify nothing for infinitely long day
 /day 20 set how many mins in a day.```
 
 <!-- END_AUTOGEN-->
+调节一天的时间为多少分钟。
