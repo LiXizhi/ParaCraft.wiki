@@ -13,3 +13,4 @@ set facing of a given player.
 ```
 
 <!-- END_AUTOGEN-->
+给指定角色替换材质。
