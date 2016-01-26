@@ -14,3 +14,5 @@ The upper limit is set by command /maxrenderdist
 ```
 
 <!-- END_AUTOGEN-->
+输入该命令可以调整当期世界中的可视距离。
+> /renderdist [10-200]设置的数值越大可见度越高。
