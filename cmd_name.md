@@ -11,3 +11,4 @@
 give a name to the current item in hand```
 
 <!-- END_AUTOGEN-->
+给指定的项目取一个名字。
