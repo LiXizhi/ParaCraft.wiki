@@ -89,7 +89,7 @@
 
 > W
 
-[walk](cmd_walk) | [webserver](cmd_webserver) | [where](cmd_where) | [wikigen](cmd_wikigen) | [worldsize](cmd_worldsize) | 
+[walk](cmd_walk) | [webserver](cmd_webserver) | [where](cmd_where) | [wiki](cmd_wiki) | [wikigen](cmd_wikigen) | [worldsize](cmd_worldsize) | 
 
 > X
 
