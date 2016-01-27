@@ -1,3 +1,11 @@
+## 欢迎来到Paracraft WIKI网站
+这是一个公共WIKI, 任何人都可以编辑。 在Paracraft中按`F1键`会连接到对应的WIKI页面
+
+**目录**
+* [[命令列表|AllCommands]]
+* [[物品列表|AllItems]]
+* [[制作作品网站|CreateWorldPage]]
+
 ## Welcome to the ParaCraft wiki!
 This is a public wiki site for [Paracraft](http://www.paracraft.cn). 
 In paracraft software, press F1 will automatically link to different pages on this site according to user action. 
