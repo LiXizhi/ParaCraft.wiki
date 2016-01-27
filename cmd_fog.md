@@ -25,3 +25,4 @@ Change fog color and range  e.g.
 ```
 
 <!-- END_AUTOGEN-->
+打开场景中的雾，可以改变雾的颜色和范围大小。
