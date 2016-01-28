@@ -14,7 +14,7 @@ add name, value pair to local server. e.g.
 ```
 
 <!-- END_AUTOGEN-->
-添加名称或数值到本地内存。
+添加`名称,数值`表到本地内存
 
 
 
