@@ -16,3 +16,4 @@ format: /goto [@playername] [x y z]
 ```
 
 <!-- END_AUTOGEN-->
+将当前角色传送指定角色的相对位置。
