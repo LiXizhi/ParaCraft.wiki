@@ -4,6 +4,7 @@
 > 在Paracraft中按`F1键`, `输入命令`, 或`右键方块` 会连接到对应的WIKI页面.
 
 **目录**
+* [[教学作品|TutorialsList]]
 * [[命令列表|AllCommands]]
 * [[物品列表|AllItems]]
 * [[制作作品网站|CreateWorldPage]]
