@@ -14,7 +14,7 @@
 		<td>基本操作教学</td>
 	</tr>
 	<tr>
-		<td>[TNTRun](http://lixizhi.github.io/ParaCraft/loadworld?world=https://github.com/ExerciseBook/ParaCraft_Saves_TNTRun/archive/master.zip))</td>
+		<td>[TNTRun](http://lixizhi.github.io/ParaCraft/loadworld?world=https://github.com/ExerciseBook/ParaCraft_Saves_TNTRun/archive/master.zip)</td>
 		<td>2016-01-28</td>
 		<td>[Eric_lian](https://github.com/ExerciseBook/)</td>
 		<td>当心脚下！走过的地方会消失！ English ver. is comming</td>
