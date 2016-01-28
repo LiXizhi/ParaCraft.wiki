@@ -13,18 +13,18 @@
 > [注意] 编辑时你需要使用[Markdown](https://guides.github.com/features/mastering-markdown/)语法, 同时你可以随时点击预览`Preview`查看最终效果。
 
 ## 如何上传图片
-请不要直接上传图片到WIKI项目，这样会增加WIKI项目的大小。 你可以点击页面最下放的[上传图片](https://github.com/LiXizhi/ParaCraft/issues/1); 或者你也可以直接使用外部图片链接，例如有道云笔记，Evernote，QQ空间等都提供图片上传服务。 
+请不要直接上传图片到WIKI项目，这样会增加WIKI项目的大小。 你可以点击页面最下方的[上传图片](https://github.com/LiXizhi/ParaCraft/issues/1); 或者你也可以直接使用外部图片链接，例如：有道云笔记，Evernote，QQ空间等都提供图片上传服务。 
 
 ## 如何上传世界
-你的WIKI页面也许需要用到3D世界。这样用户可以从网页直接下载并打开你的3D世界作品。支持windows/android/ios.  
-* 首先你需要将你的作品打包成ZIP文件。
-* 然后参考上传图片的方式获得ZIP文件的URL网址。 
+你的WIKI页面也许需要用到3D世界。这样用户可以从网页直接下载并打开你的3D世界作品。支持windows, 未来也支持android/ios.  
+* 首先你需要将你的作品打包成`ZIP文件`。
+* 然后参考上传图片的方式获得ZIP文件的`URL网址`。 
 * 然后你可以在WIKI页面中输入[paracraft协议](http://lixizhi.github.io/ParaCraft/loadworld/)的网址即可。例如：
 
 > [点击打开3D世界](http://lixizhi.github.io/ParaCraft/loadworld?world=https://github.com/LiXizhi/HourOfCode/archive/master.zip)
 
 ## 如何创建新页面
-点击上方的`New Page`按钮就可以创建新页面了。 请用英文作为文件名。请不要创建重复的主题。 
+点击上方的`New Page`按钮就可以创建新页面了。 请用英文作为文件名。请不要创建重复的主题。 新的页面请保证[首页](home)有它的连接。
 
 ## 内容限制
 * 禁止上传不相关主题的内容。
