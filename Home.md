@@ -1,10 +1,10 @@
 ## 欢迎来到Paracraft WIKI网站
 这是一个公共WIKI, 任何人都可以编辑, [我要参与](HowToContribute)。
 
-> 在Paracraft中按`F1键`, `输入命令`, 或`右键方块` 会连接到对应的WIKI页面.
+> 在Paracraft中按`F1键`, `输入命令`, 或`右键查看方块` 会连接到对应的WIKI页面.
 
 **目录**
-* [[教学作品|TutorialsList]]
+* [[教学作品|TutorialsList]] | [[用户作品|UserWorldsList]]
 * [[命令列表|AllCommands]]
 * [[物品列表|AllItems]]
 * [[制作作品网站|CreateWorldPage]]
