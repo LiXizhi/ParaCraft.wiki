@@ -13,3 +13,4 @@ install a texture package from url
 ```
 
 <!-- END_AUTOGEN-->
+从目录中导入一个材质压缩包。
