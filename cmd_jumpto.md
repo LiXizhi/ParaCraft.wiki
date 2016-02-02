@@ -17,3 +17,4 @@ Examples:
 ```
 
 <!-- END_AUTOGEN-->
+转到指定的路线开始或结束。
