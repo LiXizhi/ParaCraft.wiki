@@ -13,3 +13,4 @@ gravity of a given player
 ```
 
 <!-- END_AUTOGEN-->
+给某一角色设置重力。
