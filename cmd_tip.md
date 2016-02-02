@@ -14,5 +14,5 @@ show a screen message to a channel name with a given string
 ```
 
 <!-- END_AUTOGEN-->
-在屏幕正上方显示一条文字信息，相当于“小提示”。
-如输入命令 /tip hello ，则在屏幕正上方显示一条“hello”的提示。 
+* 在屏幕正上方显示一条文字信息，相当于“小提示”。
+* 如输入命令 /tip hello ，则在屏幕正上方显示一条“hello”的提示。 
