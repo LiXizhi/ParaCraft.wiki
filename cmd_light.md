@@ -11,4 +11,4 @@
 set light block color. if no parameter, 1,1,1 is used. ```
 
 <!-- END_AUTOGEN-->
-调教发光方块的光源色。
+调节发光方块的光源色。
