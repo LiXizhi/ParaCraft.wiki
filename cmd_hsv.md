@@ -15,3 +15,4 @@ hsv effect on and off
 ```
 
 <!-- END_AUTOGEN-->
+H是色彩，S是深浅，V是明暗。
