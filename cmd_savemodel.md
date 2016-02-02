@@ -17,3 +17,7 @@ save bmax model with current selection.
 ```
 
 <!-- END_AUTOGEN-->
+　　保存bmax模型与当前选择。
+　　@param -auto_scale:是否大小比例模、默认值是正确的。
+　　@param modelname:如果没有提供名称,这将为“默认”。
+　　@return：真的,文件名
