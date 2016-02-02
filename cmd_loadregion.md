@@ -14,3 +14,4 @@ force loading a given region that contains a given point.
 ```
 
 <!-- END_AUTOGEN-->
+加载指定区域，区域参数为世界的坐标参数。
