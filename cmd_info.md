@@ -11,3 +11,4 @@
 toggle info window (F3)```
 
 <!-- END_AUTOGEN-->
+切换信息窗口
