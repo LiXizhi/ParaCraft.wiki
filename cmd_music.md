@@ -17,3 +17,7 @@ change background music. specify a number for internal music
 ```
 
 <!-- END_AUTOGEN-->
+添加背景音乐。指定一个数字为内部音乐。
+如：/music 1.mp3 可以播放1.mp3的音乐。
+/music 或 /music stop 停止播放音乐。
+/music 1.mp3 10.1 播放该音乐从10.1秒开始
