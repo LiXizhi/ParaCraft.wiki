@@ -14,3 +14,4 @@ turn greyblur effect on and off
 ```
 
 <!-- END_AUTOGEN-->
+打开或关闭灰度模糊。
