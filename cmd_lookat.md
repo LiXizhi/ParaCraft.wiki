@@ -14,3 +14,4 @@ Example:
 ```
 
 <!-- END_AUTOGEN-->
+看指定的目标和方向。
