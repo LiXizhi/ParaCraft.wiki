@@ -2,7 +2,7 @@
 
 * 入门介绍
  * [Paracraft是什么？](WhatIsParacraft)
- * [基本操作](BasicOperations): 用户界面，模式切换，基本快捷键
+ * [基本操作](BasicOperations): 用户界面，模式切换，基础快捷键
  * [快捷创作](QuickBuilding): 例如:镜像，复制，放缩，旋转，模板等
  * [插件安装](InstallPlugins)
  * [帮助系统](HelpSystem): 如何自学，获取帮助
