@@ -17,3 +17,12 @@ change skin. if no filename is specified a random one is used.
 ```
 
 <!-- END_AUTOGEN-->
+
+换皮肤命令Skin
+=====================
+
+例如
+~~~
+/skin texture/blocks/1.png 改变当前人物的皮肤为texture/blocks/1.png
+~~~
+
