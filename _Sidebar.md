@@ -9,3 +9,4 @@
 * [[物品列表|AllItems]]
 * [[制作作品网站|CreateWorldPage]]
 
+> [加盟我们](JoinUs)
