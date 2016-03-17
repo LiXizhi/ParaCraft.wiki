@@ -8,7 +8,8 @@
 **description:**
 
 ```
-load image as blocks at given position```
+load image as blocks at given position
+```
 
 <!-- END_AUTOGEN-->
 将图片文件放到世界路径下，然后输入命令，即可获得该图片的像素级的方块拼图。
