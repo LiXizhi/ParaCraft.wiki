@@ -17,6 +17,8 @@ There are three types of dialogs: gossips, quests and triggers:
 
 ## 对话物品
 对话物品被激活时，可以产生可交互的对话框。对话框的内容由XML文件定义， 例如`filename.dialog.xml`文件。 
+![questitem](https://cloud.githubusercontent.com/assets/94537/14173488/c6ea17ec-f770-11e5-9968-87846b9b46d3.png)
+
 激活方式：
  * 放到命令方块的背包中，随命令一起激活
  * 放到NPC人物的规则背包中，当用户左键点击时激活。 
