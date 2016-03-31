@@ -1,8 +1,8 @@
 ## 新手教学
-
+* [入门介绍](http://www.paracraft.cn/archives/7): 观看两个介绍视频
 * [一小时Paracraft教学世界](https://github.com/LiXizhi/HourOfCode/wiki): 从基本操作到电影原理介绍
 * [教学视频](http://www.paracraft.cn/archives/category/tutorial): 认真观看电影方块教学1-X
-* [用户作品](http://www.paracraft.cn/archives/category/recommend): 推荐列表中可以直接下载
+* [用户作品](http://www.paracraft.cn/archives/category/recommend): 推荐列表中可以直接下载，作品是最好的老师
 
 ## 练习
 * 制作一个大型场景 (3 days)
