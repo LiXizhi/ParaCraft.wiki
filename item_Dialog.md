@@ -24,9 +24,9 @@ There are three types of dialogs: gossips, quests and triggers:
 
 ### `xxx.dialog.xml`文件定义
 Dialog文件可以定义多种触发条件，和对应的对话内容。 触发分成3类
-* gossip: 随意对话, 
-* quests: 任务对话
-* trigger: 条件触发
+* gossip: 随机对话： 从中随机抽取一个和最近抽取的不重复的对话
+* quests: 任务对话：当符合任务条件时触发（可接， 可完成，进行中）三种触发条件都可设置独立的对话。详见[[item_Rule]]规则。
+* trigger: 条件触发： 当用户背包中的物品符合某条件时触发。 可以代替quests,做一些简单的任务。
 例如：
 ```html
 <!--There are three types of dialogs: gossips, quests and triggers-->
@@ -118,4 +118,46 @@ Dialog文件可以定义多种触发条件，和对应的对话内容。 触发�
     </trigger>
   </triggers>
 </dialogs>
+```
+
+### 定义Dialog
+一个Dialog可以由多个Item构成。 每个Item代表一段话， 可包含`avatar`, `content`, `buttons`。
+每个Item可以有一个name. 
+ * avatar 表示显示什么人物和名字。 如果没有为当前被触发的角色。
+   * avatar.name: 可以为场景中的某个人物的名字, name为`player`代表主角
+ * content 表示对话的内容， 里面可以有复杂的格式和动作标记
+ * buttons 表示用户需点击的一个或多个按钮。如果没有会默认一个`继续`按钮
+   * button.action可以有多个命令
+     * `gotonext`: 这个是默认命令，不填也是这个
+     * `goto [itemname]`: 调到指定item. 
+
+例如：
+```xml
+    <dialog>
+      <item name="name1">
+        <content>
+          This demonstrate button action with "goto"
+          this is first one.
+        </content>
+        <buttons>
+          <button action="goto name3">goto 3</button>
+        </buttons>
+      </item>
+      <item name="name2">
+        <content>
+          This is second one
+        </content>
+        <buttons>
+          <button action="goto name1">goto 1</button>
+        </buttons>
+      </item>
+      <item name="name3">
+        <content>
+          This is third
+        </content>
+        <buttons>
+          <button action="goto name2">goto 2</button>
+        </buttons>
+      </item>
+    </dialog>
 ```
