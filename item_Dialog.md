@@ -21,8 +21,17 @@ There are three types of dialogs: gossips, quests and triggers:
 
 激活方式：
  * 放到命令方块的背包中，随命令一起激活
- * 放到NPC人物的规则背包中，当用户左键点击时激活。 
+ * 放到NPC人物的规则背包中，当用户左键点击人物时激活。 
  * 拿在手上，按Ctrl+右键强制激活（一般用于调试）。
+
+## 对话编辑
+* 右键点击对话物品的Icon可编辑。每个对话物品对应一个XML文件
+* 在弹出对话框中，点击`编辑`按钮新建或编辑当前文件。 此时会打开默认的网页浏览器
+   * 编辑器是用`HTML5/NPL`写的，所以需要最新的支持HTML5的浏览器，推荐Chrome
+   * 网页其实是对`xxx.dialog.xml`的编辑，请见下节。
+   * ![editdialogitem](https://cloud.githubusercontent.com/assets/94537/14372855/1d6637d4-fd77-11e5-80f9-062cd3c7de1f.png)
+* 你可以在网页中改变XML的文件名，修改后要点击`save`按钮。
+* 编辑好后，对话会自动刷新， 你可以Ctrl+右键点击对话物品来测试。
 
 ### `xxx.dialog.xml`文件定义
 Dialog文件可以定义多种触发条件，和对应的对话内容。 触发分成3类
@@ -131,7 +140,7 @@ Dialog文件可以定义多种触发条件，和对应的对话内容。 触发�
  * buttons 表示用户需点击的一个或多个按钮。如果没有会默认一个`继续`按钮
    * button.action可以有多个命令
      * `gotonext`: 这个是默认命令，不填也是这个
-     * `goto [itemname]`: 调到指定item. 
+     * `goto [itemname]`: 跳到指定item. 
 
 例如：
 ```xml
