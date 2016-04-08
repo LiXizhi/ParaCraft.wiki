@@ -38,6 +38,9 @@ Dialog文件可以定义多种触发条件，和对应的对话内容。 触发�
 * gossip: 随机对话： 从中随机抽取一个和最近抽取的不重复的对话
 * quests: 任务对话：当符合任务条件时触发（可接， 可完成，进行中）三种触发条件都可设置独立的对话。详见[[item_Rule]]规则。
 * trigger: 条件触发： 当用户背包中的物品符合某条件时触发。 可以代替quests,做一些简单的任务。
+
+> 触发优先级是`trigger > quests > gossips`
+
 例如：
 ```html
 <!--There are three types of dialogs: gossips, quests and triggers-->
@@ -140,7 +143,7 @@ Dialog文件可以定义多种触发条件，和对应的对话内容。 触发�
  * buttons 表示用户需点击的一个或多个按钮。如果没有会默认一个`继续`按钮
    * button.action可以有多个命令
      * `gotonext`: 这个是默认命令，不填也是这个
-     * `goto [itemname]`: 跳到指定item. 
+     * `goto [itemname]`: 跳到指定item. 实现根据用户的选择，在各种对话间跳来跳去。
 
 例如：
 ```xml
@@ -171,4 +174,41 @@ Dialog文件可以定义多种触发条件，和对应的对话内容。 触发�
         </buttons>
       </item>
     </dialog>
+```
+### 定义Trigger
+Trigger是触发器，包含input, dialog, output三个部分，见下文。
+* `input`: 这里是输入物品，可以是真实物品`item`或虚拟物品`virtualitem`。当input条件满足时，对话可被触发。但不是执行。
+* `dialog`: 对话内容，见上文。当用户点击对话的buttons.action为`accept`的按钮时，Trigger会被执行。此时所有input中的物品被删除，所有output的物品会被放入用户的背包中。
+* `output`: 这里是输出物品，可以是真实物品`item`或虚拟物品`virtualitem` 
+
+> 虚拟物品`virtualitem`: 可以是任何不重复的数字或字符例如`quest1001`。所有的虚拟物品被统一记录在日志物品中
+
+```html
+   <trigger>
+      <input>
+        <!--please note items will be deleted when dialog is confirmed-->
+        <virtualitem id="quest1111" value="1" />
+        <item id="62" value="1" />
+      </input>
+      <dialog>
+        <item>
+          <avatar></avatar>
+          <content>
+            You must have `quest1111` and id:62 to trigger this dialog.
+          </content>
+        </item>
+        <item>
+          <avatar></avatar>
+          <content>
+            when you click OK, you will be given `quest2222`. `quest1111` and id:62 will be removed.
+          </content>
+          <buttons>
+            <button action="accept">OK</button>
+          </buttons>
+        </item>
+      </dialog>
+      <output>
+        <virtualitem id="quest2222" value="1" />
+      </output>
+    </trigger>
 ```
