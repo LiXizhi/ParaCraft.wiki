@@ -181,7 +181,7 @@ Trigger是触发器，包含input, dialog, output三个部分，见下文。
 * `dialog`: 对话内容，见上文。当用户点击对话的buttons.action为`accept`的按钮时，Trigger会被执行。此时所有input中的物品被删除，所有output的物品会被放入用户的背包中。
 * `output`: 这里是输出物品，可以是真实物品`item`或虚拟物品`virtualitem` 
 
-> 虚拟物品`virtualitem`: 可以是任何不重复的数字或字符例如`quest1001`。所有的虚拟物品被统一记录在日志物品中
+> 虚拟物品`virtualitem`: 可以是任何不重复的数字或字符例如`quest1001`。所有的虚拟物品被统一记录在触发用户的背包中的`日志物品`中
 
 ```html
    <trigger>
