@@ -6,12 +6,7 @@
 * [[创意空间简介|vt_intro]]
 * [[基础创作|vt_basic_building]]
 http://bbs.paraengine.com/forum.php?mod=viewthread&tid=234
-* 解谜作品欣赏：
-http://bbs.paraengine.com/forum.php?mod=viewthread&tid=235
-* 跑酷横版射击作品欣赏：
-http://bbs.paraengine.com/forum.php?mod=viewthread&tid=236
-* 创作百科欣赏和论坛简介：
-http://bbs.paraengine.com/forum.php?mod=viewthread&tid=237
+
 
 ### 论坛教学：
 * 创意空间嵌入链接和论坛教学：
