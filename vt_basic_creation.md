@@ -29,6 +29,9 @@
 - `13'41s` `Shift+Tab键`：到正下方一层
 - `13'53s` 海绵：吸水
 - `14'16s` 创作百科
+- `15'46s` `F键`：飞行/退出飞行
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`空格键`：上升
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`X键`：下降
 
 ### 相关视频（可跳过）
 
