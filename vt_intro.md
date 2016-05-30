@@ -21,11 +21,11 @@
 
 ### 相关视频（可跳过）
 
-#### 早期解谜作品欣赏
+#### 解谜作品欣赏
 
 [video](http://static.video.qq.com/TPout.swf?vid=s0127qht2dh)
 
-#### 早期其他游戏作品欣赏
+#### 其他游戏作品欣赏
 
 [video](http://static.video.qq.com/TPout.swf?vid=z0127acfse4)
 
