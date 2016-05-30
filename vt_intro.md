@@ -29,8 +29,3 @@
 #### 其他游戏作品欣赏
 
 [video](http://static.video.qq.com/TPout.swf?vid=z0127acfse4)
-
-#### 创作百科欣赏
-
-[video](http://static.video.qq.com/TPout.swf?vid=q0127gr8898)
-
