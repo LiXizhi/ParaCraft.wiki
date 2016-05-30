@@ -2,8 +2,7 @@
 
 * [[新手教学|introduction]]
   * [[电影教学课程|MovieBlockTutorials]]
-  * [电影教学课程](MovieBlockTutorials)
-  * [[教学视频大全|VideoTutorials]]
+  * [教学视频大全](VideoTutorials)
 * [Paracraft使用手册](ParacraftGuideBook)
   * [[命令列表|AllCommands]]
   * [[物品列表|AllItems]]
