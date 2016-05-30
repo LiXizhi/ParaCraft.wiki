@@ -1,20 +1,10 @@
 ## 教学视频大全
 
-以下是创意空间用户必看的教学视频，有助于大家更好地了解创意空间，更方便地创作作品。
+以下是创意空间用户必看的教学视频，有助于更好地了解创意空间，更方便地创作作品。
 
 ### 入门必看：
 * [[创意空间简介|vt_intro]]
 * [[基础创作|vt_basic_creation]]
-
-### 论坛教学：
-* 创意空间嵌入链接和论坛教学：
-http://bbs.paraengine.com/forum.php?mod=viewthread&tid=110
-
-### 建筑基础：
-* 初始地形：
-http://bbs.paraengine.com/forum.php?mod=viewthread&tid=161
-* 基础操作和建造技巧：
-http://bbs.paraengine.com/forum.php?mod=viewthread&tid=162
 
 ### 建筑进阶：
 * 记忆学习：
