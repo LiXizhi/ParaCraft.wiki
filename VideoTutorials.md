@@ -6,7 +6,7 @@
 * [[创意空间简介|vt_intro]]
 * [[基础创作|vt_basic_creation]]
 
-### 建筑进阶：
+### 创作进阶：
 * 记忆学习：
 http://bbs.paraengine.com/forum.php?mod=viewthread&tid=67
 * 传送石：
