@@ -21,9 +21,9 @@
 - `11'07s` `Shift+Alt+右键`：批量换色
 - `11'39s` `Shift+右键`：连续创建
 - `12'04s` `Ctrl+左键`：选取区域
-  - `点击红绿蓝箭头`：移动，旋转
-  - `+/-键`：向上/下延伸
-  - `模板按钮`：保存模板；
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`点击红绿蓝箭头`：移动，旋转
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`+/-键`：向上/下延伸
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`模板按钮`：保存模板；
 
 
 
