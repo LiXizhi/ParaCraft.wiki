@@ -3,8 +3,8 @@
 以下是创意空间用户必看的教学视频和问答，有助于大家更好地了解创意空间，更方便地创作世界。
 
 ### 入门必看：
-* [[创意空间简介和建筑作品欣赏|vt_intro_and_building]]
-* 安装与基础创作教学：
+* [[创意空间简介|vt_intro]]
+* [[基础创作|vt_basic_building]]
 http://bbs.paraengine.com/forum.php?mod=viewthread&tid=234
 * 解谜作品欣赏：
 http://bbs.paraengine.com/forum.php?mod=viewthread&tid=235
