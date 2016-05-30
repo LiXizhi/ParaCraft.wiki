@@ -14,7 +14,7 @@
 
 [video](http://static.video.qq.com/TPout.swf?vid=z01438pkh8d)
 
-- `07'43s` 产品介绍电影（可跳过）
+- `07'43s` 介绍短片（可跳过）
 
 ### 教育类介绍视频：3分钟介绍Paracraft创意空间
 
