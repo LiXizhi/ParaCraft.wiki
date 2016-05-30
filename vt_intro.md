@@ -19,7 +19,7 @@
 
 [video](http://static.video.qq.com/TPout.swf?vid=r0188xk08o1)
 
-### 其他介绍视频（可跳过）：
+### 相关视频（可跳过）
 
 #### 早期解谜作品欣赏
 
