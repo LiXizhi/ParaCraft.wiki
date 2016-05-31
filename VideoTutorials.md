@@ -82,8 +82,7 @@ http://bbs.paraengine.com/forum.php?mod=viewthread&tid=1371
 http://www.paracraft.cn/archives/280?lang=zh
 * 电影方块教学6：古剑奇谭大结局
 http://www.paracraft.cn/archives/806?lang=zh
-* 光影命令的原理与应用：
-http://www.paracraft.cn/archives/842?lang=zh
+* [[光影命令的原理与应用|vt_shader]]
 
 ### 编程教学：
 * ParacraftSDK教学：
