@@ -80,8 +80,7 @@ http://bbs.paraengine.com/forum.php?mod=viewthread&tid=378
 http://bbs.paraengine.com/forum.php?mod=viewthread&tid=1371
 * 电影方块教学5：千古剑灵
 http://www.paracraft.cn/archives/280?lang=zh
-* 电影方块教学6：古剑奇谭大结局
-http://www.paracraft.cn/archives/806?lang=zh
+* [[电影方块教学6|vt_movie_block_6]]
 * [[光影命令的原理与应用|vt_shader]]
 
 ### 编程教学：
