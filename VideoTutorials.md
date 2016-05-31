@@ -17,8 +17,7 @@ http://bbs.paraengine.com/forum.php?mod=viewthread&tid=126
 http://bbs.paraengine.com/forum.php?mod=viewthread&tid=61
 * 音符盒：
 http://bbs.paraengine.com/forum.php?mod=viewthread&tid=262
-* 相册：
-http://bbs.paraengine.com/forum.php?mod=viewthread&tid=230
+* [[相册|vt_painting]]
 * 含羞草与含羞石：
 http://bbs.paraengine.com/forum.php?mod=viewthread&tid=73
 * 出生点：
