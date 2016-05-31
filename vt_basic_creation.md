@@ -24,7 +24,7 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`红绿蓝箭头`：移动，旋转
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`+/-键`：向上/下延伸
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`模板按钮`：保存模板
-- `13'00s` 调用模板：`E键`-->模板-->全局模板
+- `13'00s` 调用模板：`E键`-->`模板`-->全局模板
 - `13'25s` `Tab键`：到正上方一层
 - `13'41s` `Shift+Tab键`：到正下方一层
 - `13'53s` 海绵：吸水
