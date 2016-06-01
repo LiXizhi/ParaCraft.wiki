@@ -9,8 +9,8 @@
 - `02'45s` `/shader 3`：HDR高动态范围光照渲染效果
 - `05'38s` Tone Mapping色调映射与达·芬奇
 - `09'18s` `/shader 4`：增加了景深效果
-- `10'32s` `/dof 0.01`：调节景深的模糊度
-- `11'42s` `/brightness 0.5`：调节亮度
+- `10'32s` `/dof 0.01`：调节景深的模糊度，默认值0.01，数值越大越模糊
+- `11'42s` `/brightness 0.5`：调节亮度，默认值0.5，数值越大亮度越暗
 - `13'55s` 彩色方块：`E键`-->`工具`-->彩色方块 id:10
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Alt+左键`：吸取颜色
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Shift+滚轮`：调节亮度
