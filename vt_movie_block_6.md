@@ -12,11 +12,15 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Ctrl+左键`：选取区域
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Alt+左键`：设置模板原点
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/savetemplate aaa`：保存模板aaa
-- `11'22s` `/loadtemplate aaa`：加载模板aaa。注意：
+- `11'22s` `/loadtemplate aaa`：加载模板aaa
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->当原点设置在模板中，模板会在人站的位置加载
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->当原点设置在模板外，模板会在相对人站的位置加载
 - `13'12s` `/savetemplate`保存的模板在`E键`-->`模板`-->本地模板下，只能在当前世界中使用
 - `13'40s` `/loadtemplate -a 12 18791 70 18976 dragon`：加载模板dragon
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`-a`：第一个参数为animation，即动画制作
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`12`：第二个参数为模板加载的时间，即12秒内
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`18791 70 18976`：调节饱和度
+
 - `09'18s` `/shader 4`：增加了景深效果
 - `10'32s` `/dof 0.01`：调节景深的模糊度
 - `11'42s` `/brightness 0.5`：调节亮度
