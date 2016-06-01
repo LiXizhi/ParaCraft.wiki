@@ -78,8 +78,7 @@ http://www.paracraft.cn/archives/643?lang=zh
 http://bbs.paraengine.com/forum.php?mod=viewthread&tid=378
 * 演员动作列表图文：
 http://bbs.paraengine.com/forum.php?mod=viewthread&tid=1371
-* 电影方块教学5：千古剑灵
-http://www.paracraft.cn/archives/280?lang=zh
+* [[电影方块教学5|vt_movie_block_5]]
 * [[电影方块教学6|vt_movie_block_6]]
 * [[光影命令的原理与应用|vt_shader]]
 
