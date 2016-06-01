@@ -4,7 +4,13 @@
 
 [video](http://static.video.qq.com/TPout.swf?vid=m0157t7jdgx)
 
-- `00'10s` `/fov 1.5`：扩大，拉伸视角
+- `00'10s` `/fov 1.04`：调整视角，默认值1.04，数值越大视角越扩张，数值越小越缩进
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`00'53s` `/fov 1.5`：扩大，拉伸视角
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`06'49s` `/fov 1.04 10000`：第二个参数为视角变化的速度，速度越大变化过程越短
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`08'32s` `/fov 0.9`：缩进视角
+
+
+- `00'53s` `/fov 1.5`：扩大，拉伸视角
 - `06'49s` `/fov 1 10000`：第二个参数为视角变化的速度
 - `08'32s` `/fov 0.8`：缩进视角
 - `10'10s` `/fov 0.8`：缩进视角
