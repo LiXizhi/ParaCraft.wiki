@@ -8,11 +8,6 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`00'53s` `/fov 1.5`：扩大，拉伸视角
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`06'49s` `/fov 1.04 10000`：第二个参数为视角变化的速度，速度越大变化过程越短
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`08'32s` `/fov 0.9`：缩进视角
-
-
-- `00'53s` `/fov 1.5`：扩大，拉伸视角
-- `06'49s` `/fov 1 10000`：第二个参数为视角变化的速度
-- `08'32s` `/fov 0.8`：缩进视角
 - `10'10s` `/fov 0.8`：缩进视角
 
 - `00'52s` `/shader 2`：增加了影子，树叶晃动，水面反射
