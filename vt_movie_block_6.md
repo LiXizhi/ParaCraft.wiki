@@ -16,7 +16,7 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->当原点设置在模板中，模板会在人站的位置加载
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->当原点设置在模板外，模板会在相对人站的位置加载
 - `13'12s` `/savetemplate`保存的模板在`E键`-->`模板`-->本地模板下，只能在当前世界中使用
-- `13'40s` Tone Mapping色调映射与达·芬奇
+- `13'40s` `/loadtemplate -a 12 18791 70 18976 dragon`：加载模板dragon
 - `09'18s` `/shader 4`：增加了景深效果
 - `10'32s` `/dof 0.01`：调节景深的模糊度
 - `11'42s` `/brightness 0.5`：调节亮度
