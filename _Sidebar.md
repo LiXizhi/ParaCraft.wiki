@@ -1,4 +1,4 @@
-> **[[首页|home]]** | [SDK首页](https://github.com/LiXizhi/ParaCraftSDK/wiki)
+> **[[首页|Home]]** | [SDK首页](https://github.com/LiXizhi/ParaCraftSDK/wiki)
 
 * [[新手教学|introduction]]
   * [[电影教学课程|MovieBlockTutorials]]
