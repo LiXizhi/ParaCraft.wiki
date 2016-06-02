@@ -13,7 +13,7 @@
 - `11'10s` `Ctrl+左键`：复制关键帧
 - `12'23s` `Alt+左键`：单独移动关键帧
 - `12'34s` `Shift+K帧`：摄影机穿透
-- `14'46s` 子母电影方块：`E键`-->`工具`-->彩色方块 id:10
+- `14'46s` 母电影方块：打开子电影方块轴-->`Ctrl+左键`选中子电影方块-->添加关键帧
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Alt+左键`：吸取颜色
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Shift+滚轮`：调节亮度
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`+/-键`：调节饱和度
