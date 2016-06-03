@@ -2,9 +2,9 @@
 
 动画制作教学 | NPL编程教学 | 用户作品
 --------|-------------|-----------
-[[电影方块教学课程|MovieBlockTutorials]] | [[编程课程|ProgrammingTutorials]] | 作品是最好的自学课件
-[[Paracraft使用手册|ParacraftGuideBook]] | [NPL使用手册](https://github.com/LiXizhi/NPLRuntime/wiki) | 敬请期待
- | [[CAD教学课件|CADCourses]] | 
+[教学视频大全](VideoTutorials) | [[编程课程|ProgrammingTutorials]] | 作品是最好的自学课件
+[[电影方块教学课程|MovieBlockTutorials]] | [NPL使用手册](https://github.com/LiXizhi/NPLRuntime/wiki) | 敬请期待
+[[Paracraft使用手册|ParacraftGuideBook]] | [[CAD教学课件|CADCourses]] | 
 
 
 **目录**
