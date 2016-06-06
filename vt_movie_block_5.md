@@ -38,7 +38,13 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:03'47s` 特效：添加演员-->`人物模型`列表中选择想要的特效
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:05'10s` `Ctrl+左键`：复制演员
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:05'38s` 添加特效：切换到模型轴上的关键帧-->设置属性-->选取特效-->K帧或修改特效名
-  
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:07'06s` 特效消失：在模型轴上添加`0`帧
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:09'40s` 在电影方块间复制移动演员：切换到主角-->设置-->通过主角背包传递
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:10'19s` `左右键`配合点击：控制物品数量
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:11'07s` 重力：默认值18.36，数值越小越容易向上
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:12'26s` 位置：默认值18.36，数值越小越容易向上
+
+
 
 
 
