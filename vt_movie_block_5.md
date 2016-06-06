@@ -37,6 +37,7 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:02'03s` 演员皮肤：`+`添加textures/blocks/a.png
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:03'47s` 特效：添加演员-->`人物模型`列表中选择想要的特效
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:05'10s` `Ctrl+左键`：复制演员
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:05'38s` 添加特效：切换到模型轴上的关键帧-->设置属性-->选取特效-->K帧或修改特效名
   
 
 
