@@ -42,7 +42,7 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:09'40s` 在电影方块间复制移动演员：切换到主角-->设置-->通过主角背包传递
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:10'19s` `左右键`配合点击：控制物品数量
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:11'07s` 重力：默认值18.36，数值越小越容易向上
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:12'26s` 位置：默认值18.36，数值越小越容易向上
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:12'26s` 位置：K帧记录位置-->编辑关键帧或调整时间间距
 
 
 
