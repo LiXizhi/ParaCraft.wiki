@@ -33,7 +33,12 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`48'13s` 演员转身：转身角度
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`53'58s` 演员透明度：默认值1，数值越小越透明
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`59'31s` `/skin textures/blocks/a.png`：人物换肤
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`59'31s` 演员皮肤：
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:01'48s` `/skin 10`：系统皮肤
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:02'03s` 演员皮肤：`+`添加textures/blocks/a.png
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:03'47s` 特效：添加演员-->`人物模型`列表中选择想要的特效
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:05'10s` `Ctrl+左键`：复制演员
+  
+
 
 
 
