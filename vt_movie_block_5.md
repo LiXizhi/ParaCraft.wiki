@@ -47,20 +47,13 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:24'13s` 运动速度：默认值1，数值越小速度越慢
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:26'33s` 演员动作：`+`添加动作编号（`Ctrl+F1`帮助-->命令帮助-->动作编号）
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:33'09s` 通过运动速度调节演员动作
-
-
-
-
-
-
-调整：
-
-
-  
-
-
-
-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Alt+左键`：吸取颜色
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Shift+滚轮`：调节亮度
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`+/-键`：调节饱和度
-- `17'54s` 金属方块：id:50，操作同彩色方块，有反射效果
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:41'30s` 演员动作的过程和结果
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:51'21s` 每一帧的演员动作唯一确定
+`1:56'36s` 镜头和构图
+`2:03'24s` DIY物品与`/setblock`的配合
+`2:10'53s` 出生点命令
+`2:11'53s` `/sky sim`：仿真天空
+`2:12'09s` `/renderdist 96`：可视距离，默认值96，数值越大看得越远
+`2:13'26s` `/time`的应用
+`2:14'41s` `/snow 2`：下雪，数值越大下得越大，0为雪停。`/rain`同理
+`2:14'56s` `/snow`配合`/sky sim`：晴天下雪
