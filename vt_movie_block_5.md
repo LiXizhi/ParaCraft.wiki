@@ -22,18 +22,18 @@
 - `28'53s` 时间轴的缩放：在两侧输入起始时间
 - `31'07s` 时间轴精确调整：点击最下方的左右箭头
 - `33'00s` 演员数值调整
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`33'21s` 演员大小：默认值1，数值越大演员越大
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`36'18s` 演员手持：`+`添加物品id
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`33'21s` 大小：默认值1，数值越大演员越大
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`36'18s` 手持：`+`添加物品id
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`37'53s` `右键单击钥匙按钮`：锁定/解锁演员
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`38'59s` `F5`：切换第一人称视角
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`39'15s` `双击F5`：切换面向演员模式
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`39'35s` `左键单击钥匙按钮`：K帧记录演员所有状态
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`40'39s` 头部运动：左右角度，上下角度
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`48'13s` 演员转身：转身角度
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`53'58s` 演员透明度：默认值1，数值越小越透明
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`48'13s` 转身：转身角度
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`53'58s` 透明度：默认值1，数值越小越透明
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`59'31s` `/skin textures/blocks/a.png`：人物换肤
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:01'48s` `/skin 10`：系统皮肤
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:02'03s` 演员皮肤：`+`添加textures/blocks/a.png
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:02'03s` 皮肤：`+`添加textures/blocks/a.png
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:03'47s` 特效：添加演员-->`人物模型`列表中选择想要的特效
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:05'10s` `Ctrl+左键`：复制演员
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:05'38s` 添加特效：切换到模型轴上的关键帧-->设置属性-->选取特效-->K帧或修改特效名
@@ -45,10 +45,10 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:18'33s` `/show boundingbox`：显示包围盒
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:19'04s` `/hide boundingbox`：隐藏包围盒
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:24'13s` 运动速度：默认值1，数值越小速度越慢
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:26'33s` 演员动作：`+`添加动作编号（`Ctrl+F1`帮助-->命令帮助-->动作编号）
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:26'33s` 动作：`+`添加动作编号（`Ctrl+F1`帮助-->命令帮助-->动作编号）
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:33'09s` 通过运动速度调节演员动作
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:41'30s` 演员动作的过程和结果
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:51'21s` 每一帧的演员动作唯一确定
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:41'30s` 动作的过程和结果
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:51'21s` 每一帧的动作唯一确定
 - `1:56'36s` 镜头和构图
 - `2:03'24s` DIY物品与`/setblock`的配合
 - `2:10'53s` 出生点命令
