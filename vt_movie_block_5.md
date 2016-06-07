@@ -13,8 +13,7 @@
 - `11'10s` `Ctrl+左键`：复制关键帧
 - `12'23s` `Alt+左键`：单独移动关键帧
 - `12'34s` `Shift+K帧`：摄影机穿透
-- `14'46s` 子母电影方块：将母电影方块切换到子电影方块轴
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Ctrl+左键`选中子电影方块-->`+`添加关键帧
+- `14'46s` 子母电影方块：将母电影方块切换到子电影方块轴-->`Ctrl+左键`选中子电影方块-->`+`添加关键帧
 - `20'51s` 背景音乐：将母电影方块切换到背景音乐轴-->`+`添加xxx.mp3/ogg
 - `23'17s` 在母电影方块中连续查看子电影方块：右键切换到命令序列-->点击`播放/暂停`
 - `26'49s` `单击鼠标中键`：人物快行
@@ -28,7 +27,7 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`37'53s` `右键单击钥匙按钮`：锁定/解锁演员
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`38'59s` `F5`：切换第一人称视角
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`39'15s` `双击F5`：切换面向演员模式
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`39'35s` `左键单击钥匙按钮`：记录演员所有状态
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`39'35s` `左键单击钥匙按钮`：K帧记录演员所有状态
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`40'39s` 头部运动：左右角度，上下角度
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`48'13s` 演员转身：转身角度
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`53'58s` 演员透明度：默认值1，数值越小越透明
@@ -43,6 +42,11 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:10'19s` `左右键`配合点击：控制物品数量
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:11'07s` 重力：默认值18.36，数值越小越容易向上
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:12'26s` 位置：K帧记录位置-->编辑关键帧或调整时间间距
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:18'33s` `/show boundingbox`：显示包围盒
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:19'04s` `/hide boundingbox`：隐藏包围盒
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:24'13s` 运动速度：默认值1，数值越小速度越慢
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:26'33s` 演员动作：`+`添加动作编号（`Ctrl+F1`帮助-->命令帮助-->动作编号）
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:33'09s` 通过运动速度调节演员动作
 
 
 
