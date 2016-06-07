@@ -48,7 +48,7 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:26'33s` 动作：`+`添加动作编号（`Ctrl+F1`帮助-->命令帮助-->动作编号）
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:33'09s` 通过运动速度调节演员动作
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:41'30s` 动作的过程和结果
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:51'21s` 每一帧的动作唯一确定
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:51'21s` 每帧的动作唯一确定
 - `1:56'36s` 镜头和构图
 - `2:03'24s` DIY物品与`/setblock`的配合
 - `2:10'53s` 出生点命令
