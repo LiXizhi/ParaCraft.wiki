@@ -13,18 +13,5 @@
 - `06'11s` `give 2000`：获得指定id的物品
 - `06'33s` 视频输出插件的下载和安装（可跳过）
 - `07'30s` 电影导出：编辑模式-->添加2秒黑屏-->点击按钮播放电影-->点击红色录制按钮-->调整导出选项-->录制完成，打开文件
-
-
-
-- `11'22s` `/loadtemplate aaa`：加载模板aaa
-- `13'40s` `/loadtemplate -a 12 18791 70 18976 aaa`：以动画方式加载模板aaa
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`-a`：第一个参数为animation，即制作动画
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`12`：第二个参数为模板加载的时间，即12秒内
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`18791 70 18976`：第三个参数为原点坐标
-- `15'19s` `/loadtemplate -r 18791 70 18976 aaa`：清除模板aaa
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`-r`：第一个参数为remove，即清除
-- `18'43s` 镜子方块：`E键`-->`装饰`-->镜子 id:252，有反射效果，可DIY贴图
-- `21'32s` 晃动，行进的镜头效果
-- `22'42s` 演员动作与`/setblock`的配合 
-- `25'03s` `/activate 19127 70 19337`：激活坐标方块
-- `25'22s` 其他拍摄花絮 
+- `12'17s` 材质包目录：安装目录-->worlds-->BlockTextures
+- `12'37s` 早期教学视频大全（可跳过）
