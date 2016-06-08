@@ -45,7 +45,7 @@
 * [电影方块的使用](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=229)
 * [电影场景的搭建](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=232)
 * [[电影理论教学|vt_basics_of_movie_making]]
-* [DIY物品和电影导出](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=378)
+* [[电影方块教学4|vt_movie_block_4]]
 * [演员动作列表图文](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=1371)
 * [[电影方块教学5|vt_movie_block_5]]
 * [[电影方块教学6|vt_movie_block_6]]
