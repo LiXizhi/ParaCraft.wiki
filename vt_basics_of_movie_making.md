@@ -4,11 +4,11 @@
 
 [video](http://static.video.qq.com/TPout.swf?vid=e0156ebfqvt)
 
-- `00'10s` `/fov 1.04`：调整视角，默认值1.04，数值越大视角越扩张
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`00'53s` `/fov 1.5`：扩大，拉伸视角
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`06'49s` `/fov 1.04 10000`：第二个参数为视角变化的速度，速度越大变化过程越短
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`08'32s` `/fov 0.9`：缩进视角
-- `10'10s` `/savetemplate aaa`：保存模板aaa，`Alt+左键`设置模板原点
+- `00'00s` 剧本基础：
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`00'04s` 剧本六元素-->场景，人物，对话，动作，时长，镜头
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`02'02s` 剧本格局：开头，发展，结尾
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`05'39s` 剧情技巧：创造角色冲突，创造表面张力，时间限制，转折点，伏笔，关键匙
+- `07'38s` 构图：保存模板aaa，`Alt+左键`设置模板原点
 - `11'22s` `/loadtemplate aaa`：加载模板aaa
 - `13'40s` `/loadtemplate -a 12 18791 70 18976 aaa`：以动画方式加载模板aaa
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`-a`：第一个参数为animation，即制作动画
