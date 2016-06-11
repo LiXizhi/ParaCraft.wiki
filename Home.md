@@ -4,7 +4,7 @@
 --------|-------------|-----------
 [教学视频大全](VideoTutorials) | [[编程课程|ProgrammingTutorials]] | 作品是最好的自学课件
 [[电影方块教学课程|MovieBlockTutorials]] | [NPL使用手册](https://github.com/LiXizhi/NPLRuntime/wiki) | 敬请期待
-[[Paracraft使用手册|ParacraftGuideBook]] | [[CAD教学课件|CADCourses]] | 
+[[Paracraft使用手册|ParacraftGuideBook]] | [[CAD教学课件|CADCourses]] | [[NPL夏令营|NPLCodeCamp]]
 
 
 **目录**
