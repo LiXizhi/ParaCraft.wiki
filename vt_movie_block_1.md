@@ -6,9 +6,9 @@
 
 - `00'10s` 电影方块：`E键`-->`电影`-->电影方块 id:228-->`右键单击`进行编辑
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`00'29s` 在时间轴右侧输入时间：调整电影方块时长
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`01'17s` `右键单击摄影机`：切换到摄影机视角
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`06'49s` `/fov 1.04 10000`：第二个参数为视角变化的速度，速度越大变化过程越短
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`08'32s` `/fov 0.9`：缩进视角
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`00'46s` `右键单击摄影机`：切换到摄影机视角
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`01'36s` 关键帧：摄影机运行轨迹的起点和终点
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`02'00s` `左键单击钥匙按钮`：K帧，设置关键帧
 - `10'10s` `/savetemplate aaa`：保存模板aaa，`Alt+左键`设置模板原点
 - `11'22s` `/loadtemplate aaa`：加载模板aaa
 - `13'40s` `/loadtemplate -a 12 18791 70 18976 aaa`：以动画方式加载模板aaa
