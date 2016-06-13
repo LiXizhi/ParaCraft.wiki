@@ -9,6 +9,12 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`00'46s` `右键单击摄影机`：切换到摄影机视角
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`01'36s` 关键帧：摄影机运行轨迹的起点和终点
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`02'00s` `左键单击钥匙按钮`：K帧，设置关键帧
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`02'42s` `W,A,S,D键`：摄影机行走
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`02'54s` `空格键`：摄影机上升
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`02'57s` `X键`：摄影机下降
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`04'03s` `倒退按钮`：返回时间轴起点
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`04'07s` `播放按钮`：播放/暂停
+
 - `10'10s` `/savetemplate aaa`：保存模板aaa，`Alt+左键`设置模板原点
 - `11'22s` `/loadtemplate aaa`：加载模板aaa
 - `13'40s` `/loadtemplate -a 12 18791 70 18976 aaa`：以动画方式加载模板aaa
