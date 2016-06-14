@@ -14,6 +14,7 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`02'57s` `X键`：摄影机下降
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`04'03s` `倒退按钮`：返回时间轴起点
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`04'07s` `播放按钮`：播放/暂停
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`04'34s` `左键拖动关键帧`：移动关键帧
 
 - `10'10s` `/savetemplate aaa`：保存模板aaa，`Alt+左键`设置模板原点
 - `11'22s` `/loadtemplate aaa`：加载模板aaa
