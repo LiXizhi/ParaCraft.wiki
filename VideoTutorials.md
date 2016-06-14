@@ -43,6 +43,7 @@
 
 ### 电影教学：
 * [[电影方块教学1|vt_movie_block_1]]
+* [[电影方块教学2|vt_movie_block_2]]
 * [电影场景的搭建](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=232)
 * [[电影理论教学|vt_basics_of_movie_making]]
 * [[电影方块教学4|vt_movie_block_4]]
