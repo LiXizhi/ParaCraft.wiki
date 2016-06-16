@@ -4,7 +4,7 @@
 
 [video](http://static.video.qq.com/TPout.swf?vid=u01281zgxzq)
 
-- `00'39s` 录制覆盖：
+- `00'39s` 重新录制：`左键单击录制按钮/快捷键R`，从当前时刻重新录制演员动作（之前动作会被覆盖）
 - `01'51s` 早期演员大小调整（可跳过）
 - `04'51s` 时间轴以毫秒为单位，1000毫秒=1秒
 - `08'05s` 早期演员动作（可跳过）
@@ -12,7 +12,7 @@
 - `10'57s` `/gravity 1.7`：人物重力，默认值9.81，数值越小跳得越高
 - `11'28s` `Ctrl+鼠标滚轮`：缩放视角
 - `13'21s` 蒙太奇的用法：将不同的镜头剪接在一起
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`13'32s` 单击关键帧前后：
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`13'32s` 点击关键帧附近区域可选择前后一帧；蓝色标记代表最近选择的关键帧
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`14'27s` `右键单击摄影机`：切换到摄影机视角
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`01'36s` 关键帧：摄影机运行轨迹的起点和终点
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`02'00s` `左键单击钥匙按钮`：K帧，设置关键帧，快捷键`K`
