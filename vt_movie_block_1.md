@@ -26,5 +26,5 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`11'21s` 电影方块背包：切换到主角-->`设置按钮`-->进入背包，可移动演员
 - `13'07s` 电影方块的连接：`E键`-->`电影`-->按钮，中继器，红石线
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`13'33s` 按钮：id:105，启动电影方块
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`13'47s` 中继器：id:197，指示输出方向
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`13'47s` 中继器：id:197，指示信号输出方向
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`14'04s` 红石线：id:189，传递能量
