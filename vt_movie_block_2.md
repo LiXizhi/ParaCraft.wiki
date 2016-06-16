@@ -11,9 +11,9 @@
 - `10'13s` `/speedscale 0.2`：人物速度，默认值1，数值越小速度越慢
 - `10'57s` `/gravity 1.7`：人物重力，默认值9.81，数值越小跳得越高
 - `11'28s` `Ctrl+鼠标滚轮`：缩放视角
-- `13'21s` 蒙太奇的用法：
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`00'29s` 在时间轴右侧输入时间：调整电影方块时长
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`00'46s` `右键单击摄影机`：切换到摄影机视角
+- `13'21s` 蒙太奇的用法：将不同的镜头剪接在一起
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`13'32s` 单击关键帧前后：
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`14'27s` `右键单击摄影机`：切换到摄影机视角
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`01'36s` 关键帧：摄影机运行轨迹的起点和终点
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`02'00s` `左键单击钥匙按钮`：K帧，设置关键帧，快捷键`K`
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`02'42s` `W,A,S,D键`：摄影机行走
