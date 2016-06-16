@@ -42,10 +42,11 @@
 * [批量修改](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=75)
 
 ### 电影教学：
+* [电影场景的搭建](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=232)
 * [[电影方块教学1|vt_movie_block_1]]
 * [[电影方块教学2|vt_movie_block_2]]
-* [电影场景的搭建](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=232)
 * [[电影理论教学|vt_basics_of_movie_making]]
+* [[电影方块教学3|vt_movie_block_3]]
 * [[电影方块教学4|vt_movie_block_4]]
 * [演员动作列表图文](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=1371)
 * [[电影方块教学5|vt_movie_block_5]]
