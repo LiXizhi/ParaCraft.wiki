@@ -24,7 +24,7 @@
 - `33'00s` 演员数值调整
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`33'21s` 大小：默认值1，数值越大演员越大
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`36'18s` 手持：`+`添加物品id
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`37'53s` `右键单击钥匙按钮`：锁定/解锁演员
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`37'53s` `右键单击钥匙按钮`：锁定/解锁演员，快捷键`L`
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`38'59s` `F5`：切换第一人称视角
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`39'15s` `双击F5`：切换面向演员模式
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`39'35s` `左键单击钥匙按钮`：K帧记录演员所有状态
