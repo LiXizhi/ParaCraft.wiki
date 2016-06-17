@@ -1,0 +1,18 @@
+## 电影方块教学3
+
+### 电影方块教学3
+
+[video](http://static.video.qq.com/TPout.swf?vid=d0128c5rpzd)
+
+- `01'07s` 录制和查看演员创造和消除方块
+- `03'19s` 早期演员手持（可跳过）
+- `08'19s` 演员是无法触发红石信号/电路的
+- `10'10s` 在电影中批量生成/消除方块：切换到方块轴，在方块生成/消除动作前后各加一个关键帧，记录变化的状态
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`10'56s` 点击方块轴右侧`+`号，记录当前无方块的状态
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`11'13s` 创建方块
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`11'22s` 将时间轴拖至想要的位置，`Ctrl+左键`选中创建的方块，点击`+`号记录方块已生成的状态
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`11'41s` 拖动时间轴，消除部分方块，`Ctrl+左键`选中剩余方块，点击`+`号记录方块已部分消除的状态
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`12'03s` 拖动时间轴，消除全部方块，点击`+`号记录方块已全部消除的状态
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`12'20s` 返回时间轴起点，查看方块从无到生成，到部分消除，到全部消除的过程
+- `13'04s` `Ctrl+P`：退出电影播放
+  
