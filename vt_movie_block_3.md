@@ -15,4 +15,3 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`12'03s` 拖动时间轴，消除全部方块，点击`+`号记录方块已全部消除的状态
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`12'20s` 返回时间轴起点，查看方块从无到生成，到部分消除，到全部消除的过程
 - `13'04s` `Ctrl+P`：退出电影播放
-  
