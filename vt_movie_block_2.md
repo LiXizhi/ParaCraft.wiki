@@ -19,7 +19,7 @@
 - `17'19s` `Ctrl+Z`：撤销操作
 - `17'33s` `Ctrl+Y`：恢复操作
 - `18'04s` 添加时间：切换到时间轴
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`18'50s` `time -1/1`：午夜；数值范围[-1,1]，0为正午，-0.5为黎明，0.5为黄昏
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`18'50s` `time [-1,1]`：调节当前时间。-1或1为午夜，0为正午，-0.5为黎明，0.5为黄昏
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`19'07s` 点击时间轴右侧`+`号，添加当前时间
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`19'41s` 可添加多个时间，实现昼夜变换
 - `21'37s` 添加字幕：切换到文字轴
@@ -27,6 +27,6 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`22'33s` 可添加多段字幕
 - `24'41s` 告示牌：记录电影信息
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`E键`-->`电影`-->告示牌 id:211
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->并排放置三个，`右键单击`编辑中间的告示牌，文字会在三个上居中显示
-- `26'27s` 早期电影实战教学（可跳过）
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->并排放置三个，`右键单击`编辑中间的告示牌，文字会自动延伸到左右两个告示牌
+- `26'27s` 早期电影实例教学（可跳过）
 - `37'18s` 电影方块功能框中的命令序列：记录字幕，时间等
