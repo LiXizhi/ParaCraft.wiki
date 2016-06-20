@@ -2,7 +2,7 @@
 
 ### Bmax与骨骼系统教学
 
-[video](http://static.video.qq.com/TPout.swf?vid=m0157t7jdgx)
+[video](http://static.video.qq.com/TPout.swf?vid=s0307ngu8tp)
 
 - `00'11s` Bmax：Block Max 方块模型，用来制作精致的静态和动态道具
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`00'19s` 先用彩色方块搭建所需道具，大小不超过64*64*64
