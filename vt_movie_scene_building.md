@@ -16,6 +16,6 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`18'05s` `Ctrl+左键`选取区域-->`删除按钮`-->删除该区域
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`21'30s` `Ctrl+Z`：撤销
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`29'07s` `Ctrl+左键`选中区域-->`Ctrl+C`复制该区域-->在新位置`Ctrl+V`粘贴区域
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`30'11s` `Ctrl+左键`选取区域-->`模板按钮`-->保存模板
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`30'11s` `Ctrl+左键`选取区域-->`保存`-->存为模板
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`30'38s` `Shift+Alt+右键`：批量换色
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`31'07s` `/replace -all 133 27 50`：相邻或不相邻的相同方块批量换色
