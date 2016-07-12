@@ -35,3 +35,4 @@ change sky model or its textures
 ```
 
 <!-- END_AUTOGEN-->
+/sky -tex 000.jpg 此命令为引用地图文件中的天空素材图片。
