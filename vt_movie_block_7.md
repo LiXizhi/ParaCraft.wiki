@@ -28,8 +28,8 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`20'16s` 在父链接的模式下，调整演员A的位置和旋转，可做局部动画
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`21'05s` 演员A不会随演员B放缩，需到自己的大小轴进行放缩
 - `23'58s` `快捷键2,2`：切换到骨骼位移
-
-
+- `26'24s` `快捷键4`：切换到骨骼放缩，可在x,y,z三个方向上分别放缩，影响子骨骼
+- `28'26s` 摄影机360度旋转：
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`32'45s` 若要手持道具随手部一起运动，则道具相对于手部的位置要保持不变
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`34'30s` 在调整模型位置，大小和三轴旋转等之前，要先将时间轴拖动到正确的位置
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`35'57s` `/hide`：隐藏当前控制的人或物
