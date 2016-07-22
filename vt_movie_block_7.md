@@ -22,10 +22,10 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`16'47s` 添加演员A和B
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`17'02s` 选择演员B的骨骼，即要跟随的骨骼
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`17'27s` 切换到演员A的`父链接`轴-->`+`添加演员A需要跟随的父骨骼名称（系统默认为最近一次选择的骨骼）-->演员A自动来到演员B的指定骨骼-->可通过`红绿蓝箭头和圆环`调整演员A的相对位置和旋转
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`18'22s` `Esc键`退出当前关节的专属骨骼，回到全身骨骼
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`22'52s` 在头部骨骼的初始位置K帧，可防止头部受编号动作的影响
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`26'50s` 演员在不同的骨骼关键帧之间平滑地运动
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`27'59s` 在某关节的专属骨骼轴上复制关键帧，只是复制了当前关节的骨骼状态
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`18'22s` 设置演员B的骨骼动作
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`19'05s` 拖动时间轴，演员A自动跟随演员B的骨骼一起运动
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`19'27s` 微调演员B的骨骼动作，演员A的位置和旋转也会自动随之调整
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`20'16s` 在父链接的模式下，调整演员A的位置和旋转，可做局部动画
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`29'42s` 在全身骨骼轴上复制关键帧，则是复制了当前所有骨骼的状态
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`32'45s` 若要手持道具随手部一起运动，则道具相对于手部的位置要保持不变
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`34'30s` 在调整模型位置，大小和三轴旋转等之前，要先将时间轴拖动到正确的位置
