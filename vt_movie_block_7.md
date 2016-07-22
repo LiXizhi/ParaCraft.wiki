@@ -7,22 +7,22 @@
 - `00'25s` 全选建筑模型：
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`00'35s` `Ctrl+左键`选中建筑底部任一方块-->`全选按钮/Ctrl+A`：选中上方全部连通的方块
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`01'07s` `Ctrl+Shift+左键`：切换到单选，选中不相连的方块
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`01'30s` 全选后，直接拖动建筑上的红绿蓝箭头，移动建筑模型
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`01'30s` 全选后，直接拖动建筑上的`红绿蓝箭头`，移动建筑模型
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`02'51s` `Ctrl+Alt+左键`：过滤选中同种方块
 - `03'40s` 骨骼方块的原理与应用：
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`03'59s` `E键`-->`右键单击`骨骼方块-->进入该方块的详细帮助网页
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`04'06s` 骨骼的基本原理
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`05'27s` 骨骼实例解析：从任何一个子骨骼出发，沿着尖头的方向，依次指向父骨骼，最终指向根骨骼
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`06'34s` 当父子骨骼不在同一直线上，使用中间骨骼进行连接
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`08'13s` `Ctrl+左键`复制演员-->调整新演员位置-->`设置属性`-->取名字，用来区分演员
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`09'05s` 将新演员切换到模型轴-->`右键`编辑关键帧-->修改模型名字，更换模型
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`11'24s` 模型位置，大小和三轴旋转等也可通过编辑数值来调整
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`14'36s` 演员头部运动也可通过拖动`红蓝圆环`来调整
-- `15'13s` 人物骨骼与表情：
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`15'13s` `快捷键1,1`切换到骨骼轴（绿色提示为全身骨骼）-->点击`骨骼关节`，出现该关节的三轴旋转圆环（绿色提示为该关节的名字，表示进入了该关节的`专属骨骼轴`）-->拖动`红绿蓝圆环`调整骨骼旋转角度
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`16'18s` 优先调整后背`Spine`的骨骼，调整后会在四肢骨骼轴上留下关键帧
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`19'11s` 点击`手臂末端关节`-->使用反向动力学来调整骨骼，通过调整骨骼末端的位置，自动计算上面两根骨骼的旋转。拖动`蓝色箭头`，大臂和小臂一起联动，相当于调整了大臂和小臂的两套圆环，会自动在大臂和小臂的骨骼轴上生成帧，在反向动力学本身的骨骼轴上没有生成帧
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`21'24s` `Esc键`退出当前关节的专属骨骼，回到全身骨骼
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`08'44s` 在电影方块中，骨骼方块变为模型的骨骼截点。根骨骼影响所有子骨骼和整个模型，父骨骼只会影响后面的子骨骼和部分模型
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`11'27s` 骨骼修改后，电影方块中的模型会失效，需重新添加
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`12'17s` 骨骼控制的方块，需要全部与骨骼方块相连。不相连的方块需用蜘蛛网连接
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`14'13s` 骨骼方块之间也可不用方块相连，只要在同一条直线上即可
+- `16'23s` 手部跟随：演员A自动跟随演员B的指定骨骼位移和旋转
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`16'47s` 添加演员A和B
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`17'02s` 选择演员B的骨骼，即要跟随的骨骼
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`17'27s` 切换到演员A的`父链接`轴-->`+`添加演员A需要跟随的父骨骼名称（系统默认为最近一次选择的骨骼）-->演员A自动来到演员B的指定骨骼-->可通过`红绿蓝箭头和圆环`调整演员A的相对位置和旋转
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`18'22s` `Esc键`退出当前关节的专属骨骼，回到全身骨骼
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`22'52s` 在头部骨骼的初始位置K帧，可防止头部受编号动作的影响
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`26'50s` 演员在不同的骨骼关键帧之间平滑地运动
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`27'59s` 在某关节的专属骨骼轴上复制关键帧，只是复制了当前关节的骨骼状态
