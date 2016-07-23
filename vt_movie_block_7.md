@@ -38,14 +38,17 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`33'26s` `左键单击`电影方块功能框中的空位-->点击`图层`-->`右键单击`切换到图层
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`33'49s` 切换到文字轴-->`+`添加文字
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`34'21s` `快捷键2`切换到位置轴-->拖动`红绿蓝箭头`调整位置
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`34'31s` `快捷键3`切换到转身轴-->拖动`蓝色箭头`调整转身
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`34'31s` `快捷键3`切换到转身轴-->拖动`蓝色圆环`调整转身
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`34'36s` `快捷键4`切换到大小轴-->拖动`红绿蓝箭头`调整大小
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`34'42s` 切换到颜色轴-->`+`添加RGB颜色，#ffffff为白色，#000000为黑色
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`36'03s` `快捷键3,3`切换到三轴旋转-->拖动`红绿蓝圆环`调整旋转
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`36'46s` 切换到文字轴-->`+`添加空格空帧，字幕消失
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`37'41s` 切换到透明度轴-->`+`添加`0`透明，`1`不透明
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`38'21s` 切换到代码轴-->`+`添加`0`透明，`1`不透明
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`38'21s` 切换到代码轴
+                                                          -->`+`添加`color("#ff0000")`,`text("hello")`等渲染代码
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`39'33s` 切换到代码轴-->`+`添加`color("#ff0000")`,`text("hello")`等渲染代码
 
+`image`等渲染代码
 - `57'20s` `/hide player`：隐藏主角
 - `57'33s` `/show player`：显示主角
 - `58'56s` `/setblock 17956 11 18712 50 2439`：通过`/setblock`生成带有颜色的金属方块
