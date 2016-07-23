@@ -29,16 +29,15 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`21'05s` 演员A不会随演员B放缩，需到自己的大小轴进行放缩
 - `23'58s` `快捷键2,2`：切换到骨骼位移
 - `26'24s` `快捷键4`：切换到骨骼放缩，可在x,y,z三个方向上分别放缩，影响子骨骼
-- `28'26s` 摄影机360度旋转：
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`32'45s` 若要手持道具随手部一起运动，则道具相对于手部的位置要保持不变
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`34'30s` 在调整模型位置，大小和三轴旋转等之前，要先将时间轴拖动到正确的位置
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`35'57s` `/hide`：隐藏当前控制的人或物
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`36'37s` 点击`嘴部关节`（`眼部关节`同理）-->`快捷键2,2`切换到骨骼位移-->K帧记录初始骨骼-->拖动时间轴-->拖动`红绿蓝箭头`调整嘴部骨骼
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`38'10s` 若骨骼轴初始位置无关键帧，在中途位置K帧，初始位置会自动生成相同的关键帧
-- `41'18s` 动态道具的制作与使用：
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`41'33s` `E键`-->`电影`-->骨骼方块 id:253
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`41'57s` 每个骨骼方块可以控制与它相连的方块，尖头的一端除外；被控制的方块默认不动
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`42'43s` `Ctrl+右键`选中骨骼方块-->骨骼方块之间出现红色连线-->`右键单击`骨骼方块中心的圆圈-->进入该骨骼方块的背包-->输入特定的骨骼名字，如`wheel`-->点击任意位置退出骨骼选择
+- `28'26s` 摄影机的位移和旋转：在摄影机的视角上，
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`28'29s` `快捷键4`：切换到摄影机大小，拖动`红绿蓝箭头`调整
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`29'18s` `快捷键2`：切换到摄影机位置，拖动`红绿蓝箭头`调整
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`29'41s` `快捷键3`：切换到摄影机三轴旋转，拖动`红绿蓝圆环`，实现摄影机的360度旋转  
+- `30'31s` `/fog -color 1 1 1`：雾的颜色，默认RGB颜色1 1 1为白色，在非仿真天空下使用
+- `32'49s` 图层字幕：以任意大小，角度，颜色，位置显示在电影方块中
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`33'26s` `左键单击`电影方块功能框中的空位-->点击`图层`-->`右键单击`切换到图层
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`33'49s` 切换到文字轴-->`+`添加文字
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`34'21s` `快捷键2`切换到位置轴-->拖动`红绿蓝箭头`调整位置
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`43'20s` 将整个道具（包括其中的骨骼方块）选中，存为bmax模型
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`44'05s` 将模型添加至电影方块，并移动到场景中
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`45'25s` `快捷键1`切换到动作轴-->添加动作编号`4`（走路）-->`wheel`骨骼会带动模型转起来
