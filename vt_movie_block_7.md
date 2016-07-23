@@ -45,13 +45,8 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`36'46s` 切换到文字轴-->`+`添加空格空帧，字幕消失
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`37'41s` 切换到透明度轴-->`+`添加`0`透明，`1`不透明
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`38'21s` 切换到代码轴
-                                                          -->`+`添加`color("#ff0000")`,`text("hello")`等渲染代码
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`39'33s` 切换到代码轴-->`+`添加`color("#ff0000")`,`text("hello")`等渲染代码
-
-`image`等渲染代码
-- `57'20s` `/hide player`：隐藏主角
-- `57'33s` `/show player`：显示主角
-- `58'56s` `/setblock 17956 11 18712 50 2439`：通过`/setblock`生成带有颜色的金属方块
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`50`：金属方块id
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`2439`：颜色数值，可在`F3键`下找到
-- `1:00'08s` `/setblock`等命令使用的是方块坐标，演员位置使用的是实数坐标，可在`F3键`下查看
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`38'38s` `+`添加颜色`color("#ff0000")`，文字`text("hello")`等渲染代码
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`39'33s` `+`添加文字代码`text("line2",0,16)`
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`40'36s` `+`添加图片代码`image("1.png",300,200)`（世界文件夹下，鼠标移至图片，可见图片尺寸）
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`42'01s` 图层字幕可用`Ctrl+左键`复制，可保存空格缩进
+- `43'13s` 通过在母电影方块中手工输入/修改子电影方块坐标，快速批量添加子电影方块
