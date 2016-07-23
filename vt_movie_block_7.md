@@ -50,3 +50,4 @@
      - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`40'36s` `+`添加图片代码`image("1.png",300,200)`（世界文件夹下，鼠标移至图片，可见图片尺寸）
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`42'01s` 图层字幕可用`Ctrl+左键`复制，可保存空格缩进
 - `43'13s` 通过在母电影方块中手工输入/修改子电影方块坐标，快速批量添加子电影方块
+- `47'23s` 使用32位Paracraft程序时，如果编辑次数很多，建议重启客户端，防止内存不足引起死机
