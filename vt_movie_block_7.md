@@ -10,8 +10,8 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`01'30s` 全选后，直接拖动建筑上的`红绿蓝箭头`，移动建筑模型
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`02'51s` `Ctrl+Alt+左键`：过滤选中同种方块
 - `03'40s` 骨骼方块的原理与应用：
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`03'59s` `E键`-->`右键单击`骨骼方块-->进入它的详细[帮助网页](item_MovieClip)
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`04'06s` [骨骼的基本原理](item_MovieClip)
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`03'59s` `E键`-->`右键单击`骨骼方块-->进入它的详细帮助网页
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`04'06s` [骨骼的基本原理](item_Bone)
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`05'27s` 骨骼实例解析（风筝，狗链，自行车）：
      - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`05'33s` 从任何一个子骨骼出发，沿着尖头的方向，依次指向父骨骼，最终指向根骨骼
      - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`06'34s` 当父子骨骼不在同一直线上时，可添加中间骨骼进行连接
@@ -35,17 +35,15 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`29'18s` `快捷键2`：切换到摄影机位置，拖动`红绿蓝箭头`调整
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`29'41s` `快捷键3`：切换到摄影机三轴旋转，拖动`红绿蓝圆环`，实现摄影机的360度旋转  
 - `30'31s` `/fog -color 1 1 1`：雾的颜色，默认RGB颜色1 1 1为白色，在非仿真天空下使用
-- `32'49s` 图层字幕：以任意大小，角度，颜色，位置显示在电影方块中
+- `32'49s` 图层字幕：以任意大小，角度，颜色，位置显示在电影中
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`33'26s` `左键单击`电影方块功能框中的空位-->点击`图层`-->`右键单击`切换到图层
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`33'49s` 切换到文字轴-->`+`添加文字
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`34'21s` `快捷键2`切换到位置轴-->拖动`红绿蓝箭头`调整位置
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`34'31s` `快捷键3`切换到转身轴-->拖动`蓝色圆环`调整转身
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`34'36s` `快捷键4`切换到大小轴-->拖动`红绿蓝箭头`调整大小
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`34'21s` `快捷键2,3,4`分别切换到位置，转身，大小-->拖动`红绿蓝箭头/圆环`调整
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`34'42s` 切换到颜色轴-->`+`添加RGB颜色，#ffffff为白色，#000000为黑色
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`36'03s` `快捷键3,3`切换到三轴旋转-->拖动`红绿蓝圆环`调整旋转
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`36'03s` `快捷键3,3`切换到三轴旋转-->拖动`红绿蓝圆环`调整
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`36'46s` 切换到文字轴-->`+`添加空格空帧，字幕消失
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`37'41s` 切换到透明度轴-->`+`添加`0`透明，`1`不透明
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`38'21s` 切换到代码轴
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`38'21s` 切换到代码轴：
      - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`38'38s` `+`添加颜色`color("#ff0000")`，文字`text("hello")`等渲染代码
      - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`39'33s` `+`添加文字代码`text("line2",0,16)`
      - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`40'36s` `+`添加图片代码`image("1.png",300,200)`（世界文件夹下，鼠标移至图片，可见图片尺寸）
