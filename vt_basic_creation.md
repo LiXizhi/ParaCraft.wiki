@@ -23,7 +23,7 @@
 - `12'04s` `Ctrl+左键`：选取区域
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`红绿蓝箭头`：移动，旋转
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`+/-键`：向上/下延伸
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`保存按钮`：存为template模板
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`保存按钮`：存为template模板（全局模板可在多个世界中共享使用，本地模板则保留在当前世界所在目录）
 - `13'00s` 调用模板：`E键`-->`模板`-->全局模板
 - `13'25s` `Tab键`：到正上方一层
 - `13'41s` `Shift+Tab键`：到正下方一层
