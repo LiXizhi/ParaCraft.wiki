@@ -39,7 +39,7 @@
 * [Clone](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=122)
 * [Compareblocks](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=125)
 * [[Loadtemplate|vt_loadtemplate]]
-* [批量修改](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=75)
+* [[批量修改|vt_batch_editing]]
 
 ### 电影教学：
 * [[电影场景教学|vt_movie_scene_building]]
