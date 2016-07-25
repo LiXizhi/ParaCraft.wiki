@@ -41,7 +41,7 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`45'25s` `快捷键1`切换到动作轴-->添加动作编号`4`（走路）-->`wheel`骨骼会带动模型转起来
 - `57'20s` `/hide player`：隐藏主角
 - `57'33s` `/show player`：显示主角
-- `58'56s` `/setblock 17956 11 18712 50 2439`：通过`/setblock`生成带有颜色的金属方块
+- `58'56s` `/setblock 17956 11 18712 50 2439`：通过`/setblock`命令生成带有颜色的金属方块
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`17956 11 18712`：位置坐标
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`50`：金属方块id
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`2439`：颜色数值，可在`F3键`下找到
