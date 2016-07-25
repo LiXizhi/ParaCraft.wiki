@@ -13,12 +13,12 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`03'59s` `E键`-->`右键单击`骨骼方块-->进入它的详细帮助网页
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`04'06s` [骨骼的基本原理](item_Bone)
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`05'27s` 骨骼实例解析（风筝，狗链，自行车）：
-     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`05'33s` 从任何一个子骨骼出发，沿着尖头的方向，依次指向父骨骼，最终指向根骨骼
-     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`06'34s` 当父子骨骼不在同一直线上时，可添加中间骨骼进行连接
-     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`08'44s` 在电影方块中，骨骼方块变为模型的骨骼结点。根骨骼影响所有子骨骼和整个模型，父骨骼只会影响后面的子骨骼和后面的模型
-     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`11'27s` 骨骼修改后，电影方块中的模型会失效，需重新添加
-     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`12'17s` 骨骼控制的方块，需要全部与骨骼方块相连。不相连的方块需用蜘蛛网连接
-     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`14'13s` 骨骼方块之间无需用方块相连，只要在同一条直线上即可
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`05'33s` 从任何一个子骨骼出发，沿着尖头的方向，依次指向父骨骼，最终指向根骨骼
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`06'34s` 当父子骨骼不在同一直线上时，可添加中间骨骼进行连接
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`08'44s` 在电影方块中，骨骼方块变为模型的骨骼结点。根骨骼影响所有子骨骼和整个模型，父骨骼只会影响后面的子骨骼和后面的模型
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`11'27s` 骨骼修改后，电影方块中的模型会失效，需重新添加
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`12'17s` 骨骼控制的方块，需要全部与骨骼方块相连。不相连的方块需用蜘蛛网连接
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`14'13s` 骨骼方块之间无需用方块相连，只要在同一条直线上即可
 - `16'23s` 手部跟随：演员A自动跟随演员B的指定骨骼位移和旋转
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`16'47s` 添加演员A和B
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`17'02s` 选择演员B的骨骼，即要跟随的骨骼
@@ -44,9 +44,9 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`36'46s` 切换到文字轴-->`+`添加空格空帧，字幕消失
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`37'41s` 切换到透明度轴-->`+`添加`0`透明，`1`不透明
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`38'21s` 切换到代码轴：
-     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`38'38s` `+`添加颜色`color("#ff0000")`，文字`text("hello")`等渲染代码
-     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`39'33s` `+`添加文字代码`text("line2",0,16)`
-     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`40'36s` `+`添加图片代码`image("1.png",300,200)`（世界文件夹下，鼠标移至图片，可见图片尺寸）
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`38'38s` `+`添加颜色`color("#ff0000")`，文字`text("hello")`等渲染代码
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`39'33s` `+`添加文字代码`text("line2",0,16)`
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`40'36s` `+`添加图片代码`image("1.png",300,200)`（世界文件夹下，鼠标移至图片，可见图片尺寸）
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`42'01s` 图层字幕可用`Ctrl+左键`复制，可保存空格缩进
 - `43'13s` 通过在母电影方块中手工输入/修改子电影方块坐标，快速批量添加子电影方块
 - `47'23s` 使用32位Paracraft程序时，如果编辑次数很多，建议重启客户端，防止内存不足引起死机
