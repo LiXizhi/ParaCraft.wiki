@@ -28,8 +28,8 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`38'59s` `F5`：切换第一人称视角
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`39'15s` `双击F5`：切换面向演员模式
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`39'35s` `左键单击钥匙按钮`：K帧记录演员所有状态
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`40'39s` 头部运动：左右角度，上下角度
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`48'13s` 转身：转身角度
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`40'39s` 头部运动：左右角度[-1.57, 1.57]，上下角度[-1.57, 1.57]
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`48'13s` 转身：转身角度[-3.14, 3.14]
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`53'58s` 透明度：默认值1，数值越小越透明
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`59'31s` `/skin textures/blocks/a.png`：人物换肤
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:01'48s` `/skin 10`：系统皮肤
