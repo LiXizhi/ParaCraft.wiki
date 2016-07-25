@@ -1,6 +1,6 @@
-## 相册
+## 相册教学
 
-### 相册
+### 相册教学
 
 [video](http://static.video.qq.com/TPout.swf?vid=k01289a0tkc)
 
