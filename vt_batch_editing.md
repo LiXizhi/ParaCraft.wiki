@@ -1,8 +1,8 @@
-## 批量修改命令教学
+## 批量编辑命令教学
 
-### 批量修改命令教学
+### 批量编辑命令教学
 
-[video](http://static.video.qq.com/TPout.swf?vid=t0316phde1k)
+[video](http://static.video.qq.com/TPout.swf?vid=v031640n3i6)
 
 - `00'12s` `E键`-->`装饰`-->相册 id:218
 - `00'34s` `Esc键`-->点击世界名-->进入世界目录-->放入所需图片a.jpg
@@ -14,4 +14,4 @@
 
 
 #### References
-- [批量修改](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=75)
+- [批量编辑](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=75)
