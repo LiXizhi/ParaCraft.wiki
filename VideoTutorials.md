@@ -36,7 +36,7 @@
 ### 命令行：
 * [Tip（计时器）](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=99)
 * [Setblock](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=77)
-* [Clone](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=122)
+* [[Clone|vt_clone]]
 * [[Compareblocks|vt_compareblocks]]
 * [[Loadtemplate|vt_loadtemplate]]
 * [[批量编辑|vt_batch_editing]]
