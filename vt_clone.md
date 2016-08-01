@@ -2,7 +2,7 @@
 
 ### Clone命令教学
 
-[video](http://static.video.qq.com/TPout.swf?vid=j0316i5ks93)
+[video](http://static.video.qq.com/TPout.swf?vid=r0317hrgzk8)
 
 - `00'12s` `E键`-->`装饰`-->相册 id:218
 - `00'34s` `Esc键`-->点击世界名-->进入世界目录-->放入所需图片a.jpg
