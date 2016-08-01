@@ -34,8 +34,8 @@
 * [主角传送和视角](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=89)
 
 ### 命令行：
-* [Tip（计时器）](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=99)
-* [Setblock](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=77)
+* [[Tip|vt_tip]]
+* [[Setblock|vt_setblock]]
 * [[Clone|vt_clone]]
 * [[Compareblocks|vt_compareblocks]]
 * [[Loadtemplate|vt_loadtemplate]]
