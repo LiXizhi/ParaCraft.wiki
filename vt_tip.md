@@ -17,10 +17,12 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`29'07s` `Ctrl+左键`选取区域-->`Ctrl+C`复制该区域-->在新位置`Ctrl+V`粘贴区域
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`30'11s` `Ctrl+左键`选取区域-->`保存`-->存为模板
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`30'38s` `Shift+Alt+右键`：批量换色
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`00'23s` 替换区域内指定类型的所有方块：`/replace -all`命令举例
-     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/replace -all 133 27 50`：在半径50的范围内，将133白色羊毛换成27黄色羊毛，方块相邻
-     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/replace -all 93 137 50`：在半径50的范围内，将93浅绿羊毛换成137深绿羊毛，方块不相邻
-     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/replace -all 17 0 50`：在半径50的范围内，将17冰换成0空气，方块消失
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`00'23s` 多行显示：
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t 1 /tip 3`：在第1秒显示`3`
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t 1 /tip 3`：在第1秒显示`3`
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t 1 /tip 3`：在第1秒显示`3`
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t 1 /tip 3`：在第1秒显示`3`
+     
 
 创意空间计时器初级教学：3, 2, 1, Start!（命令行：/t ~1 /tip -a 2）
 
