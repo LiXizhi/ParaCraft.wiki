@@ -23,10 +23,5 @@
 
 创意空间计时器初级教学：3, 2, 1, Start!（命令行：/t ~1 /tip -a 2）
 
-
-
-
-
-
 #### References
 - [Tip](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=99)
