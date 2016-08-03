@@ -10,8 +10,8 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/replace -all 86 92 50`：在半径50的范围内，将86橡树叶换成92樱花
 - `03'53s` 大面积表层填充，修复地表：`/fill`
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->黄框选中想要的方块
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->Ctrl+左键选取边缘
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->输入/fill命令，使用手中方块填充
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Ctrl+左键`选取边缘
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->输入`/fill`命令，使用手中方块填充
 - `05'45s` 删除当前人物高度以下的地形，修整地图边界：`/del -below 半径`
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->慎用，命令不可逆。建议提前复制世界
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/del -below 30`：将人物下方，半径30以内的所有方块删除
