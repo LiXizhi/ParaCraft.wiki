@@ -16,7 +16,7 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->慎用，命令不可逆。建议提前复制世界
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/del -below 30`：将人物下方，半径30以内的所有方块删除
 - `08'00s` 删除大量水：`/setblock 区域坐标 0/id`
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->F3键-->`Ctrl+左键`选取区域-->`Ctrl+T`复制区域坐标
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`F3键`-->`Ctrl+左键`选取区域-->`Ctrl+T`复制区域坐标
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/setblock 20423 59 19384 (15 4 31) 0`：删除区域内所有水
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/setblock 20423 59 19384 (15 4 31) 62`：将区域内所有方块替换为草方块
 - `10'13s` `Alt+左键`：吸取材质
