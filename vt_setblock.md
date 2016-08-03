@@ -4,12 +4,16 @@
 
 [video](http://static.video.qq.com/TPout.swf?vid=l0317vwnej9)
 
-- `00'16s` `/setblock`命令用来在指定位置生成和消除方块
+- `00'16s` `/setblock x y z id`：在指定位置生成和消除方块：
 - `00'49s` 绝对坐标：`F3键`-->`Ctrl+左键`选取区域/鼠标移至单块位置-->`Ctrl+T`复制绝对坐标
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`00'49s` 绝对坐标：
-     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->-->`/setblock 19260 63 19134(2 0 1) 27`-->在该区域生成黄色羊毛
-     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->鼠标黑框移至想要的位置-->`Ctrl+T`复制该位置的绝对坐标-->`/setblock 19263 64 19136 23`-->在该位置生成红色羊毛
-     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/setblock x y z 0`：消除方块
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/setblock 19260 63 19134 (2 0 1) 27`：在该区域生成黄色羊毛
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/setblock 19263 64 19136 23`：在该位置生成红色羊毛
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/setblock x y z 0`：在绝对位置消除方块
+- `06'14s` 相对坐标：`F3键`-->`右键单击`命令方块-->`Ctrl+左键`选取区域/鼠标移至单块位置-->`Ctrl+R`复制相对坐标（相对于命令方块）
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/setblock ~-3 ~-1 ~1 (2 0 1) 27`：在相对区域生成黄色羊毛
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/setblock ~0 ~0 ~3 23`：在相对位置生成红色羊毛
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/setblock ~x ~y ~z 0`：在相对位置消除方块 
+  
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`06'14s` 相对坐标： 
 
 - `00'34s` `Esc键`-->点击世界名-->进入世界目录-->放入所需图片a.jpg
