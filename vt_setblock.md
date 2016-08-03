@@ -4,7 +4,7 @@
 
 [video](http://static.video.qq.com/TPout.swf?vid=l0317vwnej9)
 
-- `00'16s` `/setblock x y z id`：在指定位置生成和消除方块：
+- `00'16s` `/setblock x y z id`：在指定位置生成和消除方块
 - `00'49s` 绝对坐标：`F3键`-->`Ctrl+左键`选取区域/鼠标移至单块位置-->`Ctrl+T`复制绝对坐标
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/setblock 19260 63 19134 (2 0 1) 27`：在该区域生成黄色羊毛
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/setblock 19263 64 19136 23`：在该位置生成红色羊毛
