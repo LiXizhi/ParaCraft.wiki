@@ -4,9 +4,41 @@
 
 [video](http://static.video.qq.com/TPout.swf?vid=l0317vwnej9)
 
-- `00'12s` `E键`-->`装饰`-->相册 id:218
+- `00'16s` `/setblock`命令可以生成和消除方块：`/setblock x y z id （朝向）`
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`00'49s` 绝对坐标：
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`F3键`-->`Ctrl+左键`选取要控制的区域-->`Ctrl+T`复制该区域的绝对坐标-->`/setblock 19260 63 19134(2 0 1) 27`-->在该区域生成黄色羊毛
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->鼠标黑框移至想要的位置-->`Ctrl+T`复制该位置的绝对坐标-->`/setblock 19263 64 19136 23`-->在该位置生成红色羊毛
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/setblock x y z 0`：消除方块
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`06'14s` 相对坐标： 
+
 - `00'34s` `Esc键`-->点击世界名-->进入世界目录-->放入所需图片a.jpg
 - `01'17s` `右键单击`相册-->输入图片名a.jpg
+
+## Tip命令教学
+
+### Tip命令教学
+
+[video](http://static.video.qq.com/TPout.swf?vid=d03176m9zfl)
+
+- `00'02s` 用`/tip`提示命令实现倒计时显示：3, 2, 1, Start! `/t 1 /tip 3`
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`00'23s` 多行显示：
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t 1 /tip 3`：第1秒显示`3`
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t ~1 /tip 2`：过1秒显示`2`
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t ~1 /tip 1`：过1秒显示`1`
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t ~1 /tip Start!`：过1秒显示`Start!`
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t ~2 /tip`：显示结束
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`02'18s` 单行替换`/tip -a`：
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t 1 /tip -a 3`：第1秒显示`3`
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t ~1 /tip -a 2`：过1秒替换显示`2`
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t ~1 /tip -a 1`：过1秒替换显示`1`
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t ~1 /tip -a Start!`：过1秒替换显示`Start!`
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t ~2 /tip -a`：过2秒显示结束
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`04'06s` 同时显示`/tip -b`：在`/tip -a`的基础上添加
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t 1 /tip -b this is a game`：第1秒同时显示`this is a game`
+     - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t ~0.1 /tip -b`：过0.1秒显示结束   
+
+#### References
+- [Tip](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=99)
 
 
 创意空间setblock命令教学：
