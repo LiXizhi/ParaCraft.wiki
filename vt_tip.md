@@ -20,6 +20,5 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`04'06s` 同时显示`/tip -b`：在`/tip -a`的基础上添加
      - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t 1 /tip -b this is a game`：第1秒同时显示`this is a game`
      - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t ~0.1 /tip -b`：过0.1秒显示结束   
-
 #### References
 - [Tip](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=99)
