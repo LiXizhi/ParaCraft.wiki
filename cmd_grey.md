@@ -16,5 +16,5 @@ turn grey effect on and off
 
 <!-- END_AUTOGEN-->
 打开或关闭灰色画面效果。
-如：/grey 1.2 1.2 0.9（不同数值表示不同灰度）
+如：/grey 1.2 1.2 0.9（不同数值表示不同灰度）参数值都以RGB为基准。
 /grey 关闭灰度
