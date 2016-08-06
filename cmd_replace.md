@@ -15,3 +15,7 @@ if block_id is omitted, it will be the current block in hand.
 ```
 
 <!-- END_AUTOGEN-->
+
+批量替换方块
+
+> 点击观看[批量编辑教学视频](vt_batch_editing)
