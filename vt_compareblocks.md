@@ -17,4 +17,5 @@
 - `08'08s` 红石电路密码墙对比举例讲解
 
 #### References
-- [Compareblocks](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=125)
+- [`/compareblocks`命令参考手册](cmd_compareblocks)
+- [`/compareblocks`命令论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=125)
