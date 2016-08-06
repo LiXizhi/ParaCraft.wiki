@@ -10,4 +10,5 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/loadtemplate 19525 80 19426 paifang`：生成模板
 
 #### References
-- [Loadtemplate](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=129)
+- [`/loadtemplate`命令参考手册](cmd_loadtemplate)
+- [`/loadtemplate`命令论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=129)
