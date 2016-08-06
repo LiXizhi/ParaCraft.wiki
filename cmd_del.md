@@ -19,3 +19,5 @@ e.g. whether terrain blocks are auto generated when deleting blocks.
 
 <!-- END_AUTOGEN-->
 删除选择的方块。
+
+> 点击观看[批量编辑教学视频](vt_batch_editing)
