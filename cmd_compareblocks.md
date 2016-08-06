@@ -14,3 +14,5 @@
 
 <!-- END_AUTOGEN-->
 对比两个区域内的方块位置，显示结果是否相等。
+
+> 点击观看[compareblocks命令教学视频](vt_compareblocks)
