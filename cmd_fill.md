@@ -15,3 +15,5 @@ if block_id is omitted, it will be the current block in hand.
 
 <!-- END_AUTOGEN-->
 填充指定ID号的方块。
+
+> 点击观看[批量编辑教学视频](vt_batch_editing)
