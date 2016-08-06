@@ -23,3 +23,5 @@ default name is "default"
 
 <!-- END_AUTOGEN-->
 加载模板到指定的位置。
+
+> 点击观看[loadtemplate命令教学视频](vt_loadtemplate)
