@@ -22,3 +22,7 @@
      - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/replace -all 133 27 50`：在半径50的范围内，将133白色羊毛换成27黄色羊毛，方块相邻
      - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/replace -all 93 137 50`：在半径50的范围内，将93浅绿羊毛换成137深绿羊毛，方块不相邻
      - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/replace -all 17 0 50`：在半径50的范围内，将17冰换成0空气，方块消失
+
+### 参考
+- [地形笔刷工具](item_TerrainBrush)
+- [批量编辑命令教学](vt_batch_editing)
