@@ -4,7 +4,7 @@
 
 [video](http://static.video.qq.com/TPout.swf?vid=j0316i5ks93)
 
-- `00'02s` `/compareblocks 区域坐标 to 区域坐标`：比较2个区域是否一致，若一致继续执行后面命令，主要用来制作密码机关。完整机关举例：
+- `00'02s` `/compareblocks 区域坐标1 to 区域坐标2`：比较2个区域内的所有方块是否一致，若一致继续执行后面命令，主要用来制作密码机关。完整机关举例：
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`01'11s` 创建正确的密码墙
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`01'46s` 创建命令方块和三本命令书
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`01'54s` `/t 2 /activate`：在第2秒激活命令方块本身，执行命令方块中所有命令，形成每隔2秒激活本身并执行命令的循环，保持激活的状态
