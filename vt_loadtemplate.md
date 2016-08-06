@@ -12,3 +12,4 @@
 #### References
 - [`/loadtemplate`命令参考手册](cmd_loadtemplate)
 - [`/loadtemplate`命令论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=129)
+- [电影方块教学6：loadtemplate进阶教学](https://github.com/LiXizhi/ParaCraft/wiki/vt_movie_block_6)
