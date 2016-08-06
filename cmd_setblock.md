@@ -20,5 +20,7 @@
 Examples:
 /setblock ~-1 ~0 ~-2 254 0 {attr={filename="blocktemplates/demo.bmax"}}
 ```
-
 <!-- END_AUTOGEN-->
+
+在指定位置生成和消除方块
+- 点击观看[setblock教学视频](vt_setblock)
