@@ -22,3 +22,8 @@
 - `22'42s` 演员动作与`/setblock`的配合 
 - `25'03s` `/activate 19127 70 19337`：激活坐标方块
 - `25'22s` 其他拍摄花絮 
+
+### 参考
+- [/loadtemplate命令教学视频](vt_loadtemplate)
+  - [/savetemplate命令手册](cmd_savetemplate)
+  - [/loadtemplate命令手册](cmd_loadtemplate)
