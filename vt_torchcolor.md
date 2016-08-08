@@ -2,7 +2,7 @@
 
 ### 光源颜色教学
 
-[video](http://static.video.qq.com/TPout.swf?vid=l0317vwnej9)
+[video](http://static.video.qq.com/TPout.swf?vid=z0319lre9w4)
 
 - `00'16s` [`/setblock x y z id`](cmd_setblock)：在指定位置生成和消除方块
 - `00'49s` 绝对坐标：`F3键`-->查看当前鼠标所在方块或所选区域的坐标-->`Ctrl+T`复制绝对坐标
