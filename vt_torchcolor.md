@@ -19,4 +19,4 @@
   
 #### References
 - [`/torchcolor`命令参考手册](cmd_torchcolor)
-- [`光源颜色`论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=68)
+- [`/torchcolor`命令论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=68)
