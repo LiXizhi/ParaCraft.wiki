@@ -15,7 +15,7 @@
 * [[相册|vt_painting]]
 * [含羞草与含羞石](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=73)
 * [出生点](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=79)
-* [光源颜色](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=68)
+* [[光源颜色|vt_torchcolor]]
 
 ### 电路教学：
 * [电路简介，输入输出，充能](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=156)
