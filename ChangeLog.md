@@ -890,5 +890,5 @@
 - 我们去PAX Australia了
 
 Older Change logs:
-- [ParaCraft Change Log 2015](http://www.evernote.com/l/ALEEi65XWyJJt74x0QfDO5wZ4jk4R-nfuKw/)
-- [ParaCraft Change Log 2014](http://www.evernote.com/l/ALHh68tIAJpBiYyDRKsUQLwqJRbmij2BN-4/)
+- [ParaCraft Change Log 2015](ChangeLog2015) or [evernote](http://www.evernote.com/l/ALEEi65XWyJJt74x0QfDO5wZ4jk4R-nfuKw/)
+- [ParaCraft Change Log 2014](ChangeLog2014) or [evernote](http://www.evernote.com/l/ALHh68tIAJpBiYyDRKsUQLwqJRbmij2BN-4/)
