@@ -2,6 +2,19 @@
 
 > Click [here](http://www.evernote.com/l/ALGymMtcwlJDT5c6frUlCQPzTAbHn8LqLwE/) for most recent daily log
 
+2016.8.17
+- Fast Approximate Anti-Aliasing (FXAA) added for shader 2, 3 or 4 (merged from papercraft code)
+- Merged a number shader related changes from papercraft project
+
+2016.8.16
+- Fixed a tricky bug that: boost::asio::async_write may crash
+- NPL.reject now support gracefully disconnect
+
+2016.8.15
+- merged pull request to add connection reason and file remove api. 
+- merged pull request to fix server nid on private server.
+- all references to change logs has been moved to github.
+
 2016.8.5
 - /teleport command are made local
 - /move command is now handled by entity function so that server can set client player's position regardless of client reset.
