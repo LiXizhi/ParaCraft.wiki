@@ -1,10 +1,31 @@
 ## ParaCraft Change Log 2016
 
 > Click [here](http://www.evernote.com/l/ALGymMtcwlJDT5c6frUlCQPzTAbHn8LqLwE/) for most recent daily log
+2016.8.23
+- wiki site 60%: user profile page added, page and site model added. 
+- profile image angular-identicon implemented
+
+2016.8.20-2016.8.22
+- NPL Summer Of Code: HTML5 monitor: 70%.  GitUploader:50%. NPLCAD:50%
+- wiki site 50%: subscribers logics done with pagination.
+
+2016.8.19
+- red/blue stereo view added in addition to left/right eye view. `/stereo red` to enable it. 
+- viewport now support custom renderer and render target.
+- fixed entity mount sync in server mode
+- TakeScreenShot API now support async mode for HTML5Monitor project. 
+
+2016.8.18
+- designed NPL cad language reference
+- fixed reflection rendering with multiple viewport
+- fix viewport change when render target is changed. fix alpha block rendering in multiple viewport. 
+- added /sky black command
+- added red/blue stereo shader
 
 2016.8.17
 - Fast Approximate Anti-Aliasing (FXAA) added for shader 2, 3 or 4 (merged from papercraft code)
 - Merged a number shader related changes from papercraft project
+- shadow map improved with percentage-closer filtering
 
 2016.8.16
 - Fixed a tricky bug that: boost::asio::async_write may crash
@@ -903,5 +924,5 @@
 - 我们去PAX Australia了
 
 Older Change logs:
-- [ParaCraft Change Log 2015](ChangeLog2015) or [evernote](http://www.evernote.com/l/ALEEi65XWyJJt74x0QfDO5wZ4jk4R-nfuKw/)
-- [ParaCraft Change Log 2014](ChangeLog2014) or [evernote](http://www.evernote.com/l/ALHh68tIAJpBiYyDRKsUQLwqJRbmij2BN-4/)
+- [ParaCraft Change Log 2015](http://www.evernote.com/l/ALEEi65XWyJJt74x0QfDO5wZ4jk4R-nfuKw/)
+- [ParaCraft Change Log 2014](http://www.evernote.com/l/ALHh68tIAJpBiYyDRKsUQLwqJRbmij2BN-4/)
