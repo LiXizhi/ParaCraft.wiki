@@ -1,6 +1,6 @@
 ## ParaCraft Change Log 2016
-
 > Click [here](http://www.evernote.com/l/ALGymMtcwlJDT5c6frUlCQPzTAbHn8LqLwE/) for most recent daily log
+
 2016.8.23
 - wiki site 60%: user profile page added, page and site model added. 
 - profile image angular-identicon implemented
