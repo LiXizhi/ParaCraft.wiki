@@ -13,5 +13,8 @@
 
 > 如果不希望有精确的多边形物理请使用[模型](item_BlockModel)
 
-![image](https://cloud.githubusercontent.com/assets/94537/18075582/9b3c06dc-6ea8-11e6-948f-3d378298066b.png)
 
+### 调试物理模型
+使用命令`/show physics`可显示物理面（即绿色的多边形和法线），如下图所示。 
+
+![image](https://cloud.githubusercontent.com/assets/94537/18075582/9b3c06dc-6ea8-11e6-948f-3d378298066b.png)
