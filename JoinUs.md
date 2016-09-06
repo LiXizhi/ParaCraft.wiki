@@ -5,7 +5,7 @@
 ## 关于我们
 - [[http://www.paracraft.cn]]: 我们的产品之一
 - [[https://github.com/LiXizhi/NPLRuntime/wiki]]: 我们研发和使用的开源语言
-- [[http://www.paraengine.com]]: 公司网站
+- [[http://www.paraengine.com]]: 公司网站 (owned by tatfook inc.)
 - [[http://www.wikicraft.cn]]: *这个是我们正在研发的平台*，会集成到paracraft中，也是今年招人的主要方向
 
 ## NPL夏令营 (SummerOfCode2016 Closed)
