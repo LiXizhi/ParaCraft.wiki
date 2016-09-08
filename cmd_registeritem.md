@@ -22,3 +22,11 @@ e.g.
 
 自定义新的方块类型
 - 参数`base_block_id`： 表示从哪个方块派生。 派生后将继承它的属性。
+
+### 例子
+
+- `/registeritem -blendedTexture 2003 Texture/blocks/ice.png 6`
+  基于`灯方块id=6`, 派生一个id=2003的方块。 并使用贴图`Texture/blocks/ice.png`,并且是半透明的`-blendedTexture`
+这样就创建了即会发光又透明的方块了。 
+
+> 然后你可以用`/take 2003` 获得新的方块
