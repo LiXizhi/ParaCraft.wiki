@@ -1,6 +1,73 @@
 ## ParaCraft Change Log 2016
 > Click [here](http://www.evernote.com/l/ALGymMtcwlJDT5c6frUlCQPzTAbHn8LqLwE/) for most recent daily log
 
+2016.9.9-2016.9.14
+- wikicraft website team building and initial project commit.
+- BlockModel now supports fbx file, fixed coplanar index. 
+- opened MAC version project on Coding project.
+
+2016.9.8
+- deferred shading for custom light geometry is discussed with partners
+- ParaXModel now supports `_p` to explicitly specify physics in additional to `_a` to explicitly remove physics from model material. 
+
+2016.9.7
+- fix bug: hand tool is now deselected when leaving the world
+- wiki web site stress tested with loadimpact and loader.io. Minor fix a host name issue.
+- done some recruiting from coding.net
+- space key or jump to get off rail car. fixed rail bug when mounted client player is off when going down a slope
+
+2016.9.5-2016.9.6
+- fixed "table" field type in table DB.  Fixed a minor bug in row validation. 
+- added stats model to wiki site. 
+- design doc of wiki site 20%
+- published project to coding.net for recruiting. 
+
+2016.9.3-2016.9.4
+- log level added to NPL runtime. NPL web server will use lower log level
+- log_service added to NPL web server
+- npl web server browser cache control configuration added
+
+2016.9.2
+- ParaIO.GetFileInfo api is added to replace lfs library. The new api takes all search path and dev folder in to consideration.
+- npl http file handler now support memory caching and auto compression with gzip
+
+2016.8.31-2016.9.1
+- officially start project for wiki site, initial design doc and team building.
+- NPL summer of Code is finished, three projects reviewed
+- `beautiful mind` 3d animation is refined and published to all platforms.
+
+2016.8.30
+- `/show physics` command added.
+- BMAXObject now support full physics, ParaXModel added reading physics API.
+- Added new block item `PhysicsModel` which uses physics from the bmax model. wiki doc updated.
+- improved image/model item icon to show filename
+- EditModel Task and manipulator added for BlockModel editing
+- EntityModel accurate polygon-level physical 3d picking supported.
+- bmax model now support scaling with physics
+
+2016.8.29
+- fix bmax attachment pivot attachment position.
+- bmax BlockModel now support click to move to mount position.
+- fixed block piece object animate() function not called when window is minimizied.
+- fixed neuron manager event ignoring trigger entity
+- fixed TeleportBlock logic in network mode.
+- fixed ItemCommandLine can not save two consecutive empty space characters
+- fixed /loadtemplate command's relative or abs path
+- Movie clip start time can now be saved.
+
+2016.8.26-2016.8.28
+- fix bmax mount position and bone attachment name mapping.
+- Ansible IT management deployed and studied
+- Anhui University Summer Project: <beautiful mind> published.
+
+2016.8.25
+- fix EntityImage expansion in network mode.
+- command /home /goto can now run on the server side
+
+2016.8.24
+- wiki site 65%: support multiple domain config for external authentication. wikicraft domain name registered.
+- fix HTTP headers normalization for some old browsers.
+
 2016.8.23
 - wiki site 60%: user profile page added, page and site model added. 
 - profile image angular-identicon implemented
