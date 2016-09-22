@@ -3,10 +3,12 @@
 > 请联系开发者 mailto:lixizhi@paraengine.com
 
 ## 关于我们
-- [[http://www.paracraft.cn]]: 我们的产品之一
-- [[https://github.com/LiXizhi/NPLRuntime/wiki]]: 我们研发和使用的开源语言
-- [[http://www.paraengine.com]]: 公司网站 (owned by tatfook inc.)
-- [[http://www.wikicraft.cn]]: *这个是我们正在研发的平台*，会集成到paracraft中，也是今年招人的主要方向
+- 公司：[[http://www.paraengine.com]]: 公司网站 (owned by tatfook inc.)
+- 产品：[[http://www.paracraft.cn]]: 我们的产品之一
+- 技术：[[https://github.com/LiXizhi/NPLRuntime/wiki]]: 我们研发和使用的开源语言
+- 平台：[[http://www.wikicraft.cn]]: *这个是我们正在研发的平台*，会集成到paracraft中，也是今年招人的主要方向
+
+> 我们公司未来90%的开发人员都是远程工作。对于开发者我们有多种合作模式：兼职，全职，或协助投资成立子公司。 点击[了解更多](NPLUnion)
 
 ## NPL夏令营 (SummerOfCode2016 Closed)
 - [[NPLCodeCamp]] 面向在校计算机系学生的假期实习项目
