@@ -9,9 +9,16 @@ Paracraft包含`编辑模式`和`浏览模式`。这里的大多数操作是指�
 * 飞行：按`F`键进入飞行模式，此时按`空格`键上升，`X`键下降，再次按`F`键退出飞行模式
 * 背包：按`E`键打开/关闭背包；或点击快捷栏旁边的`E`按钮打开/关闭背包
   * ![e_key_open_inventory](https://cloud.githubusercontent.com/assets/94537/13378227/c6635d02-de38-11e5-8e5e-2781a0f642e8.png)
-* 快捷栏：
-
+* 快捷栏： 选用需要的方块或道具
+  * ![default](https://cloud.githubusercontent.com/assets/22266739/19471473/f91805b6-9555-11e6-8eb6-760c241d3213.jpg)
+* 帮助：按`F1`寻求帮助
+* 基本的鼠标、键盘键位如下图
+  * ![image](https://cloud.githubusercontent.com/assets/22266739/19471663/dafde4c8-9556-11e6-8b7f-d89210526a4f.png)
+  * ![image](https://cloud.githubusercontent.com/assets/22266739/19471672/e1eb80f6-9556-11e6-8e8f-30429f4a0d46.png)
+  
 ## 创作操作
+
+
 
 
 
