@@ -1,14 +1,156 @@
 ## ParaCraft Change Log 2016
 > Click [here](http://www.evernote.com/l/ALGymMtcwlJDT5c6frUlCQPzTAbHn8LqLwE/) for most recent daily log
 
+2016.10.19
+- *.FBX is supported in addition to *.fbx
+- fixed win32 window style changed but screen size not updated
+- Added documentation for paracraft filters
+- added new attribute IgnoreEyeBlockCollisionInSunlight to camera attribute. or `/property set -camera IgnoreEyeBlockCollisionInSunlight false`
+- fixed neighbor chunk update for vertical chunk borders.
+- Added filters for GUI desktop, mod interface now also use filters
+
+2016.10.18
+- remote texture now support https in additional to http.
+- postfields supported in NPL url request to send any binary data in http request
+- os.GetUrl now supports json as content type, refined wiki doc.
+- merged mac osx build for all platforms.
+
+2016.10.17
+- NPL package manager v1 finished.
+- fbx material class now support category id.
+
+2016.10.15-2016.10.16
+- fixed binary data in NPL's http body
+- NPL web server now support multi-part post, such as for uploading binary file.
+- File uploader example added to NPL web server.
+- assimp is now built with CMAKE and integrated to NPLRuntime and client.
+
+2016.10.14
+- added filter for default context, added demo in paracraft test mod.
+- documentation for mcml layout and scene context is written.
+- tabledb now support delete method.
+- paracraft android version fixed and rebuilt.
+- fixed page resume called when page is still running
+
+2016.10.13
+- all query fields in tableDB will automatically create index keys.
+- deleteOne now support empty query field
+- fixed a number of warnings for clang MAC compiler.
+- listened to a lecture for n-dimensional meditation.
+
+2016.10.11-2016.10.12
+- the global log function now except non-text as well
+- non client area test is supported in GUI engine and windows title can be hidden under windows platform.
+- ShowWindowTitleBar attribute added to toggle title bar
+- mcml v1 and v2 now supports inline css-like style, updated wiki document
+
+2016.10.9-2016.10.10
+- rqlite & raft planned for tabledb
+- lots of refactoring of NPL packages: moved localserver to system folder
+- NPL wiki doc mcml related documentation done.
+- NPL package site 60%
+- paracraft MAC version stage 1 complete
+- paracraft mod can now generate visual studio solution file.
+
+2016.10.7-2016.10.8
+- video tutorial for ParacraftMod: part1
+- 3d printing sales company
+- fixed npl file monitor for multi-website and multiple root directories.
+- fixed teleport stone with neuron transmission and wiki doc
+
+2016.10.6
+- console.page is refined to avoid page refresh and embedded log window.
+- log.page refined to support filtering and more text options.
+
+2016.10.4-2016.10.5
+- count function implemented in tableDB
+- id set intersection and union helper class added to tableDB
+- compound key in TableDB now supports ascending and descending order.
+- fixed line ending of script solutions for hundreds of files.
+- Plugin manager are fully implemented and added in main package
+- all kinds of queries in tableDB now support multiple keys with intersection.
+- ignored access log for localhost
+
+2016.10.2-2016.10.3
+- TableDB index now uses BLOB data as primary key for fast ranged query on secondary key indices.
+- TableDB full table scan now support ranged filter.
+- TableDB refined and supported Compound keys and updated wiki documentation.
+
+2016.10.1
+- TableDB manager page added in NPL code wiki
+- fixed file system watcher bug in scripting interface
+- upgraded C++ file system watcher interface to support win/linux/macOS
+- fixed asio steadyTimer not called under linux
+
+2016.9.28-2016.9.30
+- NPL luasql module now support postgresql if it is available on the system during compiling.
+- Table database now support ranged query and pagination with offset and limit.
+- refined NPL wiki doc.
+- NPL package manager (40%), Table DBManager (50%)
+- Deferred shading light geometry pipeline added.
+
+2016.9.27
+- MAC OSX supported for server version
+- "dev" command line now supports using current directory.
+- "loadpackage" command line parameter supported
+
+2016.9.24-2016.9.25
+- fixed relative wiki web root path
+- fixed npl web page first line must begin with <?npl
+- refined rendermatrix api and refined light object
+
+2016.9.22-2016.9.23
+- refined NPL doc
+- started NPL package manager project on coding platform
+- fixed low-level singleton classes destroy order.
+- B2 SOHO doc reviewed
+- NPL for MAC OSX reviewed with two candidates.
+- ParaEngineAPP is now reference counted.
+- Fixed /goto command @target
+- Add /runat command: /runat @all /tip hi, everyone
+
+2016.9.21
+- Redirect IO refined, and added interpreter mode for NPL runtime.
+- Fixed some crash bug in command line mode.
+
+2016.9.20
+- Fixed table database index rebuild bug
+- deferred light geometry implementation started with partners
+- NPL package manager design doc written and project started.
+
+2016.9.19
+- fixed block physics reload bug
+- recruiting and education for programmer
+- deferred shading of light geometry studied.
+
+2016.9.18
+- audio midi api volume can now be changed with global audio settings
+- fixed replaceblock task recursion bug
+
+2016.9.17
+- Fixed a haqi startup bug
+- Write NPL Web Dev Tutorial Doc, making a 46 mins  SDK tutorial video.
+- Refined web development toolchain pipeline.
+- Reviewed design doc on wikicraft web site.
+
+2016.9.16
+- NPL vs extension fix: breakpoint set is now async. Changing default server from localhost to 127.0.0.1.
+- ParacraftSDK removed src folder and added NPL web server example with code wiki.
+- NPL package main added NPL web page documentation for vs extension.
+
+2016.9.15
+- fixed web server virtual host, so that we can host multiple website on the same port.
+- "npl_code_wiki" can be used as internal rule_id, such as in 127.0.0.1
+- web server test web site refined.
+
 2016.9.9-2016.9.14
 - wikicraft website team building and initial project commit.
-- BlockModel now supports fbx file, fixed coplanar index. 
+- BlockModel now supports fbx file, fixed coplanar index.
 - opened MAC version project on Coding project.
 
 2016.9.8
 - deferred shading for custom light geometry is discussed with partners
-- ParaXModel now supports `_p` to explicitly specify physics in additional to `_a` to explicitly remove physics from model material. 
+- ParaXModel now supports `_p` to explicitly specify physics in additional to `_a` to explicitly remove physics from model material.
 
 2016.9.7
 - fix bug: hand tool is now deselected when leaving the world
@@ -17,10 +159,10 @@
 - space key or jump to get off rail car. fixed rail bug when mounted client player is off when going down a slope
 
 2016.9.5-2016.9.6
-- fixed "table" field type in table DB.  Fixed a minor bug in row validation. 
-- added stats model to wiki site. 
+- fixed "table" field type in table DB.  Fixed a minor bug in row validation.
+- added stats model to wiki site.
 - design doc of wiki site 20%
-- published project to coding.net for recruiting. 
+- published project to coding.net for recruiting.
 
 2016.9.3-2016.9.4
 - log level added to NPL runtime. NPL web server will use lower log level
@@ -69,7 +211,7 @@
 - fix HTTP headers normalization for some old browsers.
 
 2016.8.23
-- wiki site 60%: user profile page added, page and site model added. 
+- wiki site 60%: user profile page added, page and site model added.
 - profile image angular-identicon implemented
 
 2016.8.20-2016.8.22
@@ -77,15 +219,15 @@
 - wiki site 50%: subscribers logics done with pagination.
 
 2016.8.19
-- red/blue stereo view added in addition to left/right eye view. `/stereo red` to enable it. 
+- red/blue stereo view added in addition to left/right eye view. `/stereo red` to enable it.
 - viewport now support custom renderer and render target.
 - fixed entity mount sync in server mode
-- TakeScreenShot API now support async mode for HTML5Monitor project. 
+- TakeScreenShot API now support async mode for HTML5Monitor project.
 
 2016.8.18
 - designed NPL cad language reference
 - fixed reflection rendering with multiple viewport
-- fix viewport change when render target is changed. fix alpha block rendering in multiple viewport. 
+- fix viewport change when render target is changed. fix alpha block rendering in multiple viewport.
 - added /sky black command
 - added red/blue stereo shader
 
@@ -99,7 +241,7 @@
 - NPL.reject now support gracefully disconnect
 
 2016.8.15
-- merged pull request to add connection reason and file remove api. 
+- merged pull request to add connection reason and file remove api.
 - merged pull request to fix server nid on private server.
 - all references to change logs has been moved to github.
 
