@@ -1,6 +1,53 @@
 ## ParaCraft Change Log 2016
 > Click [here](http://www.evernote.com/l/ALGymMtcwlJDT5c6frUlCQPzTAbHn8LqLwE/) for most recent daily log
 
+2016.10.31-2016.11.1
+- CParaFile now support pure memory file for binary data serialization. 
+- chunk generator now support async mode. 
+- in memory chunk class implemented.
+- Physics Model now support inventory like command block and triggered when user clicked the model. 
+- packetClickEntity implemented for all block entity
+- EntityBlockModel now support onclick event and inventory bag
+
+2016.10.28-2016.10.29
+- Entity Block Model (bmax) can be synced in server mode.
+- mac OSX server version is done.
+- fixing warnings and minor typo on OSX clang compiler
+- added async chunk generation interface
+
+2016.10.26-2016.10.27
+- smtp protocol supported and System.os.SendEmail added. 
+- fixed command manager bug. 
+- sky submesh now support alpha blending, etc. 
+- FBX material now supports render order via _l[0-999] material name.
+- tableDB now support replaceOne method. db_manager can now remove fields.
+- block model supports relative to root directory.
+- npl package manager merged into wiki mod. 
+
+2016.10.25
+- fixed /tip channel
+- added filters for "PlayerHasLoginPosition", nil, x,y,z: 
+- fbx material class now support unlit, no z write attribute just like parax file format.
+- sky sub mesh with unlit material will be rendered as it is
+- added wiki doc for filters and events 
+
+2016.10.23-2016.10.24
+- fixed plugin loader for pre-installed namespace. 
+- CS GUI wiki doc. 
+- merged localinstall and npl package manager. 
+- /runat @p supported for last trigger entity
+- fixed RunCommand not honoring server side code
+- fixed /clearbag not clearing block in hand
+- fixed window frame autosize property with _ct alignment
+- /open url now support open mcml page at the center.
+
+2016.10.20-2016.10.22
+- fixed username on client side.
+- fixed @playername for a dozen of player related commands like /scaling /facing, /velocity, /gravity, /take, /give, /clearbag, /say, /set, /walk, /lookat, /disableinput ...
+- a trip to beijing open university.
+- item block color is now saved to item stack
+- /tip now support color and duration.
+
 2016.10.19
 - *.FBX is supported in addition to *.fbx
 - fixed win32 window style changed but screen size not updated
