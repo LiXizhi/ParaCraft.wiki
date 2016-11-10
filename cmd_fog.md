@@ -20,25 +20,25 @@ Change fog color and range  e.g.
 -- if value is smaller than 1, it means 0.6*view_distance
 -- 如果参数小于1 ， 则等价于 /fog 0.6*可视距离
 
+/fog -color 1 1 1
 -- change fog color to white, and disable auto fog color according to time
 -- 修改雾气颜色为白色，并且取消随着游戏地图时间而更改的自动雾气颜色
-/fog -color 1 1 1
 
+/fog
 -- enable auto fog color according to time of day
 -- 开启默认雾气效果
-/fog
 
+/fog -skycolor 1 1 1
 -- change the sky's color to white. 
 -- 修改天空颜色为白色
-/fog -skycolor 1 1 1
 
+/fog -fogstart 80
 -- fog start distance
 -- 设置雾气开始的距离
-/fog -fogstart 80
 
+/fog -fogend 100
 -- fog end distance
 -- 设置雾气结束的距离
-/fog -fogend 100
 ```
 
 
