@@ -7,6 +7,11 @@
 | BlockModel | 254 | X |
 
 <!-- END_AUTOGEN-->
+
+```
+/setblock ~-1 ~0 ~-2 254 0 {attr={filename="blocktemplates/111.bmax", scale=2, facing=3.14}}
+```
+
 输入保存好的bmax、x或fbx文件的相对路径，即可导入模型。
 
 - [FBX格式参考文档](https://github.com/LiXizhi/ParaCraftSDK/wiki/FBXModel)
