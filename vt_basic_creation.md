@@ -1,7 +1,7 @@
 ## 基础创作
 
 ### Paracraft下载与安装
-- [点击下载Paracraft](http://www.paracraft.cn/download), 并请安装 [`PC电脑版`](http://www.nplproject.com/zh/download/download-paracraft)
+- [点击下载Paracraft](http://www.paracraft.cn/download)，并请[安装`PC电脑版`](http://www.nplproject.com/zh/download/download-paracraft)
 
 ### 基础创作
 
