@@ -9,7 +9,7 @@
 ### 创作进阶：
 * [记忆学习](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=67)
 * [传送石](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=71)
-* [镜像与缩放](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=126)
+* [[镜像与缩放|vt_mirror_and_scale]]
 * [音乐](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=61)
 * [音符盒](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=262)
 * [[相册|vt_painting]]
