@@ -32,30 +32,59 @@
       - 也可从[80部精选优秀作品](http://www.paracraft.cn/archives/category/recommend)中挑选合适的播放
    - 观看[Paracraft介绍视频](http://wikicraft.cn/Paracraft/vt_intro)（15分钟）
 
-     > 视频网页中标注为`可跳过`的部分可不播放，回家自己浏览，后面课程中的视频也同理
+     > 视频网页中标注为`可跳过`的部分无需播放，可自行回家浏览，后面课程中的视频也同理
 
    - 观看[Paracraft基础创作教学视频](http://wikicraft.cn/Paracraft/vt_basic_creation) （20分钟）
 
 * 明确总体目标：制作并发布一部60秒以上动画短片，并参加大赛
 * 要求：
-   - 学会软件下载与安装, 知道[网上课件的网址](http://wikicraft.cn/Paracraft/VideoTutorials)
+   - 学会软件下载与安装，知道[网上课件的网址](http://wikicraft.cn/Paracraft/VideoTutorials)
    - 动手学习3D建模：基本的建造，撤销，复制，选择，模板功能等。
-* 思考：自己希望制作的短片的故事情节和场景
+   - 学会在Paracraft客户端`官方推荐`中直接下载作品3D世界进行查看和学习（作品就是最好的老师）
+* 思考：自己希望制作的短片的故事情节
 * 练习与作业:
-  - [[入门操作与介绍|introduction]]
-  - [80部精选优秀作品](http://www.paracraft.cn/archives/category/recommend) 可自行观看部分视频，也可下载Paracraft客户端直接下载作品3D世界并观看。
+  - 下载并安装[Paracraft `PC电脑版`](http://www.paracraft.cn/download)
+  - [一小时教学动画](https://github.com/LiXizhi/HourOfCode/wiki)
+  - 创作百科中的`新手教程`下的`建筑`搭建练习(Paracraft 中按`Ctrl+F1`)
+  - [80部精选优秀作品](http://www.paracraft.cn/archives/category/recommend) 可自行观看作品视频，最好在Paracraft客户端`官方推荐`中下载作品3D世界进行观看。
 
 ### 课程2
-* 学习电影与动画制作的基本原理
-* 要求：
+* 观看：
+   - 观看[批量编辑命令教学视频](http://wikicraft.cn/Paracraft/vt_batch_editing) （10分钟）
+   - 观看[镜像与缩放教学视频](http://wikicraft.cn/Paracraft/vt_mirror_and_scale)（15分钟）
+   - 观看[电影场景教学视频](http://wikicraft.cn/Paracraft/vt_movie_scene_building)（30分钟）
+* 要求：了解基本建造命令，练习场景搭建
 * 思考：自己希望制作的短片的场景
+* 练习与作业:尝试搭建自己短片中的某个局部场景
 
 ### 课程3
-* 学习基本的镜头语言：中，近，远景镜头，与蒙太奇等
-* 电影方块基础教学
+* 观看：
+   - 观看[电影方块教学1视频](http://wikicraft.cn/Paracraft/vt_movie_block_1) （15分钟）
+   - 观看[电影方块教学2视频](http://wikicraft.cn/Paracraft/vt_movie_block_2)（23分钟）
+   - 观看[电影理论教学视频](http://wikicraft.cn/Paracraft/vt_basics_of_movie_making)（28分钟）
+* 电影方块基础教学：学习电影与动画制作的基本原理
   * 多个电影方块的电路连接
   * 摄影机与关键帧
   * 添加演员，通过角色扮演录制动画：R键
+* 学习基本的镜头语言：中，近，远景镜头，与蒙太奇等
+* 要求：能够用多个电影方块，从多角度拍摄场景，并组合多个镜头。
+* 思考：自己希望制作的短片的有多少个镜头（画面）组成
+
+
+
+
+
+### 课程2
+* 观看：
+   - 观看[Paracraft介绍视频](http://wikicraft.cn/Paracraft/vt_intro) （15分钟）
+   - 观看[Paracraft介绍视频](http://wikicraft.cn/Paracraft/vt_intro)（15分钟）
+
+
+* 电影方块基础教学：学习电影与动画制作的基本原理
+  * 多个电影方块的电路连接
+  * 摄影机与关键帧
+  * 添加演员，通过角色扮演录制动画：R键
+* 学习基本的镜头语言：中，近，远景镜头，与蒙太奇等
 * 要求：能够用多个电影方块，从多角度拍摄场景，并组合多个镜头。
 * 思考：自己希望制作的短片的有多少个镜头（画面）组成
 
