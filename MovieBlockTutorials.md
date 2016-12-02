@@ -24,14 +24,18 @@
 - 每节课以观看官方教学视频为主，剩余时间上机操作，并回家完成练习。
 - 老师可搜集同学的问题，并加入QQ群`创意空间技术交流群 185466124`， 官方人员会在线答疑。
 
+  > 建议教学方法：老师提前下载每节课的教学视频（见文章结尾处的百度云分享链接），并在课堂上与学生一起观看学习，无需备课
+
 ### 课程1
 * 观看：
-   - 优秀用户作品欣赏2-3部 （15分钟）
+   - 优秀用户作品欣赏2-3部（15分钟）
       - [神迹·黑塔后的大陆](http://www.paracraft.cn/archives/329)
       - [致匠心](http://www.paracraft.cn/archives/1074)
       - 也可从[80部精选优秀作品](http://www.paracraft.cn/archives/category/recommend)中挑选合适的播放
    - 观看[Paracraft介绍视频](http://wikicraft.cn/Paracraft/vt_intro)（15分钟）
+     
      > 视频网页中标注为`可跳过`的部分为早期内容，可不播放，可回家自己浏览，后面课程中的视频也同理
+
    - 观看[Paracraft基础创作教学视频](http://wikicraft.cn/Paracraft/vt_basic_creation) （20分钟）
 * 目标：制作并发布一部60秒以上动画短片，并参加大赛
 * 要求：
@@ -42,12 +46,12 @@
 * 练习与作业：
   - 下载并安装[Paracraft `PC电脑版`](http://www.paracraft.cn/download)
   - [一小时教学动画](https://github.com/LiXizhi/HourOfCode/wiki)
-  - 创作百科中的`新手教程`下的`建筑`搭建练习(Paracraft 中按`Ctrl+F1`)
+  - 创作百科中的`新手教程`下的`建筑`搭建练习（Paracraft 中按`Ctrl+F1`）
   - [80部精选优秀作品](http://www.paracraft.cn/archives/category/recommend) 可自行观看作品视频，最好在Paracraft客户端`官方推荐`中下载作品3D世界进行观看。
 
 ### 课程2
 * 观看：
-   - 观看[批量编辑命令教学视频](http://wikicraft.cn/Paracraft/vt_batch_editing) （10分钟）
+   - 观看[批量编辑命令教学视频](http://wikicraft.cn/Paracraft/vt_batch_editing)（10分钟）
    - 观看[镜像与缩放教学视频](http://wikicraft.cn/Paracraft/vt_mirror_and_scale)（15分钟）
    - 观看[电影场景教学视频](http://wikicraft.cn/Paracraft/vt_movie_scene_building)（30分钟）
 * 要求：了解基本建造命令，练习场景搭建
@@ -56,7 +60,7 @@
 
 ### 课程3
 * 观看：
-   - 观看[电影方块教学1视频](http://wikicraft.cn/Paracraft/vt_movie_block_1) （15分钟）
+   - 观看[电影方块教学1视频](http://wikicraft.cn/Paracraft/vt_movie_block_1)（15分钟）
    - 观看[电影方块教学2视频](http://wikicraft.cn/Paracraft/vt_movie_block_2)（23分钟）
    - 观看[电影理论教学视频](http://wikicraft.cn/Paracraft/vt_basics_of_movie_making)（28分钟）
 * 概要：
@@ -73,7 +77,7 @@
 
 ### 课程4 & 课程5
 * 观看：
-   - 观看[电影方块教学5视频](http://wikicraft.cn/Paracraft/vt_movie_block_5) （120分钟，分成2节课播放，每节播放60分钟）
+   - 观看[电影方块教学5视频](http://wikicraft.cn/Paracraft/vt_movie_block_5)（120分钟，分成2节课播放，每节播放60分钟）
 * 概要：
    - 摄影机的精确调整
    - 关键帧的精确移动
@@ -105,10 +109,9 @@
    - 建立骨骼链接（手部跟随）
    - 摄影机的位移与旋转
    - 图层字幕
-
-* 要求：制作可运动的BMAX模型，并放入电影方块中。能够用彩色方案和BMAX建造3D角色
-* 思考：自己希望制作的短片中的主角和配角有哪些, 长什么样子？
-* 练习与作业：使用BMAX与骨骼系统为自己的短片添加细节，大量的演示和练习
+* 要求：能够用彩色方块制作可运动的BMAX模型，并放入电影方块中
+* 思考：是否可以通过BMAX与电影方块使场景中的部分细节运动起来
+* 练习与作业：使用BMAX与电影方块为自己的短片添加更多细节，并进行大量练习
 
 ### 课程8
 * 观看：
@@ -118,12 +121,12 @@
    - 观看[光影命令的原理与应用视频](http://wikicraft.cn/Paracraft/vt_shader)（15分钟）
 * 概要：
    - 在电影中制作方块动画
-   - DIY物品和电影导出（视频）
-   - 特殊命令
-   - 光影
-* 要求：能够用多个电影方块，从多角度拍摄场景，并组合多个镜头。深入了解，导出视频，继续制作
-* 思考：自己希望制作的短片有多少个镜头（画面）组成
-* 练习与作业：使用电影方块为自己的短片制作几个动画片段
+   - DIY物品，电影视频导出，材质包目录
+   - 常用电影特效与动画命令
+   - 光影命令
+* 要求：进一步了解电影方块的周边功能，并学会导出电影视频
+* 思考：是否要将自己的作品视频分享到视频平台上
+* 练习与作业：将自己的半成品导出为视频，并尝试各种导出选项
 
 ### 课程9
 * 开始制作自己的作品 （课外）
@@ -135,7 +138,7 @@
 
 ### 课程10
 * VR交互设计(展示即可不要求学会)
-  * 命令方块，压力板，按钮，电路,NPC对话编辑,等
+  * 命令方块，压力板，按钮，电路，NPC对话编辑,等
 * 如何发布个人作品到wiki网站以及导出视频，并上传到视频网站。
 * 要求：建立自己的个人作品网站
 * 思考：作品就是自己
@@ -146,4 +149,5 @@
 
 ### 参考链接
 - [40集Paracraft教学视频大全](VideoTutorials)
+- [百度云分享链接](#todo)
 
