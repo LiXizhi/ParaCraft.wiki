@@ -139,7 +139,7 @@
 
 ### 课程10
 * VR交互设计（展示即可不要求学会）
-  * 命令行，电路教学，NPC对话编辑，以及其他交互功能, [观看教学视频](https://github.com/LiXizhi/ParaCraft/wiki/VideoTutorials#%E5%88%9B%E4%BD%9C%E8%BF%9B%E9%98%B6)
+  * 命令行，电路教学，NPC对话编辑，以及其他交互功能，[观看教学视频](https://github.com/LiXizhi/ParaCraft/wiki/VideoTutorials#%E5%88%9B%E4%BD%9C%E8%BF%9B%E9%98%B6)
 * 发布个人作品到wiki网站以及导出视频，并上传到视频网站
 * 地形笔刷，[NPL CAD编程先导](http://www.paracraft.cn/archives/1292)
 * 要求：建立自己的个人作品网站
