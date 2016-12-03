@@ -63,6 +63,17 @@ log(a)
 
 > `local` 语句用来定义一个局部变量， 它的生命周期是从被定义时开始，到`end`语句或文件代码的最后一行。如果没有写local则为全局变量可跨越多个程序文件的代码。 
 
+```lua
+-- see the power of variable
+local length = 2;
+local border = length * 0.2;
+difference()
+  cube({size = length, center=true});
+  translate({0,border, 0})
+  local innerLength = length-border;
+  cube({size = {innerLength, length+1, innerLength}, center=true});
+```
+
 4. 字符串与文字
 字符串(string)也是一种可以作为输入的对象， 它们需要定义在`""` 或 `''`中。 
 两个字符串可以用`..`链接起来做出输入，输出为一个新的合并后的字符串。
@@ -79,13 +90,50 @@ echo(a..b);
 local a = {};
 a.key = "value";
 local b = {4,5,6, "some text"};
+
 log(b[1]); 
 log(b[2]);
 log(b[3]);
-local c = {x=1,y=2,z=3, b};
+log({x=1,y=2,z=3, b});
 local d = {1,2, count=2, a, b, c};
 log(d);
+
+-- can we understand this?
+translate({0,1,0})
+cube({size={1,2,3}})
 ```
 
 6. 函数
+函数是代码的主要形态，甚至可以说是唯一的形态。可以说代码就是由函数构成的。 通过函数我们建立起输入到输出的关系。
+其实我们已经用了很多系统函数例如`log, cube, translate`，操作符例如`+-*/ ..　== > <`以及=号也是函数的一种特殊形态。 
+未来我们还会学会例如if, else, while, for 等内置函数，　以及。
 
+在NPL中， 你可以用function函数去定义新的函数, 如下：
+```lua
+local CreateCube = function(size)
+end
+```
+函数的输入用在（）内，用`，`分开的变量名， 函数内部可以有任意其它的函数。还可以用return来返回输出。 我们可以将新定义的函数付给一个变量, 方便未来调用。 
+
+下面是一种更友善的定义函数的语法，和上面是等价的。 
+```lua
+local function CreateCube(size)
+end
+```
+调用函数的语法为 `funcName(param1[, param2, ...])`
+
+例如
+```lua
+local function CreateCube(size, c)
+   color(c);
+   cube({size=size, center=true})
+end
+
+CreateCube({2,0.2,2}, "red")
+translate(0,1,0);
+CreateCube(1, "green")
+```
+我们看到函数隐藏了内部的输入和输出细节，并用一个变量名代替了内部看不见的逻辑关系。 好的程序员会为每一个功能写函数，并命名函数，使得代码的可读性大大增加， 并可以重复利用相同的逻辑关系。 写代码有一个黄金原则是“绝对不要写重复的代码” 。写代码的过程中，程序员会不断的将重复的逻辑封装到函数变量中，这个过程叫做代码的重构。 宏观上看， 函数使得代码有了层级关系， 每个层级上仿佛都有程序员自己定义出来的一套新语言。 一个复杂的程序可能会定义成千上万的函数变量。
+
+7. 常用内置函数
+`for, if, while, and, or`
