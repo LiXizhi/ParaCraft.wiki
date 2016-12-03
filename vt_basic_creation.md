@@ -36,6 +36,6 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`空格键`：上升
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`X键`：下降
 
-### 创作百科欣赏（可跳过）
+### 创作百科欣赏（`可跳过`）
 
 [video](http://static.video.qq.com/TPout.swf?vid=q0127gr8898)
