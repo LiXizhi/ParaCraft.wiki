@@ -1,7 +1,5 @@
 ## 创意空间简介
 
-### 创意空间简介
-
 [video](http://static.video.qq.com/TPout.swf?vid=l01276tvc8i)
 
 - `01'33s` 早期建筑作品欣赏（`可跳过`）
