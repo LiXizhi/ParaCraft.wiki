@@ -7,7 +7,7 @@
 
 [video](http://static.video.qq.com/TPout.swf?vid=r0128is31c6)
 
-- `00'00s` 早期下载与安装（可跳过）
+- `00'13s` 早期下载与安装（`可跳过`）
 - `01'19s` 创建世界：随机地形，平原，空
 - `05'25s` `/circle 10`：创建半径为10的圆形
 - `05'45s` 拷贝世界：安装目录-->worlds-->Designhouse-->世界
@@ -36,8 +36,6 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`空格键`：上升
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`X键`：下降
 
-### 相关视频（可跳过）
-
-#### 创作百科欣赏
+### 创作百科欣赏（可跳过）
 
 [video](http://static.video.qq.com/TPout.swf?vid=q0127gr8898)
