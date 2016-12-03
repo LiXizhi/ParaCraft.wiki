@@ -1,9 +1,5 @@
 ## 创意空间简介
 
-### 教育类介绍视频：3分钟介绍Paracraft创意空间
-
-[video](http://static.video.qq.com/TPout.swf?vid=r0188xk08o1)
-
 ### 创意空间简介
 
 [video](http://static.video.qq.com/TPout.swf?vid=l01276tvc8i)
@@ -19,6 +15,10 @@
 [video](http://static.video.qq.com/TPout.swf?vid=z01438pkh8d)
 
 - `07'43s` 介绍短片（`可跳过`）
+
+### 教育类介绍视频：3分钟介绍Paracraft创意空间
+
+[video](http://static.video.qq.com/TPout.swf?vid=r0188xk08o1)
 
 ### 解谜作品欣赏（`可跳过`）
 
