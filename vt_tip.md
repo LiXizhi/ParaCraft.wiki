@@ -19,6 +19,6 @@
      - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t 1 /tip -b this is a game`：第1秒同时显示`b`提示`this is a game`
      - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t ~0.1 /tip -b`：过0.1秒`tip -b`结束   
 
-#### References
+### References
 - [`/tip`命令参考手册](cmd_tip)
 - [`/tip`命令论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=99)
