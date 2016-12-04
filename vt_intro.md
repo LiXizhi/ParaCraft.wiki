@@ -16,7 +16,7 @@
 
 ### 教育类介绍视频：3分钟介绍Paracraft创意空间
 
-[video](http://static.video.qq.com/TPout.swf?vid=r0188xk08o1)
+[video](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=t035239dzz5&auto=0)
 
 ### 解谜作品欣赏（`可跳过`）
 
