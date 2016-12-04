@@ -1,7 +1,5 @@
 ## Tip命令教学
 
-### Tip命令教学
-
 [video](http://static.video.qq.com/TPout.swf?vid=d03176m9zfl)
 
 - `00'02s` 用[`/tip`提示命令](cmd_tip)实现倒计时显示：3, 2, 1, Start!
