@@ -1,5 +1,7 @@
 ## NPL CAD 课程
 
+- [课程视频：百度云分享链接](http://pan.baidu.com/s/1miBDLn6)
+
 ### 第一课 
 [video](http://www.paracraft.cn/archives/1292?lang=zh)
 
