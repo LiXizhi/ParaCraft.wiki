@@ -1,4 +1,4 @@
-# Paracraft 电影方块教学大纲
+# Paracraft 电影方块教学课程
 
 > 目标：
 - 每个学生动手制作一个[3D动画短片](http://www.paracraft.cn/archives/category/recommend)。
