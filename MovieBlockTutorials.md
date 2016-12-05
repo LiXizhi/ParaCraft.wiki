@@ -1,7 +1,7 @@
 # Paracraft 电影方块教学课程
 
 > 目标：
-- 每个学生动手制作一个[3D动画短片](http://www.paracraft.cn/archives/category/recommend)。
+- 每个学生动手制作一个[3D动画短片或3D交互世界](http://www.paracraft.cn/archives/category/recommend)。
 - 学习建立[个人作品网站](http://wikicraft.cn/)。
 - 参加[创意空间大赛](ParacraftWorkContest)。
 
