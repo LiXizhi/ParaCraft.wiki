@@ -1,5 +1,7 @@
 # Paracraft 电影方块教学课程
 
+- [课程视频：百度云分享链接](http://pan.baidu.com/s/1miBDLn6)
+
 > 目标：
 - 每个学生动手制作一个[3D动画短片或3D交互世界](http://www.paracraft.cn/archives/category/recommend)。
 - 学习建立[个人作品网站](http://wikicraft.cn/)。
@@ -152,4 +154,4 @@
 
 ### 参考链接
 - [40集Paracraft教学视频大全](VideoTutorials)
-- [百度云分享链接](http://pan.baidu.com/s/1miBDLn6)
+- [课程视频：百度云分享链接](http://pan.baidu.com/s/1miBDLn6)
