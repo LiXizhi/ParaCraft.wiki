@@ -1,5 +1,6 @@
 # Paracraft 电影方块教学课程
 
+- [40集Paracraft教学视频大全](http://wikicraft.cn/Paracraft/VideoTutorials)
 - [课程视频：百度云分享链接](http://pan.baidu.com/s/1miBDLn6)
 
 > 目标：
@@ -152,6 +153,3 @@
 * 完成作品与个人成果展示
 * 针对优秀作品，请学生谈谈制作过程与体会。
 
-### 参考链接
-- [40集Paracraft教学视频大全](http://wikicraft.cn/Paracraft/VideoTutorials)
-- [课程视频：百度云分享链接](http://pan.baidu.com/s/1miBDLn6)
