@@ -153,5 +153,5 @@
 * 针对优秀作品，请学生谈谈制作过程与体会。
 
 ### 参考链接
-- [40集Paracraft教学视频大全](VideoTutorials)
+- [40集Paracraft教学视频大全](http://wikicraft.cn/Paracraft/VideoTutorials)
 - [课程视频：百度云分享链接](http://pan.baidu.com/s/1miBDLn6)
