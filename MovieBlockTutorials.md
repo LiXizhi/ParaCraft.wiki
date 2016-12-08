@@ -153,3 +153,7 @@
 * 完成作品与个人成果展示
 * 针对优秀作品，请学生谈谈制作过程与体会。
 
+### 更多课程
+- [40集Paracraft教学视频大全](http://wikicraft.cn/Paracraft/VideoTutorials)
+- [课程视频下载：百度云分享链接](http://pan.baidu.com/s/1miBDLn6)
+- [NPL CAD课程](http://wikicraft.cn/Paracraft/CADCourses)
