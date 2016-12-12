@@ -1,11 +1,107 @@
 ## ParaCraft Change Log 2016
 > Click [here](http://www.evernote.com/l/ALGymMtcwlJDT5c6frUlCQPzTAbHn8LqLwE/) for most recent daily log
 
+2016.12.5-2016.12.9
+- fixed working directory path under linux
+- paracraft lecture for 3 days.
+- finished NPLCAD tutorial and course  works
+- updated paracraft website and upgraded server. 
+- Chrome Embedded Framework Mod for paracraft (80%)
+- suppressed warning NPL.FromJson with empty data
+- certificate supported via options in NPL.AppendUrlRequest();
+- discussed possible augmented reality application for existing text books. 
+- json decode is os.geturl is now automatic
+- added two filters for load and share world.
+
+2016.12.3-2016.12.4
+- /music command now support http url file
+- /voice command added to support free text to speech service provided by baidu.
+- NPL CAD video tutorial part 3 finished.
+- Paracraft course work refined and uploaded all videos to baidu yun pan.
+- fixed step block sound for slab block
+- WorldShare mod 10%
+
+2016.12.1-2016.12.2
+- System.os.run now uses mktemp under linux for temporary files
+- paracraft course work written.
+- NPL's activate function may be extended to support multi-threaded callback via meta programming.
+- ParaEngine attribute "ProcessId" added.  and System.os.GetCurrentProcessId added.
+- Paracraft Rebranding project and docs are added to github
+- HttpFiles added for paracraft
+
+2016.11.30
+- System.os.run now support linux bash shell script
+- System.os.runAsync added
+- Gitlab.com studied which is an open source github implementation.
+
+2016.11.23-2016.11.29
+- GIS studied with beijing university professors: geographic information system research center.
+- wikicraft mod interface designed and implemented (50%).
+- send email now support utf8 encoding by default.
+- NPLCAD tutorial 1 published.
+- fixed default log level in dev mode in paracraft.
+- NPL Meta-programming project started (10% designed doc done).
+- NPL CAD 3D algorithms project started (10% requirement done) .
+- popen and window resposition test case added.
+
+2016.11.23
+- refined NPL wikipedia article
+- BipedObject now supports polygon-level physics
+- Physics can be turned on for all Entity object in paracraft.
+- Embedding NPLRuntime wiki doc added
+
+2016.11.19-2016.11.22
+- NPL CAD performance improved.
+- NPL CAD uses copy on write policy.
+- NPL voxelizer performance improved.
+- NPL CAD video tutorial part 1.
+- Adding parameterized examples to NPL CAD
+- NPL CAD added axis, log, coordinate system and mouse input conforms to paracraft.
+
+2016.11.18
+- added NPL to wikipedia, and paracraft to baidu wiki.
+
+2016.11.14-2016.11.17
+- refined package manager user interface for npl packages.
+- NPL package manager final version is published.
+- NPL world uploader project opened for recruitment on coding.net
+- NPL cad project opened for recruitment on coding.net
+- added baidu wiki for npl.
+- paraengine dll can now be loaded from zip archive with a security warning.
+- added mc importer to paracraft mod web site.
+
+2016.11.9-2016.11.13
+- plugin loader can avoid duplicated versions
+- refined settings page and shader effect is now persistent between application restarts
+- fix mcml v2 window esc key logic
+- paracraft package manager released updated documentation and refined plugin UI
+- wiki doc for NPL is improved, fixed doxygen error added some new topics like attribute system and async loading.
+- NPL CAD project is refined and published to paracraft mod site.
+
+2016.11.8
+- fixed json reader
+- implemented json writer in NPLRuntime NPL.ToJson
+
+2016.11.4-2016.11.7
+- NPL CAD refined, added block item, fixed utf8 file names, etc.
+- NPL package merged.
+- asset monitor autorefresh added in world folder.
+- jquery interface is changed for both mcml v1 and v2 to make them compatible with standard.
+- NPL debugger now support debugging files in dev folder.
+
+2016.11.2-2016.11.3
+- fixed @p for entity block.
+- wikicraft project discussion.
+- mcml v1 and v2 jquery interface is unified and support node creation using the Page or mcmlNode object. Added `.value()` for setting ang getting value.
+- An example of two-way databinding is written in wiki doc and test file.
+- System.window now supports esc key to close attribute when showing with mcml v2 params.
+- /open mcml2://filepath  is supported to create window with mcml v2
+
 2016.10.31-2016.11.1
-- CParaFile now support pure memory file for binary data serialization. 
-- chunk generator now support async mode. 
+- CParaFile now support pure memory file for binary data serialization.
+- chunk generator now support async mode.
 - in memory chunk class implemented.
-- Physics Model now support inventory like command block and triggered when user clicked the model. 
+- Physics Model now support inventory like command block and triggered when user clicked the model.
 - packetClickEntity implemented for all block entity
 - EntityBlockModel now support onclick event and inventory bag
 
@@ -16,25 +112,25 @@
 - added async chunk generation interface
 
 2016.10.26-2016.10.27
-- smtp protocol supported and System.os.SendEmail added. 
-- fixed command manager bug. 
-- sky submesh now support alpha blending, etc. 
+- smtp protocol supported and System.os.SendEmail added.
+- fixed command manager bug.
+- sky submesh now support alpha blending, etc.
 - FBX material now supports render order via _l[0-999] material name.
 - tableDB now support replaceOne method. db_manager can now remove fields.
 - block model supports relative to root directory.
-- npl package manager merged into wiki mod. 
+- npl package manager merged into wiki mod.
 
 2016.10.25
 - fixed /tip channel
-- added filters for "PlayerHasLoginPosition", nil, x,y,z: 
+- added filters for "PlayerHasLoginPosition", nil, x,y,z:
 - fbx material class now support unlit, no z write attribute just like parax file format.
 - sky sub mesh with unlit material will be rendered as it is
-- added wiki doc for filters and events 
+- added wiki doc for filters and events
 
 2016.10.23-2016.10.24
-- fixed plugin loader for pre-installed namespace. 
-- CS GUI wiki doc. 
-- merged localinstall and npl package manager. 
+- fixed plugin loader for pre-installed namespace.
+- CS GUI wiki doc.
+- merged localinstall and npl package manager.
 - /runat @p supported for last trigger entity
 - fixed RunCommand not honoring server side code
 - fixed /clearbag not clearing block in hand
