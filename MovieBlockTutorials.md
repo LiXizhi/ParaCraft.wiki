@@ -157,3 +157,5 @@
 - [40集Paracraft教学视频大全](http://wikicraft.cn/Paracraft/VideoTutorials)
 - [课程视频下载：百度云分享链接](http://pan.baidu.com/s/1miBDLn6)
 - [NPL CAD课程](http://wikicraft.cn/Paracraft/CADCourses)
+
+[Edit Page](https://github.com/LiXizhi/ParaCraft/wiki/MovieBlockTutorials)
