@@ -25,7 +25,8 @@
 - ParaEngine公司： [[http://www.paracraft.cn]]
 - 深圳爱致科技 (3D智慧地球)：
 - 深圳市帕拉卡科技有限公司（3D打印）
-- 深圳市道峰教育科技有限公司（NPL计算机编程培训）
+- 深圳市道峰教育科技有限公司（青少年NPL计算机编程培训）
+- 北京天梓教育(百科全书)
 - 苏州星熙数据科技有限公司[[http://www.dipperstar.com/]]
 - 北京配天技术有限公司（配天研究院，网址[[http://www.aetech-group.com/]]）
 - 深圳市配天机器人技术有限公司（网址[[http://www.itbonda.com/]]）
