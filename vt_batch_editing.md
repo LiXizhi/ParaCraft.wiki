@@ -1,7 +1,5 @@
 ## 批量编辑命令教学
 
-### 批量编辑命令教学
-
 [video](http://static.video.qq.com/TPout.swf?vid=v031640n3i6)
 
 - `00'08s` `Shift+Alt+右键`：批量换色
@@ -21,7 +19,7 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/setblock 20423 59 19384 (15 4 31) 62`：将区域内所有方块替换为`62草方块`
 - `10'13s` `Alt+左键`：吸取材质
 
-#### References
+### References
 - [电影场景教学视频](vt_movie_scene_building)
 - [`/fill`命令参考手册](cmd_fill)
 - [`/replace`命令参考手册](cmd_replace)
