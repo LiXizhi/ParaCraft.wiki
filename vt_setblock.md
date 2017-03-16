@@ -1,7 +1,5 @@
 ## Setblock命令教学
 
-### Setblock命令教学
-
 [video](http://static.video.qq.com/TPout.swf?vid=l0317vwnej9)
 
 - `00'16s` [`/setblock x y z id`](cmd_setblock)：在指定位置生成和消除方块
@@ -18,6 +16,6 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/setblock ~0 ~1 ~3 100 3`：生成方向为3的火把
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/setblock ~0 ~1 ~2 188 6`：生成方向为6的楼梯
   
-#### References
+### References
 - [`/setblock`命令参考手册](cmd_setblock)
 - [`/setblock`命令论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=77)
