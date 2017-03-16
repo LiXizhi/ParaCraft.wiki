@@ -1,7 +1,5 @@
 ## Clone命令教学
 
-### Clone命令教学
-
 [video](http://static.video.qq.com/TPout.swf?vid=r0317hrgzk8)
 
 - `00'02s` `/clone 源区域坐标 to 目标坐标`：将源区域内的所有方块复制到目标位置
@@ -10,6 +8,6 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`04'09s` 目标位置为复制后源区域的一角（即x, y, z的最小坐标）
 - `06'21s` `/clone 19279 64 19166 (2 0 2) to 19268 64 19166`：再次举例，将3x1x3区域内的所有方块复制到目标位置
   
-#### References
+### References
 - [`/clone`命令参考手册](cmd_clone)
 - [`/clone`命令论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=122)
