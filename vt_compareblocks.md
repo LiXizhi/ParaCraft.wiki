@@ -1,7 +1,5 @@
 ## Compareblocks命令教学
 
-### Compareblocks命令教学
-
 [video](http://static.video.qq.com/TPout.swf?vid=j0316i5ks93)
 
 - `00'02s` `/compareblocks 区域坐标1 to 区域坐标2`：比较2个区域内的所有方块是否一致，若一致返回true并继续执行下一行命令。主要用来制作密码机关。完整`密码墙机关`举例：
@@ -16,6 +14,6 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`04'38s` `/tip ding`：若前面命令中的2个区域一致，则显示`ding`
 - `08'08s` 对比举例：用红石电路实现`密码墙机关`（要复杂很多）
 
-#### References
+### References
 - [`/compareblocks`命令参考手册](cmd_compareblocks)
 - [`/compareblocks`命令论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=125)
