@@ -1,7 +1,5 @@
 ## 电影方块教学1
 
-### 电影方块教学1
-
 [video](http://static.video.qq.com/TPout.swf?vid=u0128me1o4e)
 
 - `00'10s` 电影方块：`E键`-->`电影`-->电影方块 id:228-->`右键单击`进行编辑
