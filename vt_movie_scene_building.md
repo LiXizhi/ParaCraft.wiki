@@ -1,7 +1,5 @@
 ## 电影场景教学
 
-### 电影场景教学
-
 [video](http://static.video.qq.com/TPout.swf?vid=m0127unsnk9)
 
 - `00'00s` 早期电影场景欣赏（可跳过）
@@ -23,6 +21,6 @@
      - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/replace -all 93 137 50`：在半径50的范围内，将93浅绿羊毛换成137深绿羊毛，方块不相邻
      - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/replace -all 17 0 50`：在半径50的范围内，将17冰换成0空气，方块消失
 
-### 参考
+### References
 - [地形笔刷工具](item_TerrainBrush)
 - [批量编辑命令教学](vt_batch_editing)
