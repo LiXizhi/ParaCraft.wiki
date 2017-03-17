@@ -1,7 +1,5 @@
 ## 电影方块教学4
 
-### 电影方块教学4
-
 [video](http://static.video.qq.com/TPout.swf?vid=v0141g6vz58)
 
 - `00'15s` DIY物品：
