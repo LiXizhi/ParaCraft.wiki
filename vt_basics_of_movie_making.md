@@ -1,7 +1,5 @@
 ## 电影理论教学
 
-### 电影理论教学
-
 [video](http://static.video.qq.com/TPout.swf?vid=e0156ebfqvt)
 
 - `00'00s` 剧本基础：
