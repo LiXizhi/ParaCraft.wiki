@@ -7,15 +7,17 @@
 * [[安装与基础创作|vt_basic_creation]]
 
 ### 创作进阶：
-* [[镜像与缩放|vt_mirror_and_scale]]
-* [含羞草与含羞石](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=73)
-* [[传送石|vt_teleport_stone]]
-* [[记忆学习|vt_block_memory]]
 * [音乐](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=61)
-* [音符盒](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=262)
-* [[相册|vt_painting]]
+* [含羞草与含羞石](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=73)
 * [出生点](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=79)
 * [[光源颜色|vt_torchcolor]]
+* [TNT炸药](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=72)
+* [[嵌入链接|vt_embed_url]]
+* [[镜像与缩放|vt_mirror_and_scale]]
+* [[传送石|vt_teleport_stone]]
+* [[记忆学习|vt_block_memory]]
+* [[相册|vt_painting]]
+* [音符盒](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=262)
 
 ### 电路教学：
 * [电路简介，输入输出，充能](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=156)
@@ -24,7 +26,6 @@
 * [锁存器，中继器](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=158)
 * [连闪器，自动门，隐藏门](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=159)
 * [脉冲器，循环活塞，双向电梯](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=160)
-* [TNT炸药](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=72)
 
 ### 人物教学：
 * [人物对话](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=69)
