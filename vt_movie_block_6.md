@@ -1,7 +1,5 @@
 ## 电影方块教学6
 
-### 电影方块教学6
-
 [video](http://static.video.qq.com/TPout.swf?vid=m0157t7jdgx)
 
 - `00'10s` `/fov 1.04`：调整视角，默认值1.04，数值越大视角越扩张
@@ -23,7 +21,7 @@
 - `25'03s` `/activate 19127 70 19337`：激活坐标方块
 - `25'22s` 其他拍摄花絮 
 
-### 参考
+### References
 - [/loadtemplate命令教学视频](vt_loadtemplate)
   - [/savetemplate命令手册](cmd_savetemplate)
   - [/loadtemplate命令手册](cmd_loadtemplate)
