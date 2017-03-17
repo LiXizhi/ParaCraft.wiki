@@ -1,7 +1,5 @@
 ## 电影方块教学3
 
-### 电影方块教学3
-
 [video](http://static.video.qq.com/TPout.swf?vid=d0128c5rpzd)
 
 - `01'07s` 演员创造和消除方块是可以被录制的，拖动时间轴可反复查看录制效果
