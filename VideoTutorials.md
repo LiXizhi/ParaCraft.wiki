@@ -53,7 +53,7 @@
 * [[电影方块教学6|vt_movie_block_6]]
 * [[光影命令的原理与应用|vt_shader]]
 * [[Bmax与骨骼系统教学|vt_bmax_and_animation]]
-* [[电影方块教学7|vt_movie_block_7]]
+* [[电影方块教学7：骨骼方块的原理与应用|vt_movie_block_7]]
 
 ### 编程教学：
 * [ParacraftSDK教学](http://www.paracraft.cn/archives/531?lang=zh)
