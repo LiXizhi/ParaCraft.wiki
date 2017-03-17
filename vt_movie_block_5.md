@@ -1,7 +1,5 @@
 ## 电影方块教学5
 
-### 电影方块教学5
-
 [video](http://static.video.qq.com/TPout.swf?vid=b0155krj6tr)
 
 - `00'20s` 界面模式切换，`Ctrl+F1`帮助
@@ -46,9 +44,9 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:19'04s` `/hide boundingbox`：隐藏包围盒
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:24'13s` 运动速度：默认值1，数值越小速度越慢
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:26'33s` 动作：`+`添加[动作编号](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=1371)（`Ctrl+F1`帮助-->命令帮助-->动作编号）
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:33'09s` 通过运动速度调节演员动作
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:41'30s` 动作的过程和结果
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:51'21s` 每帧的动作唯一确定
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:33'09s` 通过运动速度调节演员动作（`可跳过`）
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:41'30s` 动作的过程和结果（`可跳过`）
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`1:51'21s` 每帧的动作唯一确定（`可跳过`）
 - `1:56'36s` 镜头和构图
 - `2:03'24s` DIY物品与`/setblock`的配合
 - `2:10'53s` 出生点命令
