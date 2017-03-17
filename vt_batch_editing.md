@@ -25,5 +25,5 @@
 - [`/replace`命令参考手册](cmd_replace)
 - [`/del`命令参考手册](cmd_del)
 - [`/setblock`命令参考手册](cmd_setblock)
-- [批量编辑命令论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=75)
+- [批量编辑命令教学论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=75)
 - [地形笔刷工具](item_TerrainBrush)
