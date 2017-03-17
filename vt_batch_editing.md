@@ -20,7 +20,7 @@
 - `10'13s` `Alt+左键`：吸取材质
 
 ### References
-- [电影场景教学视频](vt_movie_scene_building)
+- [电影场景教学](vt_movie_scene_building)
 - [`/fill`命令参考手册](cmd_fill)
 - [`/replace`命令参考手册](cmd_replace)
 - [`/del`命令参考手册](cmd_del)
