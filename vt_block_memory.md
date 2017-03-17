@@ -26,8 +26,10 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`含羞石`周围相邻的六个方块状态发生改变（生成或消除）即触发 
 
 ### References
-- [机关教学1](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=o0383t3y3sq&auto=0)
-- [机关教学2](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=k0384f8fcfg&auto=0)
+- 机关教学1
+   - [video](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=o0383t3y3sq&auto=0)
+- 机关教学2
+   - [video](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=k0384f8fcfg&auto=0)
 - [传送石教学](vt_teleport_stone)
 - [记忆学习教学论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=67)
 
