@@ -1,7 +1,5 @@
 ## 电影方块教学7
 
-### 电影方块教学7
-
 [video](http://static.video.qq.com/TPout.swf?vid=r0315bgnr7x)
 
 - `00'25s` 全选建筑模型：
