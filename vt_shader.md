@@ -1,7 +1,5 @@
 ## 光影命令的原理与应用
 
-### 光影命令的原理与应用
-
 [video](http://static.video.qq.com/TPout.swf?vid=n0158ilamhi)
 
 - `00'19s` `/shader 1`：默认的，最简单的光影效果
