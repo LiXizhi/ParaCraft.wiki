@@ -7,13 +7,13 @@
 * [[安装与基础创作|vt_basic_creation]]
 
 ### 创作进阶：
-* [[记忆学习|vt_block_memory]]
-* [[传送石|vt_teleport_stone]]
 * [[镜像与缩放|vt_mirror_and_scale]]
+* [含羞草与含羞石](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=73)
+* [[传送石|vt_teleport_stone]]
+* [[记忆学习|vt_block_memory]]
 * [音乐](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=61)
 * [音符盒](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=262)
 * [[相册|vt_painting]]
-* [含羞草与含羞石](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=73)
 * [出生点](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=79)
 * [[光源颜色|vt_torchcolor]]
 
