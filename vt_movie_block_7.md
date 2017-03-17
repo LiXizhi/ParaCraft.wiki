@@ -1,4 +1,4 @@
-## 电影方块教学7
+## 电影方块教学7：骨骼方块的原理与应用
 
 [video](http://static.video.qq.com/TPout.swf?vid=r0315bgnr7x)
 
