@@ -11,7 +11,7 @@
 * [含羞草与含羞石](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=73)
 * [出生点](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=79)
 * [[光源颜色|vt_torchcolor]]
-* [[TNT炸药|vt_tnt]]
+* [[TNT炸药|vt_block_tnt]]
 * [[嵌入链接|vt_embed_url]]
 * [[镜像与缩放|vt_mirror_and_scale]]
 * [[传送石|vt_teleport_stone]]
