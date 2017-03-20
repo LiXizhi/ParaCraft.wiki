@@ -17,5 +17,10 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->黄框选中`藤蔓` id:162 或`梯子` id:166，`右键单击`拉动`可移动木箱`
 
 ### References
+- [`/music`命令参考手册](cmd_music)
+音乐教学
+- [`/text`命令参考手册](cmd_text)
+- [`/move`命令参考手册](cmd_move)
+主角视角和传送教学
 - [记忆学习教学](vt_block_memory)
 - [含羞草与含羞石教学论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=73)
