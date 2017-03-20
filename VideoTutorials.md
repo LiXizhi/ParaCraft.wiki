@@ -17,7 +17,7 @@
 * [[传送石|vt_teleport_stone]]
 * [[记忆学习|vt_block_memory]]
 * [[相册|vt_painting]]
-* [音符盒](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=262)
+* [[音符盒|vt_block_note]]
 
 ### 电路教学：
 * [电路简介，输入输出，充能](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=156)
