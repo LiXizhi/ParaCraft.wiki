@@ -22,5 +22,6 @@
 - [`/text`命令参考手册](cmd_text)
 - [`/move`命令参考手册](cmd_move)
 主角视角和传送教学
+出生点教学
 - [记忆学习教学](vt_block_memory)
 - [含羞草与含羞石教学论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=73)
