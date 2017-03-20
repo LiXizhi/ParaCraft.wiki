@@ -8,7 +8,7 @@
 
 ### 创作进阶：
 * [音乐](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=61)
-* [含羞草与含羞石](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=73)
+* [[含羞草与含羞石|vt_block_sensor]]
 * [出生点](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=79)
 * [[光源颜色|vt_torchcolor]]
 * [[TNT炸药|vt_block_tnt]]
