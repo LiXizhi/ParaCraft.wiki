@@ -4,7 +4,7 @@
 
 - `00'09s` `含羞草` id:221 相当于压力板+命令方块：
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`右键单击` `含羞草`
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t 1 /music 5`：第1秒播放系统内置音乐5
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t 1 /music 5`：第1秒播放系统内部声音5
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t 2 /text 文字`：第2秒显示情景字幕
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t ~3 /text`：过3秒字幕结束
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t ~1 /move @a x y z`：过1秒将主角传送到坐标位置
