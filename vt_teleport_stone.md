@@ -2,7 +2,7 @@
 
 [video](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=z0331l2wx6g&auto=0)
 
-- `00'16s` `传送石`可将人物传送到指定地点：
+- `00'16s` `传送石` id:110 可将人物传送到指定地点：
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->将`传送石`放置在目的地
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Ctrl+左键`选中`按钮`（或`压力板`）
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->点击左侧属性框中的`编程`
