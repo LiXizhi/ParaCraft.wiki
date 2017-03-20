@@ -7,7 +7,7 @@
 * [[安装与基础创作|vt_basic_creation]]
 
 ### 创作进阶：
-* [音乐](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=61)
+* [[音乐|vt_music]]
 * [[含羞草与含羞石|vt_block_sensor]]
 * [出生点](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=79)
 * [[光源颜色|vt_torchcolor]]
