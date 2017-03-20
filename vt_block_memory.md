@@ -21,15 +21,16 @@
 - `06'18s` `命令方块`也可进行记忆学习
 - `07'10s` `拉杆`因有两个状态，不可进行记忆学习
 - `07'21s` `含羞草`可进行记忆学习：人物触碰`含羞草`即触发
-- `08'03s` `含羞石`可进行记忆学习：
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`含羞石`上有`可移动木箱`经过即触发（`右键单击`可推动`可移动木箱`） 
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`含羞石`周围相邻的六个方向上任一方块状态发生改变（生成或消除）即触发 
+- `08'03s` `含羞石`可进行记忆学习： 
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`含羞石`周围相邻的六个方向上任一方块状态发生改变（生成或消除，有`可移动木箱`动态经过）即触发
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`右键单击`推动`可移动木箱` 
 
 ### References
 - 机关教学1
    - [video](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=o0383t3y3sq&auto=0)
 - 机关教学2
    - [video](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=k0384f8fcfg&auto=0)
+- [含羞草与含羞石教学](vt_block_sensor)
 - [传送石教学](vt_teleport_stone)
 - [记忆学习教学论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=67)
 
