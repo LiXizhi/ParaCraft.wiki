@@ -2,7 +2,7 @@
 
 [video](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=k0380jvubux&auto=0)
 
-- `00'05s` `TNT`炸药：id:196，当它的周围有`红石信号`时会炸出3x3的坑，不可撤销
+- `00'05s` `TNT`炸药 id:196 当它的周围有`红石信号`时会炸出3x3的坑，不可撤销
 - `00'14s` `红石信号`包括：
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->红石火把 id:192，红石块 id:157，红石线 id:189
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->按钮 id:105，拉杆 id:190，压力板 id:201&id:200
