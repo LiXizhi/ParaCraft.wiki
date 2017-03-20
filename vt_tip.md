@@ -21,4 +21,5 @@
 
 ### References
 - [`/tip`命令参考手册](cmd_tip)
+- [`/t`命令参考手册](cmd_t)
 - [`/tip`命令论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=99)
