@@ -32,7 +32,7 @@
 * [多次对话和交易](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=84)
 * [二次对话](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=87)
 * [NPC动作和传送](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=70)
-* [主角传送和视角](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=89)
+* [主角视角和传送](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=89)
 
 ### 命令行：
 * [[Tip|vt_tip]]
