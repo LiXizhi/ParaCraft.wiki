@@ -25,4 +25,4 @@
 ### References
 - [`/midi`命令参考手册](cmd_midi)
 - [音乐教学](vt_music)
-- [音符盒教学论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=67)
+- [音符盒教学论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=262)
