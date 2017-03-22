@@ -1,6 +1,6 @@
 ## 含羞草与含羞石教学
 
-[video](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=k0331trrwfv&auto=0)
+[video](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=k03863kh5xt&auto=0)
 
 - `00'09s` `含羞草` id:221 相当于压力板+命令方块：
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`右键单击` `含羞草`
@@ -18,10 +18,10 @@
 
 ### References
 - [`/music`命令参考手册](cmd_music)
-音乐教学
 - [`/text`命令参考手册](cmd_text)
 - [`/move`命令参考手册](cmd_move)
 主角视角和传送教学
 出生点教学
+- [音乐教学](vt_music)
 - [记忆学习教学](vt_block_memory)
 - [含羞草与含羞石教学论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=73)
