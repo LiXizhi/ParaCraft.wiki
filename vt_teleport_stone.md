@@ -26,4 +26,4 @@
 - 机关教学2
    - [video](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=k0384f8fcfg&auto=0)
 - [记忆学习教学](vt_block_memory)
-- [传送石教学论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=67)
+- [传送石教学论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=71)
