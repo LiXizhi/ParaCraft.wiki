@@ -14,7 +14,7 @@
 - `06'08s` 通过`/mirror`命令实现镜像：
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->复制：`/mirror 对称轴 区域坐标 to 对称轴上任一点坐标`，例如`/mirror x 19298 64 19165 (10 0 10) to 19298 64 19172`
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->不复制：`/mirror -no_clone 对称轴 区域坐标 to 对称轴上任一点坐标`，例如`/mirror -no_clone x 19298 64 19165 (10 0 10) to 19298 64 19172` 
-- `09'08s` `缩放`功能可将区域方块，沿指定方向成倍缩放
+- `09'08s` `缩放`功能可将区域方块，沿指定方向任意缩放
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Ctrl+左键`选中区域方块
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->鼠标移至左侧属性框中的`变换`：
      - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Shift+左键`可将选中区域复制到鼠标所在位置
