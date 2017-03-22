@@ -1,6 +1,6 @@
 ## 音乐教学
 
-[video](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=m0332tkf6q2&auto=0)
+[video](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=s0386xlr78b&auto=0)
 
 - `00'08s` `右键单击` `唱片机` id:217 -->输入内部声音：数字[1-6]-->`左键单击` `唱片机`播放音乐-->再次`左键单击` `唱片机`关闭音乐
 - `00'44s` `右键单击` `命令方块`-->输入`/music 5`-->点击`按钮`播放音乐-->回车，输入`/music`，再次回车关闭音乐
