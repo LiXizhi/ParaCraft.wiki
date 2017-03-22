@@ -2,14 +2,16 @@
 
 [video](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=y038643whqn&auto=0)
 
-- `00'47s` `镜像`功能可将区域方块沿指定原点对称复制
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->将`传送石`放置在目的地
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Ctrl+左键`选中`按钮`（或`压力板`）
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->点击左侧属性框中的`编程`
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`左键单击`选中目的地的`传送石`
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->点击`记忆学习`
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->学习成功后，关闭左侧属性框，点击`按钮`人物即被传送到`传送石`所在位置
-- `01'36s` 通过开关，人物可沿`传送石`轨道滑行：
+- `00'47s` `镜像`功能可将区域方块，根据指定中心点和方向对称复制
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Ctrl+左键`选中区域方块
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Alt+左键`设置中心点
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->点击左侧属性框中的`镜像`
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->选择`镜像的轴x y z`，即镜像方向
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`复制方式`默认为`复制`；若选择`不复制`，则只显示镜像后的区域方块，原始区域方块消失
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->点击`确定`，区域方块即被对称复制
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Ctrl+Z`可撤销操作
+- `05'03s` `/circle 10`：创建半径为10的圆形 
+- `06'08s` 通过开关，人物可沿`传送石`轨道滑行：
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->搭建`传送石`轨道
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Ctrl+左键`选中`压力板`
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->点击`编程`
