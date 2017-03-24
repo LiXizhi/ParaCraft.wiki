@@ -1,6 +1,6 @@
 ## Clone命令教学
 
-[video](http://static.video.qq.com/TPout.swf?vid=r0317hrgzk8)
+[video](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=v0386c0ft1w&auto=0)
 
 - `00'02s` `/clone 源区域坐标 to 目标坐标`：将源区域内的所有方块复制到目标位置
 - `00'21s` `/clone 18963 21 18766 (30 8 14) to 18965 56 18779`：将该区域内的所有方块复制到目标位置
