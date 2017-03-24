@@ -20,12 +20,12 @@
 * [[音符盒|vt_block_note]]
 
 ### 电路教学：
-* [电路简介，输入输出，充能](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=156)
-* [向上下传导，逻辑电路](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=157)
-* [向上传导补充](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=134)
-* [锁存器，中继器](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=158)
-* [连闪器，自动门，隐藏门](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=159)
-* [脉冲器，循环活塞，双向电梯](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=160)
+* [[电路教学1：电路简介，输入输出，充能|vt_circuit_1]]
+* [[电路教学2：向上下传导，逻辑电路|vt_circuit_2]]
+* [[电路教学3：锁存器，中继器|vt_circuit_3]]
+* [[电路教学4：连闪器，自动门，隐藏门|vt_circuit_4]]
+* [[电路教学5：脉冲器，循环活塞，双向电梯|vt_circuit_5]]
+* [[电路教学6：向上导体|vt_circuit_6]]
 
 ### 人物教学：
 * [人物对话](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=69)
