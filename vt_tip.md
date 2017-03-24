@@ -1,6 +1,6 @@
 ## Tip命令教学
 
-[video](http://static.video.qq.com/TPout.swf?vid=d03176m9zfl)
+[video](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=c0386xbp99k&auto=0)
 
 - `00'02s` 用[`/tip`提示命令](cmd_tip)实现倒计时显示：3, 2, 1, Start!
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`00'23s` 显示多行tips提示：
