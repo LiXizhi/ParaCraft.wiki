@@ -1,6 +1,6 @@
 ## 镜像与缩放教学
 
-[video](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=y038643whqn&auto=0)
+[video](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=t0386wvwjti&auto=0)
 
 - `00'47s` `镜像`功能可将区域方块，根据指定中心点和方向对称复制
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Ctrl+左键`选中区域方块
@@ -10,8 +10,8 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`复制方式`默认为`复制`；若选择`不复制`，则只显示镜像后的区域方块，原始区域方块消失
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->点击`确定`，区域方块即被对称复制
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Ctrl+Z`可撤销操作
-- `05'03s` `/circle 10`：创建半径为10的圆形 
-- `06'08s` 通过`/mirror`命令实现镜像：
+- `05'02s` `/circle 10`：创建半径为10的圆形 
+- `06'07s` 通过`/mirror`命令实现镜像：
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->复制：`/mirror 对称轴 区域坐标 to 对称轴上任一点坐标`，例如`/mirror x 19298 64 19165 (10 0 10) to 19298 64 19172`
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->不复制：`/mirror -no_clone 对称轴 区域坐标 to 对称轴上任一点坐标`，例如`/mirror -no_clone x 19298 64 19165 (10 0 10) to 19298 64 19172` 
 - `09'08s` `缩放`功能可将区域方块，沿指定方向任意缩放
