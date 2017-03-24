@@ -11,12 +11,9 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/addrule Player JumpUpSpeed 5`：人物向上跳跃速度。系统默认值为6.5
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/music 5`：播放系统内部声音5
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/addrule Player CanJumpInAir false`：人物不能连跳
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/addrule Block CanPlace 190 87`：拉杆只能放在萤石上 
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/clearbag`： 清空背包 
-
-
-
-`：第1秒
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/addrule Block CanPlace 190 87`：`拉杆` id:190 只能放在`萤石` id:87 上 
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/addrule Block CanPlace 105 23`：`按钮` id:105 只能放在`红色羊毛` id:23 上
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/clearbag`：清空背包 
 - `08'50s` 连续音符可以以1为起点，音调比以0为起点的高
 - `09'35s` 用`/midi`命令代替`音符盒`： 
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->/midi 1：c调do
