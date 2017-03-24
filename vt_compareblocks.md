@@ -1,6 +1,6 @@
 ## Compareblocks命令教学
 
-[video](http://static.video.qq.com/TPout.swf?vid=j0316i5ks93)
+[video](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=q0386wf1v19&auto=0)
 
 - `00'02s` `/compareblocks 区域坐标1 to 区域坐标2`：比较2个区域内的所有方块是否一致，若一致返回true并继续执行下一行命令。主要用来制作密码机关。完整`密码墙机关`举例：
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`01'11s` 在区域2创建正确的`密码墙`
