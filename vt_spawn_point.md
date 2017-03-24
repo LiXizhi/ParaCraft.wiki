@@ -11,8 +11,10 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/addrule Player JumpUpSpeed 5`：人物向上跳跃速度。系统默认值为6.5
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/music 5`：播放系统内部声音5
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/addrule Player CanJumpInAir false`：人物不能连跳
-  拉杆只能放在萤石上：/addrule Block CanPlace 190 87
-  清空背包：/clearbag
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/addrule Block CanPlace 190 87`：拉杆只能放在萤石上 
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/clearbag`： 清空背包 
+
+
 
 `：第1秒
 - `08'50s` 连续音符可以以1为起点，音调比以0为起点的高
