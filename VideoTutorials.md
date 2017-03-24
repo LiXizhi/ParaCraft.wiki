@@ -30,7 +30,7 @@
 ### 人物教学：
 * [人物对话](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=69)
 * [多次对话和交易](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=84)
-* [二次对话](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=87)
+* [人物二次对话](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=87)
 * [NPC动作和传送](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=70)
 * [主角视角和传送](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=89)
 
