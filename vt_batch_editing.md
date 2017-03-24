@@ -1,6 +1,6 @@
 ## 批量编辑命令教学
 
-[video](http://static.video.qq.com/TPout.swf?vid=v031640n3i6)
+[video](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=o03867v9wf0&auto=0)
 
 - `00'08s` `Shift+Alt+右键`：批量换色
 - `00'57s` `/replace -all 原id 新id 半径`：替换区域内指定类型的所有方块（方块可以不相邻）
