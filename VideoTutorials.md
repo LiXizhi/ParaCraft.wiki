@@ -29,7 +29,7 @@
 
 ### 人物教学：
 * [[人物对话|vt_dialog]]
-* [[人物对话|vt_multi_dialog]]
+* [[多次对话和交易|vt_multi_dialog]]
 * [[人物二次对话|vt_conditional_dialog]]
 * [[NPC动作和传送|vt_NPC_action_and_teleport]]
 * [[主角视角和传送|vt_avatar_viewpoint_and_teleport]]
