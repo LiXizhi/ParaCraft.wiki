@@ -2,7 +2,7 @@
 
 [video](https://imgcache.qq.com/tencentvideo_v1/playerv3/TPout.swf?max_age=86400&v=20161117&vid=g038004atmw&auto=0)
 
-- `00'21s` 通过主角背包中是否存在一种物品，实现二次对话，以绿宝石 id:156 为例：
+- `00'21s` 通过主角背包中有无一种物品，实现二次对话，以绿宝石 id:156 为例：
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`右键单击` 命令方块
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->将`命令行`书1（`E键` `机关`下）放入命令方块的第三格
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`右键单击` `命令行`书1-->`编辑`对话：
