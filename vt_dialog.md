@@ -4,7 +4,7 @@
 
 - `00'11s` 放置NPC：
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`E键`-->`人物`-->`通用人物` id:30001，即在主角位置生成NPC，靠近NPC可将其推动
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`右键单击`NPC-->可将NPC缩放，旋转，删除
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`右键单击`NPC-->可将NPC缩放，旋转，删除等
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`右键单击`NPC-->`属性`-->可给NPC取名，换肤等
 - `01'29s` `右键单击` `命令方块`，输入情景对话：
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`/t 1 /text 文字`：第1秒显示情景字幕
