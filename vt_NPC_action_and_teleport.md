@@ -10,8 +10,8 @@
      - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`[Ctrl+T]mouse`：鼠标黑框所在位置的坐标。side(5)：所在方块的顶面
      - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`[Ctrl+R]Relative to player`：鼠标黑框相对于主角的位置坐标
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->鼠标黑框选中目的地
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Ctrl+T`复制鼠标黑框的位置坐标19255 63 19148
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->回车，输入`/move @NPC名字 19255 63 19148  
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`Ctrl+T`复制鼠标黑框的位置坐标`19255 63 19148`
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->回车，输入`/move @NPC名字 19255 63 19148`  
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->再次回车，NPC即被传送到目的地
 - `05'24s` `右键单击`NPC（`E键` `人物`下）-->`属性`-->可给NPC取名，换肤等
 - `05'56s` `/velocity @NPC名字 0 10 0`：`0 10 0`分别代表x y z轴上的速度，x和z轴上的速度为0，y轴上的速度为10，效果为NPC高跳
