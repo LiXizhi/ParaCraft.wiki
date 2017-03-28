@@ -27,6 +27,7 @@
      - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`clearbag 98 1`：清除主角背包中1个木块
      - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->`give 142 1`：给予主角背包1个金块
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->将`命令行`书放在1个木块后面，即当主角背包中木块的数量≥1，会触发`命令行`书
+- `07'57s` 查看效果
 - `10'22s` 给物品改名字，以金块为例：
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->在下方常用物品栏黄框选中金块
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->回车，输入`/name 金元宝`，再次回车
