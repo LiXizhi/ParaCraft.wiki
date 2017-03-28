@@ -22,6 +22,6 @@
 - [`/anim`命令参考手册](cmd_anim)
 - [`/move`命令参考手册](cmd_move)
 - [`/velocity`命令参考手册](cmd_velocity)
-- [Setblock命令教学：绝对坐标和相对坐标](vt_setblock)
+- [Setblock命令教学：绝对和相对坐标](vt_setblock)
 - [人物对话教学：放置NPC](vt_dialog)
 - [NPC动作和传送教学论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=70)
