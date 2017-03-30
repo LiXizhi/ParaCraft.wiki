@@ -10,8 +10,6 @@
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->原理：压力板会给所在的方块强充能，被强充能的方块可以激活下方的红石线。粘性活塞通电时将方块推出，不通电时将方块吸回
 - `06'15s` 32. `隐藏门`：打开拉杆，`隐藏门`出现；关闭拉杆，`隐藏门`消失
   - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->原理：一格十字形红石线可以向周围导电
-- `10'45s` 27. `中继器-充能`：被弱充能的铁块激活前方相邻的`中继器`，电路继续延伸；通电的`中继器`给前方相邻的铁块强充能，电路继续延伸
-  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->原理：被充能的方块，不论强与弱，都可以激活前方相邻的`中继器`；通电的`中继器`会给前方相邻的方块强充能
 
 ### References
-- [电路教学3论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=159)
+- [电路教学4论坛链接](http://bbs.paraengine.com/forum.php?mod=viewthread&tid=159)
