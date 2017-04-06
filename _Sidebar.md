@@ -10,8 +10,8 @@
 * [[教学作品|TutorialsList]]
   * [[制作作品网站|CreateWorldPage]]
 * [更新日志2017](ChangeLog)
-  - [日志2016](ParaCraft Change Log 2016)
-  - [日志2015](ParaCraft Change Log 2015)
-  - [日志2014](ParaCraft Change Log 2014)
-  - [日志2012-2013](ParaCraft Change Log 2012-2013)
+  * [日志2016](ParaCraft-Change-Log-2016)
+  * [日志2015](ParaCraft-Change-Log-2015)
+  * [日志2014](ParaCraft-Change-Log-2014)
+  * [日志2012-2013](ParaCraft-Change-Log-2012-2013)
 * [加盟我们](JoinUs)
