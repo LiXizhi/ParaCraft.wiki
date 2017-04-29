@@ -69,7 +69,7 @@
 
 > R
 
-[rain](cmd_rain) | [rand](cmd_rand) | [record](cmd_record) | [recorder](cmd_recorder) | [reflection](cmd_reflection) | [register](cmd_register) | [registeritem](cmd_registeritem) | [registerurlprotocol](cmd_registerurlprotocol) | [renderdist](cmd_renderdist) | [replace](cmd_replace) | [replacetexture](cmd_replacetexture) | [resume](cmd_resume) | [return](cmd_return) | [ring](cmd_ring) | [rotate](cmd_rotate) | [rsync](cmd_rsync) | [rule](cmd_rule) | 
+[rain](cmd_rain) | [rand](cmd_rand) | [record](cmd_record) | [recorder](cmd_recorder) | [reflection](cmd_reflection) | [register](cmd_register) | [registeritem](cmd_registeritem) | [registerurlprotocol](cmd_registerurlprotocol) | [renderdist](cmd_renderdist) | [replace](cmd_replace) | [replacetexture](cmd_replacetexture) | [resume](cmd_resume) | [return](cmd_return) | [ring](cmd_ring) | [rotate](cmd_rotate) | [rsync](cmd_rsync) | [rule](cmd_rule) |  [runat](cmd_runat) |
 
 > S
 
