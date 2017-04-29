@@ -14,5 +14,12 @@ function helloworld
   tip hello!
 functionend
 ```
-
+定义一个命令函数的开头。
+例子：
+function helloworld
+  tip hello!
+functionend
+【译者】可以使用call命令进行函数调用
+例如：
+call helloworld
 <!-- END_AUTOGEN-->
