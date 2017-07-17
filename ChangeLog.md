@@ -1,6 +1,44 @@
 ## ParaCraft Change Log 2017
 > Click [here](http://www.evernote.com/l/ALGymMtcwlJDT5c6frUlCQPzTAbHn8LqLwE/) for most recent daily log
 
+2017.7.15-2017.7.16
+- NPL Debugger watch window can now view table object in details.
+- added commonlib.serialize_in_length()
+- added calling log API example in nplruntime c++ plugin samples.
+- kanban discussion for leaders
+- /replace -all command support from_data and to_data
+- NPL http debugger allow examine variables with namespaces like a.b.c
+- changed command block response time so that it can detect fast rail detector.
+- fix picking buffer render frame when there are multiple manipulators and not all are visible.
+
+2017.7.9-2017.7.14
+- haqi pay and login backend (30%)
+- mc exporter 1.1 published to support new mc blocks
+- fix offsetworld and add reset light method
+- bmax model will now merge coplanar faces
+- bmax model will now use lod by default
+- several engine fix like editbox middle align
+- region xml file uses compressed format when file size is bigger than 10kb.
+- keepwork private project is ready to use.
+- git.keepwork.com now support github login.
+
+2017.7.6-2017.7.8
+- fixed rail detector bug when car and player are top of it.
+- kanban tutorial improved.
+- git.keepwork.com now support keepwork.com account with github account binded.
+- pov ray project started
+- /show vision command added for debugging AI vision object.
+
+2017.7.1-2017.7.5
+- oauth interface for keepwork
+- block region now support zip compression when file is bigger.
+- Para XML reader now support reading from zip compressed file.
+- attribute fields now support hash look up.
+- training for kanban of project management and refined kanban.
+- keep work payment interface and certifications.
+- fbx particle system deployed
+- numerous bug fixes in keepwork
+
 2017.6.18-2017.7.1
 - vision context in AI module
 - tatfook wiki site
@@ -9,8 +47,8 @@
 
 2017.6.15-2017.6.17
 - improved /end 1 command to allow a movie block to end immediately
-- [1%] ModelShare mod designed and reviewed. 
-- Summer of Code 2017 begins and 4 students enrolled. 
+- [1%] ModelShare mod designed and reviewed.
+- Summer of Code 2017 begins and 4 students enrolled.
 
 2017.6.12-2017.6.14
 - TableDB feature complete alpha 1 finished. Review in progress
