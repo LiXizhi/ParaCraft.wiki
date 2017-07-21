@@ -8,12 +8,18 @@
 **description:**
 
 ```
- set a block attribute currently only "speedReduction" is supported. e.g.
-/block block_id attr_name attr_value
+ set a block template's attribute 
+@param block_id: block id or name
+@param attr_name: "speedReduction", "visible", etc 
+e.g.
+/block MovieClip visible false     :hide all movie blocks
 /block 8 speedReduction 0.3
-/block 9 speedReduction 0.3
-/block 118 speedReduction 0.1
 ```
 
 <!-- END_AUTOGEN-->
-设置一个方块的属性，目前只支持“减速”。
+设置一个方块的属性
+
+举例： 隐藏所有的电影方块，隐藏方块的功能不消失
+```
+/block MovieClip visible false
+```
