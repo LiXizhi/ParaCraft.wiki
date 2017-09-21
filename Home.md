@@ -1,3 +1,5 @@
+## 此wiki已经停止更新，请移步 http://keepwork.com/official/paracraft
+
 ## 欢迎来到Paracraft WIKI网站
 
 动画制作教学 | NPL编程教学 | 用户作品
