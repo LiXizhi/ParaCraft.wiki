@@ -1,6 +1,180 @@
 ## ParaCraft Change Log 2017
 > Click [here](http://www.evernote.com/l/ALGymMtcwlJDT5c6frUlCQPzTAbHn8LqLwE/) for most recent daily log
 
+2017.11.7
+- continue NPL CAD tutorial 5.0 script
+- fix UI layout for English version of paracraft
+- added install guide for movie codec
+- fixed crash of movie codec in non-stereo audio configuration.
+- fixed "min-width" layout in mcml v1 for floating to new line when line width exceeds. 
+
+2017.11.3-2017.11.6
+- fixed child movie block start time not taking effect in parent movie block. 
+- fix under water ocean color in cross platform shaders
+- fixed ending movie time not persistent when there is a start time. 
+- localization for paracraft official mods
+- opengl win32 branch can now be compiled and partially run.
+
+2017.11.1-2017.11.2
+- fix alignment for mcmlv2 window
+- fix embedded resource and added default cursor resource
+- fixed cursor show in static NPLRuntime mode when accelerator list is not available.
+- added destroy method of ParaEngineCore for embedded applications.
+- mcml browser(ctrl+F3) now support both v1 and v2, easy debugging v2 pages now
+- mcml browser window is made stand-alone and updated wiki doc about it
+- NPLRuntime server version now can be built under Mac OSX with either gcc or XCode(clang). File Monitor and package path is also fixed in MAC for web development.
+
+2017.10.26-2017.10.31
+- fixed fbx texture not loaded in zip archive file
+- PAC contest review process defined
+- fixed compile errors for MAC OSX. 
+
+2017.10.13-2017.10.25
+- NPL research center opening ceremony on 2017.10.22
+- company Intranet website updated
+- fix /loadtemplate with bmax file
+- fix potential based object reparent crash
+- mcml v2 with owner draw controls
+- directX to opengl auto shader compiler
+- keepwork now supports diagram and board
+- logitow product preview version released
+- table db support force closing
+- NPLRuntime win32 opengl edition cmake done now generating client app with opengl render engine. Lots of  third party dependency added. 
+- keepwork now switched to zenhub and coding pipeline redesigned. 
+- table db collection can be closed and opened automatically on next query
+
+2017.10.10-2017.10.12
+- zip archive now support reading from embedded resource. 
+- CParaFile now supports a new mask field for reading from embedded resource regardless of filename
+- exposing loaded file interface to NPL scripting
+- NPL load async added. NPL main package's main file is always loaded. 
+- axis is shown when block manip is dragging
+- score system is designed with skill tagging and studied social tagging in linkedin skills.
+
+2017.10.1-2017.10.9
+- moved to new office: NPL search center
+- reconfigured IT and Intranet of new office with wireless and wired.  It is a very sophisticated infrastructure. 
+- NPLRuntime can now be configured to build as a static library
+- embedded resource cmake project added for embedding shader resources directly into the executable and is cross-platform
+- Server mode frame move is moved to NPL thread instead of main thread, to prevent NPL code in multiple thread. 
+
+2017.9.20-2017.9.27
+- block texture tiling supported. merged pr. 
+- fix mouse wheel event not called in script when camera is disabled. 
+- added unbase64 function. 
+- fix standard lua coroutine to support c call
+- fix block terrain not displayed on first tile
+- fix biped animation speed scale not applied bug when sliding down.  
+- docker pid1 reap examined. 
+- create new world now uses flat.txt with proper line ending. 
+- memory actor now default to ignore asset skin
+- fix actor music without camera in movie block
+
+2017.9.9-2017.9.19
+- rotate blocks algorithm refined to remove holes and gaps
+- coco patch of coroutines applied to original lua implementation. 
+- tableDB wal with more implementation. 
+- MCML v2 with pe_treeview and scrollable area. 
+- random texture for block engine discussed
+- multiple viewports support 30%
+- gitlab now running in cloud container with auto scale and Chinese locale. 
+- attend PAC speech in Shenzhen Univ. 
+- a very strange crash or high CPU bug with GC64 and lots of coroutines. 
+- improved block selection manipulators with Ctrl or shift + drag left/right mouse.
+- max movie clip length changed to very big. 
+- fixed pe_custom bug in mcml v2. 
+- cross platform shader project started. 
+- new keepwork dev pipeline defined. 
+- keepwork search and big file support 30%
+
+2017.9.1-2017.9.8
+- worker threads in async loader can not be configured
+- fix chrome plugin crash issue
+- mcml v2 developed several other controls and changed to DOM render mode. 
+- selected blocks now support rotation in any angle and direction graphically or via command line. 
+- keepwork oauth refined. 
+- haqi now uses keepwork account to register and login. 
+
+2017.8.24-2017.8.30
+- fix loadpackage bootstrapper
+- NPL pure server fully implemented. 
+- fix NPLRuntime FBX parser
+- added paracraft pure server bootstrapper and main loop. 
+
+2017.8.23
+- fix haqi quest delete with arbitrary id.
+- refined NPL CAD manual and template code
+- add new command line autosave="" for paracraft server mode 
+- paracraft pure server project added to github.com/lixizhi/paracraft
+
+2017.8.17-2017.8.21
+- /selectobj and /kill command refined to support a number of filters
+- NPL CAD 4.1  released
+- /spawn now support name property
+- SetDead supported on players. 
+- bipedobject support child objects
+- multiline editbox in mcml v2 implemented. 
+- fix empty chunk on client due to async loading on server side
+
+2017.8.8-2017.8.16
+- NPL CAD 3.7.2  released
+- weixin works: finding you
+- feature list of keepwork written
+- /kill entity command added
+- added FindEntities method 
+- all keepwork servers are moved to docker with jenkins CI/CD
+
+2017.8.2- 2017.8.7
+- feature list of keepwork and paracraft is written
+- /lod command added. and fixed lod of paraX model.
+- shadow map on opengl
+- fix add zip folder bug 
+- merge a number of pull requests from github. 
+- haqi is moved to tatfook server. vsphere studied. 
+- fixed movie with R key 
+- fix movie block not reset when there is no camera in it
+
+2017.7.28- 2017.8.1
+- haqi servers moved to tatfook IDC, lots of tests and script updates. 
+- fixed open shared files with overlapped IO.  Failing to add *.db to zip archive bug. 
+
+2017.7.22- 2017.7.27
+- fixed a very critical crash bug when calling download url requests under linux or when servermode is true.  All linux NPLRuntime are recommended to rebuild from source.  Any one who is using System.os.GetUrl() on linux should definitely apply the fix to avoid random crash. 
+- fix #!/usr/local/bin/npl under linux when running script
+- fix command line parameters without quotation marks
+- added sha1 and base64 in c++
+- added new command /lod on|off
+- all parax and bmax entity lod(level of detail) can now be toggled.
+
+2017.7.21
+- NPL mono lib under win32 is upgraded to mono 5.0 latest. 
+- fix neuron block reset display
+- added keepwork login on haqi
+- block template now support invisible block property. 
+- /block MovieClip visible false      command supported
+- fix camera mode player position not updated
+- fixed a bug that the player may be moving forward while focus is set to camera in a movie block.
+- fixed walking animation while mounted, such as on a railcar
+ 
+2017.7.19-2017.7.20
+- get block full data optimized
+- reset function added for block light grid
+- MovieCodecPlugin refactored into a stand alone application. MovieCodecPlugin changed location.
+- fixed /offsetworld can not close app bug.
+- ZipFile class added in main package. 
+
+2017.7.18
+- fix /sky sim command not taking effect when it is snowing or raining. 
+- added /cameradist command
+- Fix mount command with command block
+- fix audio capture when it is silent at first
+
+2017.7.17
+- multiple actor GUI text are always layered
+- /touchworld command added
+- bmax object LOD scaling now takes scaling into account. 
+- Fixed bmax lod scaling
+
 2017.7.15-2017.7.16
 - NPL Debugger watch window can now view table object in details.
 - added commonlib.serialize_in_length()
@@ -311,3 +485,14 @@
 - a trip to Beijing about education in applied math
 - chrome embeded framework is refined.
 - released NPL CAD 3.3 and 3.4 tutorial video
+
+
+
+
+
+
+
+
+
+
+
