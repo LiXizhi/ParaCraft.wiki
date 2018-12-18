@@ -1,14 +1,6 @@
 ## ParaCraft Change Log 2018
 > Click [here](https://www.evernote.com/l/ALH4dujLRWNLJrojVVJGCbedibH-0couHrE/) for most recent daily log
 
-- pattern matching algorithm design and implementation [40%]
-- [30%] css3 in mcml v2
-
-- yanzhong's chinese letter
-- UDP API design
-- checkout progress of game dev and cp branch
-- paracraft tutorials (agent)
-
 2018.12.14-2018.12.17
 - code block language configuration template file added
 - refactored default language configuration file for code block. 
