@@ -1,3 +1,5 @@
+change log still active: https://github.com/LiXizhi/ParaCraft/wiki/ChangeLog
+
 ## 此wiki已经停止更新，请移步 http://keepwork.com/official/paracraft
 
 ## 欢迎来到Paracraft WIKI网站
