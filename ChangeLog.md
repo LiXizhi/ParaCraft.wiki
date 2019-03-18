@@ -4,10 +4,90 @@
 - pattern matching algorithm design and implementation [40%]
 - [30%] css3 in mcml v2
 
-- yanzhong's chinese letter
 - checkout progress of game dev and cp branch
 - paracraft tutorials (agent)
-- 有个问题 include文件里面内嵌了include  好像不会报错
+- redesign paracraft/keepwork UI for learning.  SEO's proposition.  Consult professional team. spend all income of haqi from last month to Google/baidu/Ads and find the best channel.
+
+2019.3.12-2019.3.13
+- guideline for book project written
+- fix npl cad invalid model crash bug
+- added walkSpeed property to code actor
+- pricing for keepwork lessons done
+
+2019.3.5-2019.3.11
+- fixed railcar colliding and all entity collisions
+- MergeMarkdown mod implemented for merging all book chapters
+- paracraft book v0.1 merged
+- paracraft business web designed
+- all book chapters now have replace holders
+- refined builder close button
+- refined block list with coding as a category name
+
+2019.2.27-2019.3.4
+- NPL CAD v2 fully released with various bug fixes and translations
+- new NPL CAD lesson written
+- given a class on new block cad
+- OKR doc written and discussed
+- reviewed projects done by aizhi technology
+- refined biz doc and signed contract with hitmine  
+- fixed clone and added call function with return value in blockly
+- disabled dragging in blockly mode. 
+- fixed create new world with existing world name
+
+2019.2.23-2019.2.26
+- added should refresh filters and used in NPL cad auto refresh model
+- paracraft MAC version 2019 released
+- merged NPLCAD with blockly and refined refreshing logics
+
+2019.2.21-2019.2.22
+- fix partial compare and code actor two-way data binding fully implemented
+- fixed top menu pin with code block viewport layout
+- copy and paste keys in range supported in all movie block time lines. 
+- fix highlight code UI actor
+- code actor instance support both UI and 3d object
+- code actor instances editor now support click to pick
+- merged explorer app
+
+2019.2.19-2019.2.20
+- two way binding for page and toolbase objects
+- interview with jiemodui 
+- binding object between number, pos3, vector, radian, to string are implemented
+- EditCodeActor now support full data binding for all of its properties. 
+- reviewed new NPL cad code block API
+
+2019.2.15-2019.2.18
+- fixed rotation manip pick rendering bug
+- Code actor instance editor fully implemented
+- fixed haqi mobile version. 
+
+2019.2.13-2019.2.14
+- marketing recruiting and discussion
+- book projects allocated to team
+- ItemCodeActorInstance and manipulator implemented
+- fixed haqi mijiuhulu user corrupted data
+
+2019.2.10-12
+- written book 2.6-2.9
+- written book 1.0-1.1
+- code block and movie block now support unlimited actors
+- ItemCodeActorInstance added
+
+2019.2.9
+- written book 2.4-2.5
+- code block log support formatting.
+
+2019.2.5-2019.2.8
+- code block ask has return values
+- log window added to code block
+- serialization in length function refined
+- written book 2.1-2.3
+- ambition6 and hitmine.fi discussion with pertty
+- investigating haqi and keepwork network issues
+
+2019.2.2-2019.2.4
+- written book preface book
+- ItemCodeActor added and implemented
+- book cover page designed and outline written and discussed
 
 2019.2.1
 - added waitUntil to codeblock
