@@ -3,10 +3,74 @@
 
 - pattern matching algorithm design and implementation [40%]
 - [30%] css3 in mcml v2
+- exit window should show the version diff to inform user to upload and share again.
 
 - checkout progress of game dev and cp branch
 - paracraft tutorials (agent)
 - redesign paracraft/keepwork UI for learning.  SEO's proposition.  Consult professional team. spend all income of haqi from last month to Google/baidu/Ads and find the best channel.
+
+2019.5.10-2019.5.13
+- fixed code editor first time open does not show cef3 window bug
+- offline version of paracraft and cef3, disable auto update. change paracraft's default resolution to 1020
+
+2019.5.9
+- fix right click key focus and added GUIRoot:Focus to set real key focus back
+- code block window blockly window fixed auto focus and refined user guide. 
+- npl browser plugin has auto update now
+- httpdebug command line now support  auto increase port. 
+
+2019.5.1-2019.5.8
+- fix paracraft contract with partners
+- paraworld lesson merged
+- npl browser plugin released with code block window
+- refined paracraft online doc
+- reviewed zhongkeshiyan student works
+
+2019.4.27-2019.4.30
+- shadowCaster property added to code block
+
+2019.4.23-2019.4.26
+- added getMousePoint in code block
+- fixed operators default input in code block
+- fixed zorder of overlay for newly added ones
+- disabled overlay picking for code UI actors
+- a new lesson for PlatformMaker
+
+2019.4.9-2019.4.22
+- finished Paracraft book and submitted to editor for publishing
+- added zorder for overlay, actor overlay and code UI actor.
+- fixed clones with click event when movie actor index is changed in code block
+- fixed world share token timeout
+- fixed ask function with no actors in code block
+
+2019.4.5-2019.4.8
+- merged movie codec audio bug, movie video recorder to version 8
+- paracraft book review 
+- sales model for school refined and confirmed by ZhongkeShiyan School 
+- open asset file now support exclude filters
+- fix Chinese filename display in file selection dialogs
+
+2019.3.23-2019.4.4
+- sales model for schools and institutions
+- written lessons car race
+- biz site online and contacted many people
+- introduced paracraft to ZhongKeShiYan school's head masters. 
+- paracraft book review 
+- introduced paracraft to bengbu Mayor
+- added actor selection effect
+- fix url protocol and command line bug due to merge
+- visibity property is preserved when actor movie block is changed
+
+2019.3.22
+- fix chinese filename for NPL block cad
+- fix axis options in blockly NPL cad
+- new lesson: Chinese Char and CAD
+
+2019.3.14-2019.3.21
+- finished paracraft book initial edition: printed with 350 pages
+- fixed movie codec plugin 
+- fixed ABI for a few pull requests
+- deferred lighting reviewed
 
 2019.3.12-2019.3.13
 - guideline for book project written
