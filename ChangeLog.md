@@ -1,14 +1,6 @@
 ## ParaCraft Change Log 2019
 > Click [here](https://www.evernote.com/l/ALH4dujLRWNLJrojVVJGCbedibH-0couHrE/) for most recent daily log
 
-- pattern matching algorithm design and implementation [40%]
-- [30%] css3 in mcml v2
-- exit window should show the version diff to inform user to upload and share again.
-
-- checkout progress of game dev and cp branch
-- paracraft tutorials (agent)
-- redesign paracraft/keepwork UI for learning.  SEO's proposition.  Consult professional team. spend all income of haqi from last month to Google/baidu/Ads and find the best channel.
-
 2019.5.10-2019.5.13
 - fixed code editor first time open does not show cef3 window bug
 - offline version of paracraft and cef3, disable auto update. change paracraft's default resolution to 1020
