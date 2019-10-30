@@ -3,11 +3,13 @@
 **command: `/startserver`**
 
 **quick ref:**
-> /startserver [ip_host] [port]
+> /startserver [-tunnel room_key] [ip_host] [port]
 
 **description:**
 
 ```
-start private server on host port```
+start private server on host port
+@param -tunnel: start server via tunnel server
+```
 
 <!-- END_AUTOGEN-->

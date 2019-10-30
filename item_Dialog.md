@@ -1,3 +1,11 @@
+<!-- BEGIN_AUTOGEN: do NOT edit in this block -->
+
+**item: `对话剧本`**
+
+> * **name: ** Dialog
+> * **id: `10055`**
+
+<!-- END_AUTOGEN-->
 # Item Dialog
 Dialog is a rule item, which is defined by an xml file. Dialog rule is usually associated with an NPC entity. 
 When the NPC is clicked, the dialog rule is activated. It will display UI dialog to the user according to the 

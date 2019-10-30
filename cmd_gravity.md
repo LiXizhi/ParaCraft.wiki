@@ -8,8 +8,12 @@
 **description:**
 
 ```
-gravity of a given player
-/gravity [@playername] [value|9.81]
+gravity globally or a given player 
+@param playername: @a means player, or a player name. if not specified, it means the global gravity. 
+Examples: 
+/gravity 9.81   set global gravity to 9.81
+/gravity @a 9.81   only set the player's gravity to 9.81
+/gravity @test 9.81   only set the player's gravity to 9.81
 ```
 
 <!-- END_AUTOGEN-->

@@ -3,11 +3,14 @@
 **command: `/offsetworld`**
 
 **quick ref:**
-> /offsetworld offsetY]
+> /offsetworld offsetY
 
 **description:**
 
 ```
-offset the world vertically to make room for scene```
+Offset the entire world vertically to make room for very low or high blocks. 
+This is a very time comsuming job and should be used with care. It will search disk for all blocks.
+/offsetworld 2    : move all world blocks upwards by 2 blocks. 
+```
 
 <!-- END_AUTOGEN-->

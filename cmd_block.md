@@ -8,12 +8,18 @@
 **description:**
 
 ```
- set a block template's attribute 
+set a block template's attribute 
 @param block_id: block id or name
-@param attr_name: "speedReduction", "visible", etc 
+@param attr_name: "speedReduction", "visible", "light", "lightvalue", 
+"obstruction", "blockcamera", "climbable", etc 
 e.g.
 /block MovieClip visible false     :hide all movie blocks
 /block 8 speedReduction 0.3
+/block 62 light true
+/block 52 lightvalue 8
+/block ColorBlock blockcamera false
+/block ColorBlock climbable true
+/block ColorBlock obstruction false
 ```
 
 <!-- END_AUTOGEN-->

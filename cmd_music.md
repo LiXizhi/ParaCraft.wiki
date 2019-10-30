@@ -9,11 +9,13 @@
 
 ```
 change background music. specify a number for internal music
+@param filename: can be disk or http url file
 /music music.ogg 0	play music.ogg at current world directory from the beginning (0 seconds) 
 /music 1			play music 1 
 /music stop			to stop the music
 /music				empty is also to stop the music
 /music 1.mp3 10.1   play 1.mp3 from 10.1 seconds
+/music http://tts.baidu.com/text2audio?lan=zh&ie=UTF-8&spd=4&text=hello
 ```
 
 <!-- END_AUTOGEN-->

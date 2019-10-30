@@ -16,7 +16,7 @@ Entities that are farther way are destroyed when new entity is spawned.
 @param [-radius 3]: specify a radius, default to 1.
 @param [-p x y z (dx dy dz)]: specify a location or cubic region to spawn (may be relative to containing block). if not specified, it uses entityname's position.
 @param [-s|persistent]: if the spawned object is persistent, default to false.
-@param [-name string]: give a name to the entity
+@param [-name string]: give an internal name to the entity
 Examples:
 /spawn    : spawn randomly near the current player using items in the command block.
 /spawn -p ~ ~1 ~     : spawn on top of the command block.

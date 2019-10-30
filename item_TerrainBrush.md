@@ -1,3 +1,11 @@
+<!-- BEGIN_AUTOGEN: do NOT edit in this block -->
+
+**item: `地形笔刷`**
+
+> * **name: ** TerrainBrush
+> * **id: `10067`**
+
+<!-- END_AUTOGEN-->
 ## 地形笔刷和笔画
 地形笔刷和笔画物品可批量修改地形地貌
 ![image](https://cloud.githubusercontent.com/assets/94537/17135090/88557b7e-5360-11e6-9bbf-8cc8eaa3fceb.png)

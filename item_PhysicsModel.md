@@ -2,12 +2,10 @@
 
 **item: `物理模型`**
 
-| name | id | description |
-|---|---|---|
-| PhysicsModel | 22 | X |
+> * **name: ** PhysicsModel
+> * **id: `22`**
 
 <!-- END_AUTOGEN-->
-
 ### 物理模型
 支持所有`ParaXModel(*.bmax, *.x, *.fbx, ...)` 目前模型中所有非透明的面都会认为有物理碰撞.
 

@@ -13,15 +13,18 @@ open url in external browser
 @param -d: url is a directory
 Examples: 
 /open http://www.paraengine.com
+/open -name test_wnd_1 -title 窗口 -width 800 -height 600 -alignment _ct https://keepwork.com
 /open -p http://www.paraengine.com
 /open npl://learn	open NPL code wiki pages
 /open -d temp/
 /open hello.html  open mcml file relative to world or root directory. Page is always center aligned and auto sized.
-/open mcml://hello.html     same as above.  
+/open mcml://hello.html     default to open with mcml v1 (may change in future)
+/open mcml1://hello.html    open with mcml v1
+/open mcml2://hello.html    open with mcml v2
+/open store
 ```
 
 <!-- END_AUTOGEN-->
-
 - 如果URL以`http://`开头，则用外部浏览器打开。 
 - 如果没有协议名或以`mcml://`开头, 则使用MCML v1显示一个可拖动的窗口。 窗口居中，大小根据内部MCML页面自动放缩。按ESC会自动关闭。文件路径可相对当前世界或者根目录。 例如：`/open hello.html`
 

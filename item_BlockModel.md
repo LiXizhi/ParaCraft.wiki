@@ -2,12 +2,10 @@
 
 **item: `模型`**
 
-| name | id | description |
-|---|---|---|
-| BlockModel | 254 | X |
+> * **name: ** BlockModel
+> * **id: `254`**
 
 <!-- END_AUTOGEN-->
-
 ```
 /setblock ~-1 ~0 ~-2 254 0 {attr={filename="blocktemplates/111.bmax", scale=2, facing=3.14}}
 ```

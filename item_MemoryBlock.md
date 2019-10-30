@@ -1,3 +1,11 @@
+<!-- BEGIN_AUTOGEN: do NOT edit in this block -->
+
+**item: `记忆方块`**
+
+> * **name: ** MemoryBlock
+> * **id: `9`**
+
+<!-- END_AUTOGEN-->
 ## 记忆方块
 ![image](https://user-images.githubusercontent.com/94537/27119068-ec86c22a-5110-11e7-9afe-65c6855d6aa5.png)
 

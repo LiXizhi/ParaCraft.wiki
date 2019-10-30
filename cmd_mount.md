@@ -15,6 +15,7 @@ mount player or the given entity to another entity.
 e.g.
 /mount      :mount the player or calling entity to nearby railcars if any
 /mount @p   :mount the last trigger entity or player to nearby railcars if any
+/mount @a   :mount the closet player entity to nearby railcars if any
 /mount @test    :mount the "test" NPC to nearby railcars if any
 ```
 

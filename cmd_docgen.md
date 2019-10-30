@@ -14,6 +14,7 @@ generate NPL documentation for the given file.
 e.g.
 /docgen script/apps/Aries/Creator/Game/block_engine.lua		:parse only this given file
 /docgen     :rebuild all files in paracraft.docgen.txt
+/docgen -codeblock    :generate code block docs
 ```
 
 <!-- END_AUTOGEN-->

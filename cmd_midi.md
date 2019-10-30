@@ -15,9 +15,8 @@ play a midi note, more information, search midiOutShortMsg for MCI api.
 -- @param channel: 0-15 channels. default to channel 0
 
 /midi 0x00403C90    play a raw note 3C with velocity 40 in channel 0. 
-/midi [1-7]		 do la me fa so la si     
-/midi a[1-7]     lower tone
-/midi g[1-7]     higher tone
+/midi [1-7]		    start from middle C, do la me fa so la si
+/midi [A-Ga-g]['*]  play absolute note pitch, middle c is c'
 ```
 
 <!-- END_AUTOGEN-->

@@ -8,6 +8,10 @@
 **description:**
 
 ```
+ add a command based movieclip key to the current active movie clip
+/addkey text this is movie subscript text
+/addkey time			: use current time
+/addkey time 1			: dark night
 ```
 
 <!-- END_AUTOGEN-->

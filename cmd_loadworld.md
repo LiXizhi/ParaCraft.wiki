@@ -3,14 +3,19 @@
 **command: `/loadworld`**
 
 **quick ref:**
-> /loadworld [worldname|url|filepath]
+> /loadworld [-i|e] [worldname|url|filepath|projectId]
 
 **description:**
 
 ```
 load a world by worldname or url or filepath relative to parent directory
+@param -i: interactive mode, which will ask the user whether to use existing world or not. 
+@param -e: always use existing world if it exist without checking if it is up to date.  
 e.g.
+/loadworld 530
 /loadworld https://github.com/xxx/xxx.zip
+/loadworld -i https://github.com/xxx/xxx.zip
+/loadworld -e https://github.com/xxx/xxx.zip
 ```
 
 <!-- END_AUTOGEN-->

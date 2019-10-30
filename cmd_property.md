@@ -19,6 +19,11 @@ Examples:
 /property set -all WindowText helloworld
 /property WindowText helloworld short cut
 /property AsyncChunkMode false
+/property UseAsyncLoadWorld false
+/property MaxCacheRegionCount 16
+/property set -camera IgnoreEyeBlockCollisionInSunlight false
+/property -scene MaxCharTriangles 50000
+/property -scene MinPopUpDistance 100
 ```
 
 <!-- END_AUTOGEN-->

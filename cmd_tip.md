@@ -3,14 +3,19 @@
 **command: `/tip`**
 
 **quick ref:**
-> /tip [-name] [text]
+> /tip [-color #ff0000] [-duration 5000] [-name] [text]
 
 **description:**
 
 ```
 show a screen message to a channel name with a given string
-/tip -name hello			show text in name channel
-/tip -name					clear name
+@param -color: text color, default to black
+@param -duration: in milliseconds. default to 10000 or 10 seconds
+e.g.
+/tip hello world
+/tip -color #ff0000 -duration 1000  red text with 1 second
+/tip -name1 hello			show text in name1 channel
+/tip -name1					clear name1
 ```
 
 <!-- END_AUTOGEN-->

@@ -1,3 +1,11 @@
+<!-- BEGIN_AUTOGEN: do NOT edit in this block -->
+
+**item: `规则`**
+
+> * **name: ** Rule
+> * **id: `10056`**
+
+<!-- END_AUTOGEN-->
 # Quest Item
 Quest is a complex rule item, which is defined by an xml file.
 

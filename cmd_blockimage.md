@@ -3,12 +3,23 @@
 **command: `/blockimage`**
 
 **quick ref:**
-> /blockimage [-xy|-yz|-xz] [colors:1|2|3|16] filename [x y z]
+> /blockimage [-xy|-yz|-xz] [colors:1|2|3|16|65535] filename [x y z]
 
 **description:**
 
 ```
-load image as blocks at given position
+load image as blocks at given position. Image width better be multiple of 2.
+@param [-xy|-yz|-xz]: default to xy plane
+@param colors: how many colors to use. default to 65535. For fewer colors, use [1|2|3|16|65535]
+@param [x y z]: optionally special a 3d location. default to command container. 
+
+Examples:
+-- color blocks is black and white
+/blockimage 2 Texture/blocks/sapling_birch.png
+-- create in the xz planes, color blocks has 16 colors that best match, this is the default color
+/blockimage -xz 16 preview.png 
+-- create with full color
+/blockimage Texture/blocks/movie_three.png
 ```
 
 <!-- END_AUTOGEN-->

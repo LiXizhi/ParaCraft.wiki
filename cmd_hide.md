@@ -3,12 +3,11 @@
 **command: `/hide`**
 
 **quick ref:**
-> /hide [desktop|player|boundingbox|touch]
+> /hide [desktop|player|boundingbox|wireframe|touch|terrain|vision|ui|keyboard]
 
 **description:**
 
 ```
-
 hide different type of things```
 
 <!-- END_AUTOGEN-->

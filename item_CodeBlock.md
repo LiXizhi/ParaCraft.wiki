@@ -1,3 +1,11 @@
+<!-- BEGIN_AUTOGEN: do NOT edit in this block -->
+
+**item: `代码方块`**
+
+> * **name: ** CodeBlock
+> * **id: `219`**
+
+<!-- END_AUTOGEN-->
 ## 代码方块
 
 问题1： 计算机游戏是由什么组成的？

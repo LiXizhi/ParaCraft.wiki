@@ -3,7 +3,7 @@
 **command: `/stopsound`**
 
 **quick ref:**
-> /sound name 
+> /sound name
 
 **description:**
 

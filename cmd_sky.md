@@ -3,7 +3,7 @@
 **command: `/sky`**
 
 **quick ref:**
-> /sky [-tex filename] [-add filename] [-clear] [-none] [-sim] [-sun sun_size sun_glow] [-moon moon_size moon_glow] [-cloud thickness]  [sim|white|green|filename]
+> /sky [-tex filename] [-add filename] [-clear] [-none] [-sim] [-sun sun_size sun_glow] [-moon moon_size moon_glow] [-cloud thickness]  [sim|white|black|green|filename]
 
 **description:**
 
@@ -20,9 +20,9 @@ change sky model or its textures
 -- sun size and glow size defaults to 500, 12
 /sky -sun sun_size[10-1000] sun_glow
 /sky -sun 500 12
--- moon size and glow size defaults to 500, 12
+-- moon size and glow size defaults to 500, 100
 /sky -moon moon_size[10-1000] moon_glow
-/sky -moon 500 12
+/sky -moon 500 100
 -- cloud density
 /sky -cloud density[0-1]
 /sky -cloud 0.1

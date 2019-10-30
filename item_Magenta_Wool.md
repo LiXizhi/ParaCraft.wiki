@@ -1,6 +1,6 @@
 <!-- BEGIN_AUTOGEN: do NOT edit in this block -->
 
-**item: `品红色羊毛`**
+**item: `品红色方块`**
 
 > * **name: ** Magenta_Wool
 > * **id: `25`**

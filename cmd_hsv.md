@@ -9,9 +9,9 @@
 
 ```
 hsv effect on and off
-/hsv 0 -1 0			offset hsv of the image
-/hsv 0 0 0	1 1 2   multiply and then offset hsv of the image
-/hsv				turn it off
+/hsv 0 -1 0    offset hsv of the image
+/hsv 0 0 0 1 1 2    multiply and then offset hsv of the image
+/hsv    turn it off
 ```
 
 <!-- END_AUTOGEN-->

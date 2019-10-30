@@ -1,6 +1,6 @@
 <!-- BEGIN_AUTOGEN: do NOT edit in this block -->
 
-**item: `灵魂沙`**
+**item: `深色沙石`**
 
 > * **name: ** Soul_Sand
 > * **id: `151`**

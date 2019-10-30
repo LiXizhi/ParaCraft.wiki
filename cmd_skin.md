@@ -17,7 +17,6 @@ change skin. if no filename is specified a random one is used.
 ```
 
 <!-- END_AUTOGEN-->
-
 换皮肤命令Skin
 =====================
 

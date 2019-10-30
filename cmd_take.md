@@ -14,6 +14,7 @@ set a given block to the hand of the player
 e.g.
 /take 61
 /take BlockModel {tooltip="blocktemplates/1.bmax"}
+/take ColorBlock 100 {color="#ff0000"}
 ```
 
 <!-- END_AUTOGEN-->

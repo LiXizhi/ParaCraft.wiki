@@ -11,7 +11,7 @@
 replace a block texture to another texture or 0
 /replacetexture 62 0
 /replacetexture 62 61
-/replacetexture 62 62
+/replacetexture 62 62     -- this will restore texture
 /replacetexture 62 preview.jpg
 ```
 

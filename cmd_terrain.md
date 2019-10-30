@@ -3,22 +3,17 @@
 **command: `/terrain`**
 
 **quick ref:**
-> /terrain -remove
+> /terrain -[r|remove|hole|repair|info|show|hide] [block_radius]
 
 **description:**
 
 ```
-making a terrain whole around a block radius of the current player position
-format: /terrain -(r|remove|hole) [block_radius]  
-@param block_radius:  default to 256
-e.g.: /terrain -r 256
-
-repair terrain hole around a block radius of the current player position
-format: /terrain -repair [block_radius]  
-@param block_radius:  default to 256
-
-query information about the terrain tile 
-format: /terrain [-info]
+make or repair a terrain hole around a block radius (default to 256) of the current player position
+/terrain -[remove|hole|r] 256
+/terrain -repair 256    repair terrain hole
+/terrain -show  show global terrain 
+/terrain -hide  hide global terrain 
+/terrain -info  query information about the terrain tile 
 ```
 
 <!-- END_AUTOGEN-->

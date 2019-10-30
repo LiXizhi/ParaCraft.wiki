@@ -15,9 +15,4 @@ e.g.
 /ring x 10 2
 ```
 
-（用手中的方块）创造一个圆环。
-[x|y|z]:所垂直的轴，
-radius:（外圆）半径，
-[thickness]:厚度
-
 <!-- END_AUTOGEN-->

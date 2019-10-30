@@ -3,7 +3,7 @@
 **command: `/stlexporter`**
 
 **quick ref:**
-> /stlexporter [-b|binary] [-native|cpp] [filename]
+> /stlexporter [-b|binary] [-native|cpp] [filename] [unit_value] [bUpload]
 
 **description:**
 
