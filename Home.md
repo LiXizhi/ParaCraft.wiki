@@ -1,6 +1,6 @@
 change log still active: https://github.com/LiXizhi/ParaCraft/wiki/ChangeLog
 
-## 此wiki只用于同步存档，请移步 https://keepwork.com/official/doc/index
+## 此wiki只用于同步存档，请移步 https://keepwork.com/official/docs/index
 
 ## 欢迎来到Paracraft WIKI网站
 
