@@ -6,9 +6,9 @@ change log still active: https://github.com/LiXizhi/ParaCraft/wiki/ChangeLog
 
 动画制作教学 | NPL编程教学 | 用户作品
 --------|-------------|-----------
-[教学视频大全](VideoTutorials) | [[NPL编程教学大全|ProgrammingTutorials]] | 作品是最好的自学课件
-[[Paracraft使用手册|ParacraftGuideBook]] | [NPL使用手册](https://github.com/LiXizhi/NPLRuntime/wiki) | 敬请期待
-[[电影方块教学大纲|MovieBlockTutorials]] | [[NPL CAD教学大纲|CADCourses]] | [[NPL夏令营|NPLCodeCamp]]
+[教学视频大全](VideoTutorials) | [NPL编程教学大全](ProgrammingTutorials) | 作品是最好的自学课件
+[Paracraft使用手册](ParacraftGuideBook) | [NPL使用手册](https://github.com/LiXizhi/NPLRuntime/wiki) | 敬请期待
+[电影方块教学大纲](MovieBlockTutorials) | [NPL CAD教学大纲](CADCourses) | [NPL夏令营](NPLCodeCamp)
 
 
 **目录**
